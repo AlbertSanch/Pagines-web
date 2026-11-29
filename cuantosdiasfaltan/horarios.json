@@ -2752,15 +2752,15 @@ null
 "id": "401882794",
 "utc": "2026-11-29T15:15Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "LALIGA",
 "local": "Deportivo La Coruña",
 "visitante": "Barcelona",
 "en_casa": false,
 "estadio": "Riazor",
 "goles": [
-null,
-null
+"1",
+"5"
 ]
 },
 {
@@ -4094,9 +4094,9 @@ null
 "id": "186843",
 "gira": "WTA",
 "torneo": "IEB+ Argentina Open",
-"utc": "2026-11-29T16:00Z",
+"utc": "2026-11-29T16:10Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Final",
 "pista": "Cancha Central",
 "jugadores": [
@@ -4104,431 +4104,21 @@ null
 "id": "12957",
 "n": "Guiomar Maristany Zuleta De Reales",
 "pais": "España",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+4,
+4
+]
 },
 {
 "id": "5878",
 "n": "Veronika Erjavec",
 "pais": "Eslovenia",
-"gano": null,
-"sets": []
-}
+"gano": true,
+"sets": [
+6,
+6
 ]
-},
-{
-"id": "186852",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "7806",
-"n": "Barbora Palicova",
-"pais": "Chequia",
-"gano": null,
-"sets": []
-},
-{
-"id": "7209",
-"n": "Sonay Kartal",
-"pais": "Gran Bretaña",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186872",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "2848",
-"n": "Oceane Dodin",
-"pais": "Francia",
-"gano": null,
-"sets": []
-},
-{
-"id": "5161",
-"n": "Alice Tubello",
-"pais": "Francia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186871",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "5352",
-"n": "Mina Hodzic",
-"pais": "Alemania",
-"gano": null,
-"sets": []
-},
-{
-"id": "17107",
-"n": "Samira De Stefano",
-"pais": "Italia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186870",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "14631",
-"n": "Diana Martynov",
-"pais": "Francia",
-"gano": null,
-"sets": []
-},
-{
-"id": "3001",
-"n": "Katarina Zavatska",
-"pais": "Ucrania",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186869",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "12171",
-"n": "Jenny Lim",
-"pais": "Francia",
-"gano": null,
-"sets": []
-},
-{
-"id": "12844",
-"n": "Sarah Iliev",
-"pais": "Francia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186868",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "3508",
-"n": "Clara Burel",
-"pais": "Francia",
-"gano": null,
-"sets": []
-},
-{
-"id": "8393",
-"n": "Clervie Ngounoue",
-"pais": "USA",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186867",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "707",
-"n": "Zhang Shuai",
-"pais": "China",
-"gano": null,
-"sets": []
-},
-{
-"id": "6259",
-"n": "Darya Astakhova",
-"pais": "Rusia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186866",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "3954",
-"n": "Mariam Bolkvadze",
-"pais": "Georgia",
-"gano": null,
-"sets": []
-},
-{
-"id": "14080",
-"n": "Veronika Podrez",
-"pais": "Ucrania",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186864",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "8681",
-"n": "Weronika Falkowska",
-"pais": "Polonia",
-"gano": null,
-"sets": []
-},
-{
-"id": "18950",
-"n": "Rositsa Dencheva",
-"pais": "Bulgaria",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186862",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "3286",
-"n": "Jessika Ponchet",
-"pais": "Francia",
-"gano": null,
-"sets": []
-},
-{
-"id": "18680",
-"n": "Darya Khamutsianskaya",
-"pais": "Bielorrusia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186860",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "16002",
-"n": "Teodora Kostovic",
-"pais": "República Serbia",
-"gano": null,
-"sets": []
-},
-{
-"id": "5252",
-"n": "Manon Leonard",
-"pais": "Francia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186851",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "2910",
-"n": "Greet Minnen",
-"pais": "Bélgica",
-"gano": null,
-"sets": []
-},
-{
-"id": "19153",
-"n": "Lidia Encheva",
-"pais": "Bulgaria",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186858",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "18648",
-"n": "Liv Boulard",
-"pais": "Francia",
-"gano": null,
-"sets": []
-},
-{
-"id": "6061",
-"n": "Elsa Jacquemot",
-"pais": "Francia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186853",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "8411",
-"n": "Lisa Pigato",
-"pais": "Italia",
-"gano": null,
-"sets": []
-},
-{
-"id": "2506",
-"n": "Anna-Lena Friedsam",
-"pais": "Alemania",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186856",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "15850",
-"n": "Alice Soulie",
-"pais": "Francia",
-"gano": null,
-"sets": []
-},
-{
-"id": "14566",
-"n": "Aliona Falei",
-"pais": "Bielorrusia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186854",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-11-30T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "5725",
-"n": "Valentina Ryser",
-"pais": "Suiza",
-"gano": null,
-"sets": []
-},
-{
-"id": "14946",
-"n": "Elena Pridankina",
-"pais": "Rusia",
-"gano": null,
-"sets": []
 }
 ]
 },
@@ -4969,6 +4559,188 @@ null
 "id": "-3",
 "n": "TBD",
 "pais": "",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "186854",
+"gira": "WTA",
+"torneo": "Open Angers Loire Trélazé",
+"utc": "2026-11-30T09:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 1",
+"pista": "Central",
+"jugadores": [
+{
+"id": "5725",
+"n": "Valentina Ryser",
+"pais": "Suiza",
+"gano": null,
+"sets": []
+},
+{
+"id": "14946",
+"n": "Elena Pridankina",
+"pais": "Rusia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "186869",
+"gira": "WTA",
+"torneo": "Open Angers Loire Trélazé",
+"utc": "2026-11-30T10:30Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 1",
+"pista": "Central",
+"jugadores": [
+{
+"id": "12171",
+"n": "Jenny Lim",
+"pais": "Francia",
+"gano": null,
+"sets": []
+},
+{
+"id": "12844",
+"n": "Sarah Iliev",
+"pais": "Francia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "186867",
+"gira": "WTA",
+"torneo": "Open Angers Loire Trélazé",
+"utc": "2026-11-30T12:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 1",
+"pista": "Central",
+"jugadores": [
+{
+"id": "707",
+"n": "Zhang Shuai",
+"pais": "China",
+"gano": null,
+"sets": []
+},
+{
+"id": "6259",
+"n": "Darya Astakhova",
+"pais": "Rusia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "186853",
+"gira": "WTA",
+"torneo": "Open Angers Loire Trélazé",
+"utc": "2026-11-30T13:30Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 1",
+"pista": "Central",
+"jugadores": [
+{
+"id": "8411",
+"n": "Lisa Pigato",
+"pais": "Italia",
+"gano": null,
+"sets": []
+},
+{
+"id": "2506",
+"n": "Anna-Lena Friedsam",
+"pais": "Alemania",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "186862",
+"gira": "WTA",
+"torneo": "Open Angers Loire Trélazé",
+"utc": "2026-11-30T15:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 1",
+"pista": "Central",
+"jugadores": [
+{
+"id": "3286",
+"n": "Jessika Ponchet",
+"pais": "Francia",
+"gano": null,
+"sets": []
+},
+{
+"id": "18680",
+"n": "Darya Khamutsianskaya",
+"pais": "Bielorrusia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "186852",
+"gira": "WTA",
+"torneo": "Open Angers Loire Trélazé",
+"utc": "2026-11-30T17:30Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 1",
+"pista": "Central",
+"jugadores": [
+{
+"id": "7806",
+"n": "Barbora Palicova",
+"pais": "Chequia",
+"gano": null,
+"sets": []
+},
+{
+"id": "7209",
+"n": "Sonay Kartal",
+"pais": "Gran Bretaña",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "186860",
+"gira": "WTA",
+"torneo": "Open Angers Loire Trélazé",
+"utc": "2026-11-30T19:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 1",
+"pista": "Central",
+"jugadores": [
+{
+"id": "16002",
+"n": "Teodora Kostovic",
+"pais": "República Serbia",
+"gano": null,
+"sets": []
+},
+{
+"id": "5252",
+"n": "Manon Leonard",
+"pais": "Francia",
 "gano": null,
 "sets": []
 }
@@ -6156,8 +5928,8 @@ null
 "competicion": "Serie A",
 "utc": "2026-11-29T11:30Z",
 "hora_valida": true,
-"estado": "in",
-"detalle": "9'",
+"estado": "post",
+"detalle": "F",
 "local": "Udinese",
 "visitante": "Fiorentina",
 "ids": [
@@ -6176,8 +5948,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-11-29T12:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Everton",
 "visitante": "Liverpool",
 "ids": [
@@ -6185,8 +5957,8 @@ null
 "364"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": false
 },
@@ -6196,8 +5968,8 @@ null
 "competicion": "LaLiga",
 "utc": "2026-11-29T13:00Z",
 "hora_valida": true,
-"estado": "in",
-"detalle": "10'",
+"estado": "post",
+"detalle": "F",
 "local": "Valencia",
 "visitante": "Osasuna",
 "ids": [
@@ -6205,8 +5977,8 @@ null
 "97"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": true
 },
@@ -6216,8 +5988,8 @@ null
 "competicion": "Segunda División",
 "utc": "2026-11-29T13:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Granada",
 "visitante": "Ceuta",
 "ids": [
@@ -6225,8 +5997,8 @@ null
 "5404"
 ],
 "goles": [
-"0",
-"0"
+"3",
+"1"
 ],
 "es": true
 },
@@ -6236,8 +6008,8 @@ null
 "competicion": "Serie A",
 "utc": "2026-11-29T14:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Sassuolo",
 "visitante": "Napoli",
 "ids": [
@@ -6256,8 +6028,8 @@ null
 "competicion": "Ligue 1",
 "utc": "2026-11-29T14:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "AJ Auxerre",
 "visitante": "Marseille",
 "ids": [
@@ -6266,7 +6038,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"2"
 ],
 "es": false
 },
@@ -6276,8 +6048,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-11-29T14:05Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Brighton & Hove Albion",
 "visitante": "Newcastle United",
 "ids": [
@@ -6286,7 +6058,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"1"
 ],
 "es": false
 },
@@ -6296,8 +6068,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-11-29T14:05Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Crystal Palace",
 "visitante": "Hull City",
 "ids": [
@@ -6305,8 +6077,8 @@ null
 "306"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"3"
 ],
 "es": false
 },
@@ -6316,8 +6088,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-11-29T14:05Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Fulham",
 "visitante": "AFC Bournemouth",
 "ids": [
@@ -6325,8 +6097,8 @@ null
 "349"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"2"
 ],
 "es": false
 },
@@ -6336,8 +6108,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-11-29T14:05Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Sunderland",
 "visitante": "Tottenham Hotspur",
 "ids": [
@@ -6346,7 +6118,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"2"
 ],
 "es": false
 },
@@ -6356,8 +6128,8 @@ null
 "competicion": "Bundesliga",
 "utc": "2026-11-29T14:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "SC Freiburg",
 "visitante": "RB Leipzig",
 "ids": [
@@ -6365,8 +6137,8 @@ null
 "11420"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"2"
 ],
 "es": false
 },
@@ -6376,8 +6148,8 @@ null
 "competicion": "LaLiga",
 "utc": "2026-11-29T15:15Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Deportivo La Coruña",
 "visitante": "Barcelona",
 "ids": [
@@ -6385,8 +6157,8 @@ null
 "83"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"5"
 ],
 "es": true
 },
@@ -6396,8 +6168,8 @@ null
 "competicion": "Segunda División",
 "utc": "2026-11-29T15:15Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Mallorca",
 "visitante": "Castellón",
 "ids": [
@@ -6416,8 +6188,8 @@ null
 "competicion": "Ligue 1",
 "utc": "2026-11-29T16:15Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Toulouse",
 "visitante": "Stade Rennais",
 "ids": [
@@ -6425,8 +6197,8 @@ null
 "169"
 ],
 "goles": [
-"0",
-"0"
+"3",
+"2"
 ],
 "es": false
 },
@@ -6436,8 +6208,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-11-29T16:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Arsenal",
 "visitante": "Manchester City",
 "ids": [
@@ -6445,8 +6217,8 @@ null
 "382"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"2"
 ],
 "es": false
 },
@@ -6456,8 +6228,8 @@ null
 "competicion": "Bundesliga",
 "utc": "2026-11-29T16:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "TSG Hoffenheim",
 "visitante": "F. C. Augsburgo",
 "ids": [
@@ -6466,7 +6238,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"4"
 ],
 "es": false
 },
@@ -6476,8 +6248,8 @@ null
 "competicion": "Serie A",
 "utc": "2026-11-29T17:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "AS Roma",
 "visitante": "Monza",
 "ids": [
@@ -6485,7 +6257,7 @@ null
 "4007"
 ],
 "goles": [
-"0",
+"4",
 "0"
 ],
 "es": false
@@ -6496,8 +6268,8 @@ null
 "competicion": "LaLiga",
 "utc": "2026-11-29T17:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Celta Vigo",
 "visitante": "Villarreal",
 "ids": [
@@ -6505,8 +6277,8 @@ null
 "102"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"2"
 ],
 "es": true
 },
@@ -6516,8 +6288,8 @@ null
 "competicion": "Segunda División",
 "utc": "2026-11-29T17:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Cádiz",
 "visitante": "Córdoba",
 "ids": [
@@ -6525,8 +6297,8 @@ null
 "8447"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"3"
 ],
 "es": true
 },
@@ -6536,8 +6308,8 @@ null
 "competicion": "Liga Portugal",
 "utc": "2026-11-29T18:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Gil Vicente",
 "visitante": "Estoril",
 "ids": [
@@ -6545,8 +6317,8 @@ null
 "12216"
 ],
 "goles": [
-"0",
-"0"
+"4",
+"1"
 ],
 "es": false
 },
@@ -6556,8 +6328,8 @@ null
 "competicion": "Bundesliga",
 "utc": "2026-11-29T18:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Borussia Dortmund",
 "visitante": "Bayer Leverkusen",
 "ids": [
@@ -6565,8 +6337,8 @@ null
 "131"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"2"
 ],
 "es": false
 },
@@ -6576,8 +6348,8 @@ null
 "competicion": "Serie A",
 "utc": "2026-11-29T19:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "57'",
 "local": "Como",
 "visitante": "Juventus",
 "ids": [
@@ -6585,7 +6357,7 @@ null
 "111"
 ],
 "goles": [
-"0",
+"1",
 "0"
 ],
 "es": false
@@ -6596,8 +6368,8 @@ null
 "competicion": "Ligue 1",
 "utc": "2026-11-29T19:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "56'",
 "local": "Lyon",
 "visitante": "AS Mónaco",
 "ids": [
@@ -6605,8 +6377,8 @@ null
 "174"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": false
 },
@@ -6616,8 +6388,8 @@ null
 "competicion": "LaLiga",
 "utc": "2026-11-29T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Real Sociedad",
 "visitante": "Sevilla FC",
 "ids": [
@@ -6625,8 +6397,8 @@ null
 "243"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"4"
 ],
 "es": true
 },
@@ -6636,8 +6408,8 @@ null
 "competicion": "Segunda División",
 "utc": "2026-11-29T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Almería",
 "visitante": "Sporting Gijón",
 "ids": [
@@ -6645,7 +6417,7 @@ null
 "3788"
 ],
 "goles": [
-"0",
+"1",
 "0"
 ],
 "es": true
@@ -6656,8 +6428,8 @@ null
 "competicion": "Liga Portugal",
 "utc": "2026-11-29T20:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "29'",
 "local": "FC Porto",
 "visitante": "Sporting CP",
 "ids": [
@@ -6665,7 +6437,7 @@ null
 "2250"
 ],
 "goles": [
-"0",
+"2",
 "0"
 ],
 "es": false
@@ -8450,15 +8222,15 @@ null
 "id": "401882788",
 "utc": "2026-11-29T20:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "LALIGA",
 "local": "Real Sociedad",
 "visitante": "Sevilla FC",
 "en_casa": false,
 "estadio": "Reale Arena",
 "goles": [
-null,
-null
+"2",
+"4"
 ]
 },
 {
@@ -9067,15 +8839,15 @@ null
 "id": "401882787",
 "utc": "2026-11-29T13:00Z",
 "hora_valida": true,
-"estado": "in",
+"estado": "post",
 "competicion": "LALIGA",
 "local": "Valencia",
 "visitante": "Osasuna",
 "en_casa": true,
 "estadio": "Mestalla Stadium",
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ]
 },
 {
@@ -10406,15 +10178,15 @@ null
 "id": "401882795",
 "utc": "2026-11-29T17:30Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "LALIGA",
 "local": "Celta Vigo",
 "visitante": "Villarreal",
 "en_casa": true,
 "estadio": "Balaidos",
 "goles": [
-null,
-null
+"1",
+"2"
 ]
 },
 {
