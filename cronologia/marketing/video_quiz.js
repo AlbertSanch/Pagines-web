@@ -51,6 +51,11 @@ const VIDEOS = {
     rondas: [['fregona', 'microondas'], ['bombilla-edison', 'patente-telefono'], ['coca-cola', 'vaqueros-levis'], ['tamagotchi', 'playstation']],
     cierre: ['Un reto nuevo cada día, gratis', 'quefueantes.es']
   },
+  '9-juguetes': {
+    gancho: ['¿Qué juguete llegó antes?', 'Edición regalos de Navidad'],
+    rondas: [['pieza-lego', 'monopoly'], ['barbie', 'playmobil'], ['game-boy', 'tetris'], ['tamagotchi', 'playstation']],
+    cierre: ['¿Cuántas has acertado? Un reto nuevo cada día', 'quefueantes.es']
+  },
   '7-antiguos': {
     gancho: ['¿Qué fue antes?', 'Nivel difícil: historia antigua'],
     rondas: [['gran-piramide-guiza', 'invencion-rueda'], ['fundacion-roma', 'primeros-juegos-olimpicos-antiguos'], ['erupcion-vesubio-pompeya', 'asesinato-julio-cesar'], ['invencion-papel', 'erupcion-vesubio-pompeya']],
