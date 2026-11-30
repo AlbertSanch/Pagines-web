@@ -320,6 +320,15 @@ VIDEOS = {
         (3.8, 0.6, [("texto", "María Carmen fue la número uno"), ("cifra", "4"), ("texto", "décadas seguidas, de los 40 a los 70")]),
         CIERRE("¿Te ha tocado el de tu década?"),
     ],
+    "23-apellidos-navidad": [
+        (3.0, 0.0, [("gancho", "Apellidos que parecen sacados de la Navidad")]),
+        (5.6, 0.6, [("titulo", "Como primer apellido"), ("fila", "Reyes", "71.297"), ("fila", "Pascual", "55.673"), ("fila", "Pastor", "46.323"),
+                    ("fila", "Cordero", "24.327"), ("fila", "Nieves", "6.759")]),
+        (5.6, 0.6, [("titulo", "Y los más raros"), ("fila", "Navidad", "692"), ("fila", "Rosco", "691"), ("fila", "Belén", "667"),
+                    ("fila", "Pavo", "567"), ("fila", "Noel", "319")]),
+        (4.0, 0.6, [("texto", "Y hay gente que se apellida Chimenea:"), ("cifra", "20"), ("texto", "personas, por donde entra Papá Noel")]),
+        CIERRE("¿Tu apellido es navideño?"),
+    ],
     "22-mas-comunes": [
         (3.0, 0.0, [("gancho", "Los nombres más comunes de España")]),
         (5.6, 0.55, [("titulo", "Hombres"), ("fila", "Antonio", "590.938"), ("fila", "Manuel", "525.628"), ("fila", "José", "487.678"),
@@ -439,6 +448,13 @@ VOCES = {
         "Chicas: de los cuarenta a los setenta, María Carmen. En los ochenta, Laura. En los noventa, María. Y en los dos mil diez, Lucía.",
         "María Carmen fue la número uno cuatro décadas seguidas.",
         f"¿Te ha tocado el de tu década? Búscalo en {WEB_DICHA}.",
+    ],
+    "23-apellidos-navidad": [
+        "Apellidos que parecen sacados de la Navidad.",
+        "Como primer apellido: Reyes, setenta y un mil. Pascual, cincuenta y cinco mil. Pastor, cuarenta y seis mil. Cordero, veinticuatro mil. Y Nieves, casi siete mil.",
+        "Y los más raros: Navidad, seiscientos noventa y dos. Rosco, seiscientos noventa y uno. Belén, seiscientos sesenta y siete. Pavo, quinientos sesenta y siete. Y Noel, trescientos diecinueve.",
+        "Y hay veinte personas que se apellidan Chimenea. Por donde entra Papá Noel.",
+        f"¿Tu apellido es navideño? Búscalo en {WEB_DICHA}.",
     ],
     "22-mas-comunes": [
         "Los nombres más comunes de España.",

@@ -159,3 +159,11 @@ Nombre más común entre las personas que viven hoy en España según su década
 **Mujeres:** María Carmen 618.622 · María 543.083 · Carmen 333.187 · Ana María 264.987 · Laura 259.183
 **Cierre:** ¿Estás en el top? ¿Cuántos se llaman como tú? · cuantossellaman.es
 **Descripción:** ¿Tu nombre está en el top 5? 👀 Datos del INE #nombres #españa #curiosidades #sabiasque
+
+## 23. «Apellidos que parecen sacados de la Navidad»
+
+**Primer apellido:** Reyes 71.297 · Pascual 55.673 · Pastor 46.323 · Cordero 24.327 · Nieves 6.759
+**Los más raros:** Navidad 692 · Rosco 691 · Belén 667 · Pavo 567 · Noel 319
+**Pantalla:** 20 personas se apellidan Chimenea.
+**Cierre:** ¿Tu apellido es navideño? · cuantossellaman.es
+**Descripción:** ¿Conoces a algún Pavo o a alguna Chimenea? 🎄 Datos del INE #navidad #apellidos #curiosidades #españa #sabiasque
