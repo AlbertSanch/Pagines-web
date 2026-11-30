@@ -53,6 +53,12 @@
   "sha1": "49636918c7ce27768f83ea59b3a6b27aa043de0e",
   "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1421874360606"
  },
+ "aragon_2027": {
+  "descargado": "2026-11-30",
+  "descargado_de": "https://www.laboral-social.com/sites/laboral-social.com/files/FIESTAS-LOCALES-ARAGON-2027.pdf",
+  "sha1": "f53b43c8567cf6c56a2c445ac54b0379836db13a",
+  "url": "https://www.laboral-social.com/sites/laboral-social.com/files/FIESTAS-LOCALES-ARAGON-2027.pdf"
+ },
  "asturias_2026": {
   "descargado": "2026-11-29",
   "descargado_de": "https://www.laboral-social.com/sites/laboral-social.com/files/fiestas-locales-asturias-2026.pdf",
@@ -96,13 +102,13 @@
   "url": "https://noticias.juridicas.com/base_datos/CCAA/1012195-r-trabajo-y-seguridad-social-12-sep-2026-bizkaia-calendario-de-fiestas-locales.html"
  },
  "boe_2026": {
-  "descargado": "2026-11-29",
+  "descargado": "2026-11-30",
   "id": "BOE-A-2025-21667",
   "sha1": "bb9ce634cbbdbe83c91f24548a484c335a7acf5b",
   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-21667"
  },
  "boe_2027": {
-  "descargado": "2026-11-29",
+  "descargado": "2026-11-30",
   "id": "BOE-A-2026-21254",
   "sha1": "865b1e34a2d4495ebed54541e7cd04b846d23197",
   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-21254"
@@ -124,6 +130,12 @@
   "descargado_de": "https://www.laboral-social.com/sites/laboral-social.com/files/calendario-fiestas-estatales-atonomicas-locales-cantabria-2026.pdf",
   "sha1": "ee539d619aee90441025d641de78d3a593e2b781",
   "url": "https://dgte.cantabria.es/-/noticia-calendario-fiestas-2026"
+ },
+ "cantabria_2027": {
+  "descargado": "2026-11-30",
+  "descargado_de": "https://ceoecantabria.es/wp-content/uploads/2026/11/BOCCC.pdf",
+  "sha1": "df5d6c34137ed3f1fe11065c0acaa44ddc49a865",
+  "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443286"
  },
  "cataluna_2026": {
   "descargado": "2026-11-29",
