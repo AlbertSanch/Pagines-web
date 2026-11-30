@@ -989,7 +989,16 @@ def pagina_municipio(m, T, por_prov, total_es, anios, t):
             extras.append("el precio del alquiler")
         extras.append("su puesto en España y en su provincia")
         extras.append(f"la evolución desde {primero[0]}" if primero and primero[0] != ultimo else "cómo ha cambiado")
-        descripcion = f"¿Cuánto se gana en {nombre}? Mira " + ", ".join(extras[:-1]) + " y " + extras[-1] + "."
+        # La respuesta va en la descripción (es lo que hace clicar en Google); después, lo que hay en la página mientras quepa
+        descripcion = (f"Renta media en {nombre}: {euros(m['renta'])} por persona al año ({ultimo}, INE)"
+                       + (f" y {euros(m['hogar'])} por hogar" if m["hogar"] else "") + f", puesto {n(m['puesto_es'])} de España.")
+        resto = sorted((x for x in extras[1:] if not x.startswith("su puesto")), key=lambda x: x.startswith("los datos de Hacienda"))
+        while resto and len(descripcion + " Con " + ", ".join(resto[:-1]) + " y " + resto[-1] + ".") > 160:
+            resto.pop()
+        if len(resto) == 1:
+            descripcion += f" Con {resto[0]}."
+        elif resto:
+            descripcion += " Con " + ", ".join(resto[:-1]) + " y " + resto[-1] + "."
     else:
         titulo = f"Renta media en {nombre}"
     migas = [(COMUNIDADES[PROVINCIAS[p][2]], ruta_ccaa(PROVINCIAS[p][2])), (prov_nombre, ruta_prov(p)), (nombre, None)]
@@ -1043,7 +1052,7 @@ def paginas_ranking(con_dato, por_prov, T, anios, todos_municipios=()):
     cuerpo += f'<div class="content"><h2>Preguntas frecuentes</h2>{faq_html(preguntas)}</div>'
     guardar("/municipios-mas-ricos-de-espana/", pagina(
         "/municipios-mas-ricos-de-espana/", f"Los pueblos y ciudades más ricos de España (renta {ultimo})",
-        f"Los 100 pueblos y ciudades más ricos de España por renta media por persona ({ultimo}, INE): cuál es el más rico, cuánto se gana y en qué provincias están.",
+        f"El pueblo más rico de España es {top['nombre']}, con {euros(top['renta'])} por persona al año ({ultimo}, INE). Mira los 100 más ricos y en qué provincias están.",
         cuerpo, [("Municipios más ricos", None)], [faq_ld(preguntas)]))
     rutas.append("/municipios-mas-ricos-de-espana/")
 
@@ -1059,7 +1068,7 @@ def paginas_ranking(con_dato, por_prov, T, anios, todos_municipios=()):
 <p class="fuente">Fuente: INE, Atlas de Distribución de Renta de los Hogares, {ultimo}. Municipios con al menos {n(MIN_HAB_RANKING)} habitantes.</p>"""
     guardar("/municipios-mas-pobres-de-espana/", pagina(
         "/municipios-mas-pobres-de-espana/", f"Los pueblos más pobres de España (renta {ultimo})",
-        f"Los 100 pueblos y ciudades de España con menos renta media por persona ({ultimo}, INE): cuál tiene la renta más baja y en qué provincias están.",
+        f"El municipio con menos renta de España es {ult['nombre']}, con {euros(ult['renta'])} por persona al año ({ultimo}, INE). Los 100 más pobres y dónde están.",
         cuerpo, [("Municipios más pobres", None)]))
     rutas.append("/municipios-mas-pobres-de-espana/")
 
@@ -1085,7 +1094,7 @@ def paginas_ranking(con_dato, por_prov, T, anios, todos_municipios=()):
     cuerpo += f'<div class="content"><h2>Preguntas frecuentes</h2>{faq_html(preguntas)}</div>'
     guardar("/ciudades-mas-ricas-de-espana/", pagina(
         "/ciudades-mas-ricas-de-espana/", titulo_ciudades(ciudades, ultimo),
-        f"Ranking de las {len(ciudades)} ciudades de más de {n(MIN_HAB_CIUDAD)} habitantes por renta media por persona ({ultimo}, INE): cuál es la más rica y en qué puesto está la tuya.",
+        f"La ciudad más rica de España es {primera['nombre']}, con {euros(primera['renta'])} por persona ({ultimo}, INE). Ranking de las {len(ciudades)} de más de {n(MIN_HAB_CIUDAD)} habitantes.",
         cuerpo, [("Ciudades más ricas", None)], [faq_ld(preguntas)]))
     rutas.append("/ciudades-mas-ricas-de-espana/")
 
