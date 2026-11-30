@@ -997,6 +997,12 @@ def descripcion_dia(d, donde, nombre_dia):
         if len(texto) > 140:
             texto = f"Sí, pero no en toda España: {cuando} es festivo en {len(nombres)} comunidades: {', '.join(nombres[:4])} y {len(nombres) - 4} más"
         texto += "." + (f" Y fiesta local en {plural(n_mun, 'municipio', 'municipios')}." if n_mun else "")
+    elif donde and donde["prov"]:  # festivo en toda una provincia (Navarra el 3 de diciembre, por ejemplo)
+        provs = [f"toda {PROVINCIAS[p][0]} ({f})" for p, f in donde["prov"]]
+        texto = f"Sí, pero no en toda España: {cuando} es festivo en {lista_y(provs)}"
+        if len(texto) > 140:
+            texto = f"Sí, pero no en toda España: {cuando} es festivo en {plural(len(provs), 'provincia', 'provincias')} enteras"
+        texto += "." + (f" Y fiesta local en {plural(n_mun, 'municipio', 'municipios')} más." if n_mun else "")
     elif n_mun:
         texto = (f"{cuando[0].upper()}{cuando[1:]} no es festivo nacional ni autonómico, pero es fiesta local en "
                  f"{plural(n_mun, 'municipio', 'municipios')}. Mira si el tuyo es uno de ellos.")
