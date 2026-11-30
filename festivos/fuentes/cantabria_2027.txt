@@ -98,11 +98,11 @@ Pág. 58463                                         boc.cantabria.es            
                                                        SAN PEDRO                         29    JUNIO
                    BARCENA DE CICERO                   SANTA ANA                         26    JULIO
                                                        CORPUS CHRISTI                    27    MAYO
+
+
+
+
                                                                                                                 CVE-2026-9104
-
-
-
-
                    BARCENA DE PIE DE                   SAN PEDRO                         29    JUNIO
                    CONCHA                              SAN LORENZO                       10    AGOSTO
                    BAREYO                              NTRA.SRA. DEL CARMEN              16    JULIO
@@ -177,11 +177,11 @@ Pág. 58464                                            boc.cantabria.es         
                                                        SAN ROQUE                  16    AGOSTO
                    HERRERÍAS                           SAN ROMÁN                  09    AGOSTO
                                                                                   14    SEPTIEMBRE
+
+
+
+
                                                                                                           CVE-2026-9104
-
-
-
-
                                                        CRISTO DE BIELVA
                    LAMASÓN                             SAN BARTOLO                24    AGOSTO
                                                        SAN MIGUEL                 29    SEPTEIMBRE
@@ -255,11 +255,10 @@ Pág. 58465                                            boc.cantabria.es         
                    POTES                               SAN VICENTE MÁRTIR      22    ENERO
                                                        LA SANTA CRUZ           14    SEPTIEMBRE
                    PUENTE VIESGO                                               01    MARZO
+
+
+
                                                                                                          CVE-2026-9104
-
-
-
-
                                                        EL ÁNGEL
                                                        LA VIRGEN DE GRACIA     24    MAYO
                    RAMALES DE LA VICTORIA              -                       29    JUNIO
@@ -334,11 +333,11 @@ Pág. 58466                                           boc.cantabria.es          
                                                        NATIVIDAD DE NTRA. SRA.   08    SEPTIEMBRE
                    SANTIURDE DE TORANZO                SANTA CECILIA             22    NOVIEMBRE
                                                        NTRA. SRA. DEL CARMEN     16    JULIO
+
+
+
+
                                                                                                           CVE-2026-9104
-
-
-
-
                    SANTOÑA                             VIERNES DE CARNAVAL       05    FEBRERO
                                                        NTRA. SRA. DE LA VIRGEN   08    SEPTIEMBRE
                                                        DEL PUERTO
@@ -412,11 +411,11 @@ Pág. 58467                                           boc.cantabria.es          
                                                               NTRA. SRA. DE              08    SEPTIEMBRE
                                                               SOCABARGA
                           VILLAFUFRE                          -                          02    JULIO
+
+
+
+
                                                                                                                   CVE-2026-9104
-
-
-
-
                                                               -                          16    AGOSTO
                           VOTO                                -                          14    MAYO
                                                               -                          24    SEPTIEMBRE
