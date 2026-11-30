@@ -1044,7 +1044,7 @@ def seccion_noche(idx, d):
         if a0 == d.year and inicios:
             ini, fin = dt.date.fromisoformat(inicios[0]), dt.date.fromisoformat(inicios[-1])
             texto.append(f"<p>Los colegios ya están de vacaciones: en el curso {esc['curso']} las de Navidad empiezan entre el {ini.day} y el {fin.day} de diciembre, "
-                         f"según la comunidad. Lo tienes en el <a href=\"/calendario-escolar/\">calendario escolar</a>.</p>")
+                         f"según la comunidad. Mira <a href=\"/cuanto-falta/vacaciones-de-navidad/\">cuándo empiezan y acaban las vacaciones de Navidad en cada comunidad</a>.</p>")
     except (OSError, KeyError, ValueError):
         pass
     return f'<section><h2>¿Se trabaja el {nombre_dia} ({noche})?</h2>{"".join(texto)}</section>'
@@ -1417,18 +1417,38 @@ def tarjetas_cuenta(lista):
         f'<small>{fecha_larga(d)}{f" de {d.year}" if d.year != HOY.year else ""}</small></a></li>' for d, n, r in lista) + "</ul>"
 
 
+VAC_COLE = {"vacaciones-de-navidad": ("Navidad", 2), "vacaciones-de-semana-santa": ("Semana Santa", 3)}  # slug -> (fiesta, índice en resumen_escolar)
+
+
 def pagina_cuenta_cole(slug, datos, esc):
     nombre, f = COLE[slug]
-    filas, opciones = [], []
+    vac = VAC_COLE.get(slug)
+    filas, opciones, finales = [], [], []
     for t in sorted(esc["territorios"], key=territorio_escolar):
         x = f(t)
         etiqueta = territorio_escolar(t)
         if not x:
             continue
         d = dt.date.fromisoformat(x)
+        if vac:  # si los días de antes son no lectivos, las vacaciones empiezan de verdad ese día (Murcia: el 23 de diciembre)
+            sin_clase0 = {y["fecha"] for y in t["no_lectivos"]}
+            while (d - dt.timedelta(days=1)).isoformat() in sin_clase0:
+                d -= dt.timedelta(days=1)
+            x = d.isoformat()
         futuro = d >= HOY
+        hasta = (resumen_escolar(t)[vac[1]] or {}).get("hasta") if vac else None
+        col_fin = ""
+        if hasta:  # vuelta a clase: el primer día lectivo después (sin fines de semana ni días no lectivos)
+            sin_clase = {x["fecha"] for x in t["no_lectivos"]}
+            vuelta = dt.date.fromisoformat(hasta) + dt.timedelta(days=1)
+            while vuelta.weekday() >= 5 or vuelta.isoformat() in sin_clase:
+                vuelta += dt.timedelta(days=1)
+            finales.append(vuelta.isoformat())
+            col_fin = f'<td>{DIAS[vuelta.weekday()]}, {fecha_larga(vuelta, False)}</td>'
+        elif vac:
+            col_fin = "<td>—</td>"
         filas.append(f'<tr><td><a href="/calendario-escolar/{t["ccaa"]}/">{escape(etiqueta)}</a></td><td>{DIAS[d.weekday()]}, {fecha_larga(d, False)} de {d.year}</td>'
-                     f'<td>{faltan(d) if futuro else "ya ha pasado este curso"}</td></tr>')
+                     f'{col_fin}<td>{faltan(d) if futuro else "ya ha pasado este curso"}</td></tr>')
         if futuro:
             opciones.append({"id": t["id"], "nombre": etiqueta, "fecha": x})
     fechas = sorted(o["fecha"] for o in opciones)
@@ -1450,12 +1470,30 @@ def pagina_cuenta_cole(slug, datos, esc):
 <p class="lead">{escape(resumen)} Elige tu comunidad para ver la cuenta atrás exacta, según el calendario escolar oficial.</p>
 {caja}
 <section><h2>{escape(t_nom)} por comunidades</h2><p>Para Infantil y Primaria; en algunas comunidades, ESO y Bachillerato tienen otras fechas: mira el <a href="/calendario-escolar/">calendario escolar</a> de cada una.</p>
-<div class="tabla-envoltorio"><table class="festivos tabla-escolar"><thead><tr><th>Comunidad</th><th>Fecha</th><th>Faltan</th></tr></thead><tbody>{''.join(filas)}</tbody></table></div>
+<div class="tabla-envoltorio"><table class="festivos tabla-escolar"><thead><tr><th>Comunidad</th><th>{'Empiezan' if vac else 'Fecha'}</th>{'<th>Vuelta a clase</th>' if vac else ''}<th>Faltan</th></tr></thead><tbody>{''.join(filas)}</tbody></table></div>
 {f'<p class="pendiente">Estamos verificando con el documento oficial el calendario de {escape(", ".join(pendientes))}.</p>' if pendientes else ''}</section>
 <section><h2>Otras cuentas atrás</h2>{tarjetas_cuenta([x for x in proximas_cuentas(datos, esc) if slug not in x[2]][:8])}</section>
 <section><h2>Preguntas frecuentes</h2><div class="faq">{faq_html(preguntas)}</div></section>"""
-    return pagina(f"/cuanto-falta/{slug}/", f"¿Cuánto falta para {t_nom.lower()} del cole? Por comunidades",
-                  f"Cuenta atrás para {nombre} del colegio en cada comunidad autónoma, según el calendario escolar oficial del curso {esc['curso']}.",
+    titulo = f"¿Cuánto falta para {nombre} del cole? Por comunidades"
+    desc = f"Cuenta atrás para {nombre} del colegio en cada comunidad autónoma, según el calendario escolar oficial del curso {esc['curso']}."
+    todas = sorted(o["fecha"] for o in opciones) or sorted(x for t in esc["territorios"] if (x := f(t)))
+    if vac and todas and finales:
+        a, b = dt.date.fromisoformat(todas[0]), dt.date.fromisoformat(todas[-1])
+        c, e = dt.date.fromisoformat(min(finales)), dt.date.fromisoformat(max(finales))
+        rango = lambda x, y: (f"el {x.day} de {MESES[x.month - 1]}" if x == y else  # noqa: E731
+                              f"entre el {x.day} y el {y.day} de {MESES[y.month - 1]}" if x.month == y.month else
+                              f"entre el {x.day} de {MESES[x.month - 1]} y el {y.day} de {MESES[y.month - 1]}")
+        respuesta = (f"Las vacaciones de {vac[0]} del cole empiezan {rango(a, b)} de {a.year}, según la comunidad, "
+                     f"y se vuelve a clase {rango(c, e)} de {e.year}.")
+        titulo = f"¿Cuándo empiezan las vacaciones de {vac[0]} {a.year}? Por comunidades"
+        desc = respuesta
+        preguntas.insert(0, (f"¿Cuándo empiezan las vacaciones de {vac[0]} {a.year}?",
+                             respuesta + " La fecha exacta de cada comunidad está en la tabla, sacada de su calendario escolar oficial."))
+        cuerpo = cuerpo.replace(f"<h1>¿Cuánto falta para {escape(nombre)} del cole?</h1>\n<p class=\"lead\">",
+                                f"<h1>¿Cuándo empiezan las vacaciones de {vac[0]} del cole?</h1>\n<p class=\"lead\">{escape(respuesta)} ", 1)
+        cuerpo = cuerpo.replace('<div class="faq">', f'<div class="faq">{faq_html(preguntas[:1])}', 1)
+    return pagina(f"/cuanto-falta/{slug}/", titulo,
+                  desc,
                   cuerpo, [("Cuánto falta", "/cuanto-falta/"), (t_nom + " (cole)", None)], [faq_ld(preguntas)],
                   scripts=f'<script src="/assets/cuenta.js?v={VERSION}" defer></script>')
 
