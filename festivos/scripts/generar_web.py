@@ -1359,6 +1359,7 @@ def pagina_escolar_indice(esc):
 <p class="lead">Cuándo empiezan las clases, las vacaciones de Navidad y Semana Santa y cuándo acaba el curso {curso} en cada comunidad autónoma, sacado de la orden o resolución oficial de cada consejería de educación.</p>
 <div class="tabla-envoltorio"><table class="festivos tabla-escolar"><thead><tr><th>Comunidad</th><th>Empiezan (Primaria)</th><th>Terminan</th><th>Navidad</th><th>Semana Santa</th></tr></thead>
 <tbody>{''.join(filas)}</tbody></table></div>
+<p class="acciones"><a class="boton-sec" href="/cuanto-falta/vacaciones-de-navidad/">🎄 Cuándo empiezan las vacaciones de Navidad y la vuelta a clase</a><a class="boton-sec" href="/cuanto-falta/vacaciones-de-semana-santa/">🐣 Vacaciones de Semana Santa</a></p>
 {f'<p class="pendiente">Estamos comprobando con el documento oficial el calendario de {", ".join(faltan)}. Lo añadiremos en cuanto esté verificado: no publicamos fechas sacadas de la prensa.</p>' if faltan else ''}
 <section class="contenido"><h2>Cómo leer el calendario escolar</h2>
 <p>Cada comunidad aprueba cada primavera el calendario del curso siguiente: el primer y el último día de clase de cada etapa, las vacaciones de Navidad y Semana Santa y otros días no lectivos. En algunas, como Andalucía, Aragón o Castilla-La Mancha, cada provincia tiene su propio calendario.</p>
