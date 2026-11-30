@@ -1012,6 +1012,44 @@ def descripcion_dia(d, donde, nombre_dia):
     return texto
 
 
+NOCHES = {(12, 24): "Nochebuena", (12, 31): "Nochevieja"}
+
+
+def seccion_noche(idx, d):
+    """24 y 31 de diciembre: no son fiesta laboral, pero mucha gente lo pregunta. Se trabaja, puente y colegios."""
+    noche = NOCHES[(d.month, d.day)]
+    nombre_dia = f"{d.day} de {MESES[d.month - 1]}"
+    donde = idx[d.year].get(d.isoformat())
+    n_mun = sum(len(v) for v in donde["mun"].values()) if donde else 0
+    texto = [f"<p>Sí, salvo excepciones. La {noche} no es fiesta laboral: no está entre las fiestas de {d.year} que publica el BOE para ninguna comunidad, "
+             "así que es un día laborable normal" + (f", menos en los {n_mun} municipios que la han elegido como fiesta local" if n_mun > 1 else
+                                                    ", menos en el municipio que la ha elegido como fiesta local" if n_mun else "") + ". "
+             "El Estatuto de los Trabajadores (artículo 37.2) fija un máximo de 14 fiestas laborales al año, y la " + noche + " no es una de ellas. "
+             "Si tu empresa da el día libre o la tarde, es por el convenio colectivo o por su calendario laboral, no porque sea festivo.</p>"]
+    # Puente: días sin trabajar seguidos si se libra este día (fines de semana y festivos en toda España)
+    sig = d + dt.timedelta(days=1)
+    libres = []
+    while sig.weekday() >= 5 or (idx[sig.year].get(sig.isoformat()) and len(regiones(idx[sig.year][sig.isoformat()])) == len(COMUNIDADES) if sig.year in idx else False):
+        libres.append(sig)
+        sig += dt.timedelta(days=1)
+    if libres:
+        fin = libres[-1]
+        texto.append(f"<p>En {d.year} cae en {DIAS[d.weekday()]} y después vienen {len(libres)} días sin trabajo en toda España: si te coges el {nombre_dia}, "
+                     f"tienes <strong>{len(libres) + 1} días seguidos</strong>, del {fecha_larga(d)} al {fecha_larga(fin)}"
+                     + (f" de {fin.year}" if fin.year != d.year else "") + f". Mira más ideas en los <a href=\"/puentes-{d.year}/\">puentes de {d.year}</a>.</p>")
+    try:
+        esc = json.loads(ESCOLAR.read_text(encoding="utf-8"))
+        a0 = int(esc["curso"][:4])
+        inicios = sorted(v["desde"] for t in esc["territorios"] for v in t["vacaciones"] if "avidad" in v["nombre"])
+        if a0 == d.year and inicios:
+            ini, fin = dt.date.fromisoformat(inicios[0]), dt.date.fromisoformat(inicios[-1])
+            texto.append(f"<p>Los colegios ya están de vacaciones: en el curso {esc['curso']} las de Navidad empiezan entre el {ini.day} y el {fin.day} de diciembre, "
+                         f"según la comunidad. Lo tienes en el <a href=\"/calendario-escolar/\">calendario escolar</a>.</p>")
+    except (OSError, KeyError, ValueError):
+        pass
+    return f'<section><h2>¿Se trabaja el {nombre_dia} ({noche})?</h2>{"".join(texto)}</section>'
+
+
 def pagina_dia(datos, idx, mes, dia):
     nombre_dia = f"{dia} de {MESES[mes - 1]}"
     a_prox = anio_proximo(mes, dia)
@@ -1046,7 +1084,9 @@ def pagina_dia(datos, idx, mes, dia):
 <p class="lead">Dónde es festivo el {nombre_dia} en {' y '.join(map(str, orden))}: fiestas nacionales y autonómicas del BOE y fiestas locales de cada municipio según los boletines oficiales.</p>
 <p class="saltos"><a href="{ruta_dia(ayer)}">← {ayer.day} de {MESES[ayer.month - 1]}</a><a href="/es-festivo/">¿Es festivo hoy?</a><a href="{ruta_dia(manana)}">{manana.day} de {MESES[manana.month - 1]} →</a></p>
 {f'<p class="acciones"><a class="boton-sec" href="/puente-de-diciembre-{a_prox}/">🌉 Puente de diciembre {a_prox}: qué comunidades tienen 4 días</a></p>' if mes == 12 and 4 <= dia <= 9 else ''}
-{''.join(secciones)}
+{secciones[0]}
+{seccion_noche(idx, dt.date(a_prox, mes, dia)) if (mes, dia) in NOCHES else ''}
+{''.join(secciones[1:])}
 {f'<section><h2>Próximos festivos después del {nombre_dia} de {a_prox}</h2><ul class="puentes">{proximos}</ul><p>Las fiestas locales cambian en cada municipio: <a href="/">busca el tuyo</a> para ver todos sus festivos.</p></section>' if proximos else ''}
 <section><h2>Otros días de {MESES[mes - 1]}</h2><div class="calendario">{mes_enlazado(a_prox, mes, idx[a_prox], hoy_d)}</div>
 <p class="leyenda"><span><span class="muestra n"></span> Festivo en toda España</span><span><span class="muestra a"></span> Festivo en alguna comunidad</span></p>
@@ -1060,11 +1100,17 @@ def pagina_dia(datos, idx, mes, dia):
         if len(titulo) > 65:
             titulo = f"¿Dónde es festivo el {fecha_larga(d)} de {a_prox}?"
         cuerpo = cuerpo.replace(f"<h1>¿Es festivo el {nombre_dia}?</h1>", f"<h1>¿Dónde es festivo el {nombre_dia}?</h1>", 1)
+    elif (mes, dia) in NOCHES:
+        titulo = f"¿Es festivo el {fecha_larga(d)} de {a_prox}? {NOCHES[(mes, dia)]}"
     else:
         titulo = f"¿Es festivo el {fecha_larga(d)} de {a_prox}? Dónde es festivo"
         if len(titulo) > 65:
             titulo = f"¿Es festivo el {fecha_larga(d)} de {a_prox}?"
     desc = descripcion_dia(d, donde_p, nombre_dia)
+    if (mes, dia) in NOCHES and not parcial:
+        n_mun = sum(len(v) for v in donde_p["mun"].values()) if donde_p else 0
+        desc = (f"La {NOCHES[(mes, dia)]} es laborable: el {fecha_larga(d)} de {a_prox} no es festivo en ninguna comunidad"
+                + (f", solo fiesta local en {plural(n_mun, 'municipio', 'municipios')}" if n_mun else "") + ". Y cómo hacer puente.")
     return pagina(ruta_dia(d), titulo, desc, cuerpo, [("¿Es festivo hoy?", "/es-festivo/"), (nombre_dia.capitalize(), None)], [faq_ld(preguntas)])
 
 
