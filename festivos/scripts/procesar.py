@@ -326,6 +326,43 @@ def leer_proximidad(txt, anio, ccaa):
     return [(n, None, f) for _, n, f in nombres if f]
 
 
+def leer_cantabria(txt, anio, ccaa):
+    """Cantabria desde 2027 (BOC con tabla en una línea por fecha): MUNICIPIO  FESTIVIDAD  DÍA  MES; la segunda
+    fiesta va en la línea siguiente sin municipio. Si el texto no tiene esa forma, la tabla antigua (leer_proximidad)."""
+    erratas = {"septeimbre": "septiembre", "setiembre": "septiembre", "sseptiembre": "septiembre"}
+    fila = re.compile(r"^\s{0,30}([A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ ,.'()/-]+?)\s{2,}(?:(\S.*?)\s{2,})?(\d{1,2})\s+([A-Za-zÁÉÍÓÚáéíóú]+)\s*$")
+    sigue = re.compile(r"^\s{31,}(\S.*?)\s{2,}(\d{1,2})\s+([A-Za-zÁÉÍÓÚáéíóú]+)\s*$")
+    entradas, actual = [], None
+    for linea in txt.replace("\ufffd", " ").splitlines():
+        m, n = fila.match(linea), sigue.match(linea)
+        if m and actual and "," not in actual[0] and re.search(r" (DE|DEL|DE LA|DE LOS|Y)$", actual[0]):  # nombre partido: «SAN VICENTE DE LA» / «BARQUERA»
+            actual[0] += " " + m.group(1).strip()
+            actual[1].append((m.group(2) or "", m.group(3), m.group(4)))
+        elif m:
+            actual = [m.group(1).strip(), [(m.group(2) or "", m.group(3), m.group(4))]]
+            entradas.append(actual)
+        elif n and actual:
+            actual[1].append((n.group(1), n.group(2), n.group(3)))
+    if anio < 2027 or len(entradas) < 50:  # hasta 2026 el BOC venía con la tabla antigua
+        return leer_proximidad(txt, anio, ccaa)
+    res = []
+    for nombre, fiestas in entradas:
+        fs = []
+        for fiesta, d, mes in fiestas:
+            mes = erratas.get(mes.lower(), mes.lower())
+            if mes not in MESES:
+                aviso(f"{ccaa} {anio}: mes desconocido «{mes}» en {nombre}")
+                continue
+            menores = {"de", "del", "la", "las", "los", "el", "y", "e", "en", "a"}
+            nom = " ".join(w if i and w in menores else w[:1].upper() + w[1:] for i, w in enumerate(fiesta.strip(" ,-").lower().split()))
+            fs.append((fecha(anio, d, mes), nom))
+        if len(fs) > 2:
+            aviso(f"{ccaa} {anio}: {nombre} tiene {len(fs)} festivos locales")
+        if fs:
+            res.append((nombre, None, fs))
+    return res
+
+
 def leer_centrado(txt, anio, ccaa):
     """Tablas con el nombre del municipio centrado en su bloque (Asturias): cada fecha va al municipio
     cuya línea está más cerca. Se guarda el texto de la fiesta (que a veces dice a qué parroquia afecta)."""
@@ -401,7 +438,7 @@ LECTORES = {
     "canarias": lambda t, a, c: leer_canarias(t, a),
     "ceuta": leer_ceuta,
     "melilla": leer_melilla,
-    "cantabria": leer_proximidad,
+    "cantabria": leer_cantabria,
     "asturias": leer_centrado,
 }
 

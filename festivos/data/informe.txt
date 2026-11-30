@@ -199,12 +199,14 @@ andalucia 2027: POLÍCAR tiene 4 festivos locales en andalucia_2027
 andalucia 2027 andalucia_2027: 7 nombres sin municipio del INE (pedanías o variantes): ALANÍS DE LA SIERRA, CORTELAZOR LA REAL, DOMINGO PÉREZ, HORNOS DE SEGURA, HUÉTOR SANTILLÁN, VIÑUELA, LA, ZAHARA DE LA SIERRA
 galicia 2027 galicia_2027: 6 nombres sin municipio del INE (pedanías o variantes): Cangas de Morrazo, Guntín de Pallares, Illa de Arousa, Porto do Son, O, Rúa de Valdeorras, A, Tomillo
 extremadura 2027 extremadura_2027: 58 nombres sin municipio del INE (pedanías o variantes): ALMORCHÓN, ALONSO DE OJEDA, AZABAL, BARBAÑO, BARQUILLA DE PINARES, BATÁN (EL), BAZANA (LA), BRONCO (EL), BROVALES, CASAR DE MIAJADAS, CORTEGANA, ENTRERRÍOS, ENTRÍN ALTO, GARGÁLIGAS, GARVÍN DE LA JARA, GUADAJIRA, GUADALPERALES (LOS), HELECHAL, HERNÁN CORTÉS, MAJADAS DE TIETAR, MOHEDA DE GATA (LA), NAVA (LA), NAVATRASIERRA, OBANDO, PALAZUELO, PALLARES, PIZARRO, PRADOCHANO, PUEBLA DE ALCOLLARÍN, PUERTO HURRACO, RETAMAR, RETAMOSA DE CABAÑAS, ROTURA DE CABAÑAS, RUECAS, SAN BENITO DE LA CONTIENDA, SAN FRANCISCO DE OLIVENZA, SAN GIL, SAN JORGE DE ALOR, SAN RAFAEL DE OLIVENZA, SANTA MARÍA DE LAS LOMAS, SANTA MARÍA DE NAVAS, SANTO DOMINGO DE GUZMÁN, SOLANA DE CABAÑAS, TORREFRESNEDA, TORVISCAL (EL), TREVEJO, VALDEHORNILLOS, VALDENCÍN, VALDESALOR, VALDEÍÑIGOS, VALDIVIA, VALRÍO, VALUENGO, VEGAS ALTAS, VILLARREAL, VIVARES, YELBES, ZURBARÁN
+aragon 2027 aragon_2027: 109 nombres sin municipio del INE (pedanías o variantes): Algayón, Alins del Monte, Anciles, Aneto, Aniés, Artasona, Asque, Asín de Broto, Bacamorta, Binaced-Valcarca, Blecua-Torres, Buera, Buesa, Calasanz, Callén, Campillo, Cantalobos, Cartuja de Monegros, Castejón de Arbaniés, Cerler, Chisagüés, Cofita, Coscujuela de Fantova, Cuatrocorz, Cuevas de Cañart (Las), Curbe, Enate, Eresué, Eriste, Escarrilla, Espierba, Espluga, Esquedas, Estiche de Cinca, Fañanás, Fornillos de Ilche, Fraella, Gabasa, Huerta de Vero, Isábena (La Puebla de Roda), Javierre, La Masadera, Lacort, Lafortunada, Laguarres, Las Colladas, Lascasas, Lascorz, Lastanosa, Lierta, Liesa, Linas de Marcuello, Marcén, Monesma de San Juan, Monesma y Cajigar (Noguero), Monflorite-Lascasas (Monflorite), Montesusín, Morilla, Morillo de Liena, Navarri
+cantabria 2027 cantabria_2027: 4 nombres sin municipio del INE (pedanías o variantes): ARENAS IGUÑA, HDAD. CAMPOO DE SUSO, ROZAS DE VALDEARROYO, TRESVISO, LA VILLA DE
 == 2027 andalucia: 757 de 786 municipios con fiestas locales
-== 2027 aragon: 0 de 731 municipios con fiestas locales
+== 2027 aragon: 515 de 731 municipios con fiestas locales
 == 2027 asturias: 72 de 78 municipios con fiestas locales
 == 2027 baleares: 59 de 67 municipios con fiestas locales
 == 2027 canarias: 88 de 88 municipios con fiestas locales
-== 2027 cantabria: 0 de 102 municipios con fiestas locales
+== 2027 cantabria: 98 de 102 municipios con fiestas locales
 == 2027 castilla-la-mancha: 0 de 919 municipios con fiestas locales
 == 2027 castilla-y-leon: 475 de 2248 municipios con fiestas locales
 == 2027 cataluna: 0 de 948 municipios con fiestas locales

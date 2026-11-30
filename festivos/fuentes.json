@@ -477,6 +477,21 @@
    "ccaa": "ceuta",
    "anio": 2027,
    "descarga": "https://www.laboral-social.com/sites/laboral-social.com/files/fiestas-locales-ceuta-2027.pdf"
+  },
+  {
+   "id": "aragon_2027",
+   "ccaa": "aragon",
+   "anio": 2027,
+   "descarga": "https://www.laboral-social.com/sites/laboral-social.com/files/FIESTAS-LOCALES-ARAGON-2027.pdf",
+   "nota": "Resolución de 13 de noviembre de 2026 del Director General de Trabajo (BOA de 27 de noviembre de 2026)"
+  },
+  {
+   "id": "cantabria_2027",
+   "ccaa": "cantabria",
+   "anio": 2027,
+   "descarga": "https://ceoecantabria.es/wp-content/uploads/2026/11/BOCCC.pdf",
+   "oficial": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443286",
+   "nota": "BOC n.º 224 de 20 de noviembre de 2026, CVE-2026-9104"
   }
  ]
 }
