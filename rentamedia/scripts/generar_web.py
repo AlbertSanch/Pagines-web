@@ -623,6 +623,7 @@ ALQ = {}  # alquiler declarado del SERPAVI (data/alquiler.json); vacío si no ha
 I_N, I_EUR, I_EUR25, I_EUR75, I_M2, I_SUP = range(6)  # posiciones de los campos de alquiler.json
 MIN_VIV_ALQUILER = 20     # viviendas alquiladas mínimas para dar la cifra de un municipio
 MIN_VIV_RANKING = 300     # y para entrar en los rankings de alquiler
+MIN_VIV_ALQUILER_ANALISIS = 300  # y para la guía de cuánto se lleva el alquiler
 
 
 def cargar():
