@@ -329,6 +329,14 @@ VIDEOS = {
         (4.0, 0.6, [("texto", "Y hay gente que se apellida Chimenea:"), ("cifra", "20"), ("texto", "personas, por donde entra Papá Noel")]),
         CIERRE("¿Tu apellido es navideño?"),
     ],
+    "24-santos-diciembre": [
+        (3.0, 0.0, [("gancho", "¿A cuántos te toca felicitar en diciembre?")]),
+        (6.0, 0.6, [("titulo", "Santos de diciembre"), ("fila", "4 · Bárbara", "21.224"), ("fila", "8 · Concepción", "123.055"),
+                    ("fila", "8 · Inmaculada", "76.016"), ("fila", "13 · Lucía", "222.807"), ("fila", "18 · Esperanza", "39.959"), ("fila", "26 · Esteban", "28.434")]),
+        (4.4, 0.6, [("texto", "Y el 27, San Juan Evangelista:"), ("cifra", "298.933"), ("texto", "Juanes en España")]),
+        (4.0, 0.6, [("texto", "Las Concepción tienen de media 69 años."), ("texto", "Las Lucía…"), ("cifra", "26")]),
+        CIERRE("¿A quién felicitas tú?"),
+    ],
     "22-mas-comunes": [
         (3.0, 0.0, [("gancho", "Los nombres más comunes de España")]),
         (5.6, 0.55, [("titulo", "Hombres"), ("fila", "Antonio", "590.938"), ("fila", "Manuel", "525.628"), ("fila", "José", "487.678"),
@@ -455,6 +463,13 @@ VOCES = {
         "Y los más raros: Navidad, seiscientos noventa y dos. Rosco, seiscientos noventa y uno. Belén, seiscientos sesenta y siete. Pavo, quinientos sesenta y siete. Y Noel, trescientos diecinueve.",
         "Y hay veinte personas que se apellidan Chimenea. Por donde entra Papá Noel.",
         f"¿Tu apellido es navideño? Búscalo en {WEB_DICHA}.",
+    ],
+    "24-santos-diciembre": [
+        "¿A cuántos te toca felicitar en diciembre?",
+        "El cuatro, Bárbara: veintiún mil. El ocho, Concepción, ciento veintitrés mil, e Inmaculada, setenta y seis mil. El trece, Lucía: doscientas veintidós mil. El dieciocho, Esperanza, casi cuarenta mil. Y el veintiséis, Esteban, veintiocho mil.",
+        "Y el veintisiete, San Juan Evangelista: casi trescientos mil Juanes.",
+        "Las Concepción tienen de media sesenta y nueve años. Las Lucía, veintiséis.",
+        f"¿A quién felicitas tú? Busca su nombre en {WEB_DICHA}.",
     ],
     "22-mas-comunes": [
         "Los nombres más comunes de España.",
