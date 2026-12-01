@@ -4096,7 +4096,7 @@ null
 "torneo": "Open Angers Loire Trélazé",
 "utc": "2026-12-01T09:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Central",
 "jugadores": [
@@ -4104,15 +4104,21 @@ null
 "id": "5352",
 "n": "Mina Hodzic",
 "pais": "Alemania",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
 },
 {
 "id": "17107",
 "n": "Samira De Stefano",
 "pais": "Italia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+3,
+2
+]
 }
 ]
 },
@@ -4120,9 +4126,9 @@ null
 "id": "186864",
 "gira": "WTA",
 "torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-01T10:30Z",
+"utc": "2026-12-01T10:40Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Central",
 "jugadores": [
@@ -4130,15 +4136,21 @@ null
 "id": "8681",
 "n": "Weronika Falkowska",
 "pais": "Polonia",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
 },
 {
 "id": "18950",
 "n": "Rositsa Dencheva",
 "pais": "Bulgaria",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+4,
+2
+]
 }
 ]
 },
@@ -4146,9 +4158,9 @@ null
 "id": "186851",
 "gira": "WTA",
 "torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-01T12:00Z",
+"utc": "2026-12-01T12:10Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Central",
 "jugadores": [
@@ -4156,15 +4168,21 @@ null
 "id": "2910",
 "n": "Greet Minnen",
 "pais": "Bélgica",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
 },
 {
 "id": "19153",
 "n": "Lidia Encheva",
 "pais": "Bulgaria",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+1,
+2
+]
 }
 ]
 },
@@ -4172,9 +4190,9 @@ null
 "id": "186858",
 "gira": "WTA",
 "torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-01T13:30Z",
+"utc": "2026-12-01T13:35Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Central",
 "jugadores": [
@@ -4182,15 +4200,21 @@ null
 "id": "18648",
 "n": "Liv Boulard",
 "pais": "Francia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+1,
+2
+]
 },
 {
 "id": "6061",
 "n": "Elsa Jacquemot",
 "pais": "Francia",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
 }
 ]
 },
@@ -4198,9 +4222,9 @@ null
 "id": "186856",
 "gira": "WTA",
 "torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-01T15:00Z",
+"utc": "2026-12-01T14:50Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Central",
 "jugadores": [
@@ -4208,15 +4232,21 @@ null
 "id": "15850",
 "n": "Alice Soulie",
 "pais": "Francia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+4,
+1
+]
 },
 {
 "id": "14566",
 "n": "Aliona Falei",
 "pais": "Bielorrusia",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
 }
 ]
 },
@@ -4224,9 +4254,9 @@ null
 "id": "186898",
 "gira": "WTA",
 "torneo": "Quito Open",
-"utc": "2026-12-01T15:00Z",
+"utc": "2026-12-01T15:05Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Center Court",
 "jugadores": [
@@ -4234,15 +4264,21 @@ null
 "id": "11805",
 "n": "Bianca Jolie Fernandez",
 "pais": "Canadá",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+2,
+1
+]
 },
 {
 "id": "10197",
 "n": "Ipek Oz",
 "pais": "Turquía",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
 }
 ]
 },
@@ -4250,9 +4286,9 @@ null
 "id": "186902",
 "gira": "WTA",
 "torneo": "Quito Open",
-"utc": "2026-12-01T15:00Z",
+"utc": "2026-12-01T15:05Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Court 2",
 "jugadores": [
@@ -4260,41 +4296,23 @@ null
 "id": "15069",
 "n": "Laura Samson",
 "pais": "Chequia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+6,
+6,
+1
+]
 },
 {
 "id": "6209",
 "n": "Anastasia Zolotareva",
 "pais": "Rusia",
-"gano": null,
-"sets": []
-}
+"gano": true,
+"sets": [
+1,
+7,
+3
 ]
-},
-{
-"id": "186892",
-"gira": "WTA",
-"torneo": "Quito Open",
-"utc": "2026-12-01T15:00Z",
-"hora_valida": true,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "Court 3",
-"jugadores": [
-{
-"id": "19256",
-"n": "Lourdes Ayala",
-"pais": "Argentina",
-"gano": null,
-"sets": []
-},
-{
-"id": "11971",
-"n": "Fernanda Labrana",
-"pais": "Chile",
-"gano": null,
-"sets": []
 }
 ]
 },
@@ -4302,9 +4320,9 @@ null
 "id": "186889",
 "gira": "WTA",
 "torneo": "Quito Open",
-"utc": "2026-12-01T15:00Z",
+"utc": "2026-12-01T15:05Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Court 1",
 "jugadores": [
@@ -4312,67 +4330,55 @@ null
 "id": "19262",
 "n": "Justina Gonzalez Daniele",
 "pais": "Argentina",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+1,
+1
+]
 },
 {
 "id": "5749",
 "n": "Julia Riera",
 "pais": "Argentina",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
 }
 ]
 },
 {
-"id": "186895",
+"id": "186892",
 "gira": "WTA",
 "torneo": "Quito Open",
-"utc": "2026-12-01T16:30Z",
+"utc": "2026-12-01T15:10Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
-"pista": "Court 2",
+"pista": "Court 3",
 "jugadores": [
 {
-"id": "17328",
-"n": "Abigail Rencheli",
-"pais": "USA",
-"gano": null,
-"sets": []
-},
-{
-"id": "423",
-"n": "Varvara Lepchenko",
-"pais": "USA",
-"gano": null,
-"sets": []
-}
+"id": "19256",
+"n": "Lourdes Ayala",
+"pais": "Argentina",
+"gano": false,
+"sets": [
+6,
+2,
+2
 ]
 },
 {
-"id": "186894",
-"gira": "WTA",
-"torneo": "Quito Open",
-"utc": "2026-12-01T16:30Z",
-"hora_valida": true,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "11455",
-"n": "Diletta Cherubini",
-"pais": "Italia",
-"gano": null,
-"sets": []
-},
-{
-"id": "15775",
-"n": "Ayana Akli",
-"pais": "USA",
-"gano": null,
-"sets": []
+"id": "11971",
+"n": "Fernanda Labrana",
+"pais": "Chile",
+"gano": true,
+"sets": [
+4,
+6,
+6
+]
 }
 ]
 },
@@ -4380,9 +4386,9 @@ null
 "id": "186893",
 "gira": "WTA",
 "torneo": "Quito Open",
-"utc": "2026-12-01T16:30Z",
+"utc": "2026-12-01T16:15Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Court 1",
 "jugadores": [
@@ -4390,15 +4396,23 @@ null
 "id": "6769",
 "n": "Darja Semenistaja",
 "pais": "Letonia",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6,
+6
+]
 },
 {
 "id": "19070",
 "n": "Daria Egorova",
 "pais": "Rusia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+7,
+3,
+3
+]
 }
 ]
 },
@@ -4406,9 +4420,9 @@ null
 "id": "186906",
 "gira": "WTA",
 "torneo": "Quito Open",
-"utc": "2026-12-01T16:30Z",
+"utc": "2026-12-01T16:25Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Center Court",
 "jugadores": [
@@ -4416,15 +4430,55 @@ null
 "id": "15617",
 "n": "Sol Ailin Larraya Guidi",
 "pais": "Argentina",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+5,
+1
+]
 },
 {
 "id": "2346",
 "n": "Tatjana Maria",
 "pais": "Alemania",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+7,
+6
+]
+}
+]
+},
+{
+"id": "186894",
+"gira": "WTA",
+"torneo": "Quito Open",
+"utc": "2026-12-01T17:10Z",
+"hora_valida": true,
+"estado": "post",
+"ronda": "Round 1",
+"pista": "Court 3",
+"jugadores": [
+{
+"id": "11455",
+"n": "Diletta Cherubini",
+"pais": "Italia",
+"gano": true,
+"sets": [
+6,
+6,
+6
+]
+},
+{
+"id": "15775",
+"n": "Ayana Akli",
+"pais": "USA",
+"gano": false,
+"sets": [
+2,
+7,
+2
+]
 }
 ]
 },
@@ -4432,9 +4486,9 @@ null
 "id": "186868",
 "gira": "WTA",
 "torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-01T17:30Z",
+"utc": "2026-12-01T17:35Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Central",
 "jugadores": [
@@ -4442,41 +4496,55 @@ null
 "id": "3508",
 "n": "Clara Burel",
 "pais": "Francia",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+4,
+6
+]
 },
 {
 "id": "8393",
 "n": "Clervie Ngounoue",
 "pais": "USA",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+4,
+6,
+2
+]
 }
 ]
 },
 {
-"id": "186897",
+"id": "186895",
 "gira": "WTA",
 "torneo": "Quito Open",
-"utc": "2026-12-01T18:00Z",
+"utc": "2026-12-01T17:40Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
-"pista": "Court 1",
+"pista": "Court 2",
 "jugadores": [
 {
-"id": "8068",
-"n": "Despina Papamichail",
-"pais": "Grecia",
-"gano": null,
-"sets": []
+"id": "17328",
+"n": "Abigail Rencheli",
+"pais": "USA",
+"gano": true,
+"sets": [
+6,
+6
+]
 },
 {
-"id": "4263",
-"n": "Miriana Tona",
-"pais": "Italia",
-"gano": null,
-"sets": []
+"id": "423",
+"n": "Varvara Lepchenko",
+"pais": "USA",
+"gano": false,
+"sets": [
+2,
+2
+]
 }
 ]
 },
@@ -4486,7 +4554,7 @@ null
 "torneo": "Quito Open",
 "utc": "2026-12-01T18:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Center Court",
 "jugadores": [
@@ -4494,15 +4562,53 @@ null
 "id": "17649",
 "n": "Camila Romero",
 "pais": "Ecuador",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+3,
+2
+]
 },
 {
 "id": "19071",
 "n": "Marie Vogt",
 "pais": "Alemania",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
+}
+]
+},
+{
+"id": "186897",
+"gira": "WTA",
+"torneo": "Quito Open",
+"utc": "2026-12-01T18:50Z",
+"hora_valida": true,
+"estado": "post",
+"ronda": "Round 1",
+"pista": "Court 1",
+"jugadores": [
+{
+"id": "8068",
+"n": "Despina Papamichail",
+"pais": "Grecia",
+"gano": false,
+"sets": [
+2,
+4
+]
+},
+{
+"id": "4263",
+"n": "Miriana Tona",
+"pais": "Italia",
+"gano": true,
+"sets": [
+6,
+6
+]
 }
 ]
 },
@@ -4510,9 +4616,9 @@ null
 "id": "186891",
 "gira": "WTA",
 "torneo": "Quito Open",
-"utc": "2026-12-01T18:00Z",
+"utc": "2026-12-01T19:20Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Court 2",
 "jugadores": [
@@ -4521,14 +4627,22 @@ null
 "n": "Valeriya Strakhova",
 "pais": "Ucrania",
 "gano": null,
-"sets": []
+"sets": [
+7,
+3,
+3
+]
 },
 {
 "id": "16906",
 "n": "Vivian Wolff",
 "pais": "USA",
 "gano": null,
-"sets": []
+"sets": [
+5,
+6,
+4
+]
 }
 ]
 },
@@ -4536,9 +4650,9 @@ null
 "id": "186872",
 "gira": "WTA",
 "torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-01T19:00Z",
+"utc": "2026-12-01T19:45Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Central",
 "jugadores": [
@@ -4546,15 +4660,21 @@ null
 "id": "2848",
 "n": "Oceane Dodin",
 "pais": "Francia",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
 },
 {
 "id": "5161",
 "n": "Alice Tubello",
 "pais": "Francia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+1,
+3
+]
 }
 ]
 },
@@ -4562,9 +4682,9 @@ null
 "id": "186890",
 "gira": "WTA",
 "torneo": "Quito Open",
-"utc": "2026-12-01T19:30Z",
+"utc": "2026-12-01T19:55Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Center Court",
 "jugadores": [
@@ -4573,274 +4693,22 @@ null
 "n": "Alexandra Osborne",
 "pais": "Australia",
 "gano": null,
-"sets": []
+"sets": [
+6,
+3,
+3
+]
 },
 {
 "id": "6421",
 "n": "Mell Reasco Gonzalez",
 "pais": "Ecuador",
 "gano": null,
-"sets": []
-}
+"sets": [
+4,
+6,
+2
 ]
-},
-{
-"id": "186873",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-02T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 2",
-"pista": "",
-"jugadores": [
-{
-"id": "707",
-"n": "Zhang Shuai",
-"pais": "China",
-"gano": null,
-"sets": []
-},
-{
-"id": "12844",
-"n": "Sarah Iliev",
-"pais": "Francia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186874",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-02T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 2",
-"pista": "",
-"jugadores": [
-{
-"id": "-4",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-},
-{
-"id": "-3",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186870",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-02T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "14631",
-"n": "Diana Martynov",
-"pais": "Francia",
-"gano": null,
-"sets": []
-},
-{
-"id": "3001",
-"n": "Katarina Zavatska",
-"pais": "Ucrania",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186865",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-02T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 2",
-"pista": "",
-"jugadores": [
-{
-"id": "-4",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-},
-{
-"id": "7209",
-"n": "Sonay Kartal",
-"pais": "Gran Bretaña",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186863",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-02T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 2",
-"pista": "",
-"jugadores": [
-{
-"id": "-4",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-},
-{
-"id": "-3",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186861",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-02T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 2",
-"pista": "",
-"jugadores": [
-{
-"id": "-4",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-},
-{
-"id": "-3",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186859",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-02T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 2",
-"pista": "",
-"jugadores": [
-{
-"id": "16002",
-"n": "Teodora Kostovic",
-"pais": "República Serbia",
-"gano": null,
-"sets": []
-},
-{
-"id": "3286",
-"n": "Jessika Ponchet",
-"pais": "Francia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186857",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-02T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 2",
-"pista": "",
-"jugadores": [
-{
-"id": "-4",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-},
-{
-"id": "-3",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186855",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-02T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 2",
-"pista": "",
-"jugadores": [
-{
-"id": "8411",
-"n": "Lisa Pigato",
-"pais": "Italia",
-"gano": null,
-"sets": []
-},
-{
-"id": "14946",
-"n": "Elena Pridankina",
-"pais": "Rusia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "186866",
-"gira": "WTA",
-"torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-02T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "3954",
-"n": "Mariam Bolkvadze",
-"pais": "Georgia",
-"gano": null,
-"sets": []
-},
-{
-"id": "14080",
-"n": "Veronika Podrez",
-"pais": "Ucrania",
-"gano": null,
-"sets": []
 }
 ]
 },
@@ -4862,9 +4730,9 @@ null
 "sets": []
 },
 {
-"id": "-3",
-"n": "TBD",
-"pais": "",
+"id": "10197",
+"n": "Ipek Oz",
+"pais": "Turquía",
 "gano": null,
 "sets": []
 }
@@ -4888,9 +4756,9 @@ null
 "sets": []
 },
 {
-"id": "-3",
-"n": "TBD",
-"pais": "",
+"id": "5749",
+"n": "Julia Riera",
+"pais": "Argentina",
 "gano": null,
 "sets": []
 }
@@ -4940,9 +4808,9 @@ null
 "sets": []
 },
 {
-"id": "-3",
-"n": "TBD",
-"pais": "",
+"id": "2346",
+"n": "Tatjana Maria",
+"pais": "Alemania",
 "gano": null,
 "sets": []
 }
@@ -4966,9 +4834,9 @@ null
 "sets": []
 },
 {
-"id": "-3",
-"n": "TBD",
-"pais": "",
+"id": "17328",
+"n": "Abigail Rencheli",
+"pais": "USA",
 "gano": null,
 "sets": []
 }
@@ -4985,9 +4853,9 @@ null
 "pista": "",
 "jugadores": [
 {
-"id": "-4",
-"n": "TBD",
-"pais": "",
+"id": "6209",
+"n": "Anastasia Zolotareva",
+"pais": "Rusia",
 "gano": null,
 "sets": []
 },
@@ -5037,16 +4905,172 @@ null
 "pista": "",
 "jugadores": [
 {
-"id": "-4",
-"n": "TBD",
-"pais": "",
+"id": "6769",
+"n": "Darja Semenistaja",
+"pais": "Letonia",
 "gano": null,
 "sets": []
 },
 {
-"id": "-3",
-"n": "TBD",
-"pais": "",
+"id": "11971",
+"n": "Fernanda Labrana",
+"pais": "Chile",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "186866",
+"gira": "WTA",
+"torneo": "Open Angers Loire Trélazé",
+"utc": "2026-12-02T09:30Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 1",
+"pista": "Central",
+"jugadores": [
+{
+"id": "3954",
+"n": "Mariam Bolkvadze",
+"pais": "Georgia",
+"gano": null,
+"sets": []
+},
+{
+"id": "14080",
+"n": "Veronika Podrez",
+"pais": "Ucrania",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "186870",
+"gira": "WTA",
+"torneo": "Open Angers Loire Trélazé",
+"utc": "2026-12-02T11:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 1",
+"pista": "Central",
+"jugadores": [
+{
+"id": "14631",
+"n": "Diana Martynov",
+"pais": "Francia",
+"gano": null,
+"sets": []
+},
+{
+"id": "3001",
+"n": "Katarina Zavatska",
+"pais": "Ucrania",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "186859",
+"gira": "WTA",
+"torneo": "Open Angers Loire Trélazé",
+"utc": "2026-12-02T13:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 2",
+"pista": "Central",
+"jugadores": [
+{
+"id": "16002",
+"n": "Teodora Kostovic",
+"pais": "República Serbia",
+"gano": null,
+"sets": []
+},
+{
+"id": "3286",
+"n": "Jessika Ponchet",
+"pais": "Francia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "186865",
+"gira": "WTA",
+"torneo": "Open Angers Loire Trélazé",
+"utc": "2026-12-02T14:30Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 2",
+"pista": "Central",
+"jugadores": [
+{
+"id": "2910",
+"n": "Greet Minnen",
+"pais": "Bélgica",
+"gano": null,
+"sets": []
+},
+{
+"id": "7209",
+"n": "Sonay Kartal",
+"pais": "Gran Bretaña",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "186873",
+"gira": "WTA",
+"torneo": "Open Angers Loire Trélazé",
+"utc": "2026-12-02T18:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 2",
+"pista": "Central",
+"jugadores": [
+{
+"id": "707",
+"n": "Zhang Shuai",
+"pais": "China",
+"gano": null,
+"sets": []
+},
+{
+"id": "12844",
+"n": "Sarah Iliev",
+"pais": "Francia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "186855",
+"gira": "WTA",
+"torneo": "Open Angers Loire Trélazé",
+"utc": "2026-12-02T19:30Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 2",
+"pista": "Central",
+"jugadores": [
+{
+"id": "8411",
+"n": "Lisa Pigato",
+"pais": "Italia",
+"gano": null,
+"sets": []
+},
+{
+"id": "14946",
+"n": "Elena Pridankina",
+"pais": "Rusia",
 "gano": null,
 "sets": []
 }
@@ -6234,8 +6258,8 @@ null
 "competicion": "Copa del Rey",
 "utc": "2026-12-01T18:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Antequera CF",
 "visitante": "Levante",
 "ids": [
@@ -6243,7 +6267,7 @@ null
 "1538"
 ],
 "goles": [
-"0",
+"2",
 "0"
 ],
 "es": true
@@ -6254,8 +6278,8 @@ null
 "competicion": "Copa del Rey",
 "utc": "2026-12-01T18:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Reus FC Reddis",
 "visitante": "Racing Santander",
 "ids": [
@@ -6263,8 +6287,8 @@ null
 "87"
 ],
 "goles": [
-"0",
-"0"
+"3",
+"1"
 ],
 "es": true
 },
@@ -6274,8 +6298,8 @@ null
 "competicion": "Copa del Rey",
 "utc": "2026-12-01T18:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Huesca",
 "visitante": "Girona",
 "ids": [
@@ -6283,8 +6307,8 @@ null
 "9812"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"3"
 ],
 "es": true
 },
@@ -6294,8 +6318,8 @@ null
 "competicion": "Copa del Rey",
 "utc": "2026-12-01T19:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Albacete",
 "visitante": "Las Palmas",
 "ids": [
@@ -6303,8 +6327,8 @@ null
 "98"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"1"
 ],
 "es": true
 },
@@ -6314,8 +6338,8 @@ null
 "competicion": "Copa del Rey",
 "utc": "2026-12-01T19:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "AET",
 "local": "Ponferradina",
 "visitante": "FC Andorra",
 "ids": [
@@ -6323,8 +6347,8 @@ null
 "20179"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"2"
 ],
 "es": true
 },
@@ -6334,8 +6358,8 @@ null
 "competicion": "Copa del Rey",
 "utc": "2026-12-01T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "CD Extremadura",
 "visitante": "Real Betis",
 "ids": [
@@ -6343,8 +6367,8 @@ null
 "244"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"3"
 ],
 "es": true
 },
@@ -6354,8 +6378,8 @@ null
 "competicion": "Copa del Rey",
 "utc": "2026-12-01T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "112'",
 "local": "CE Europa",
 "visitante": "Rayo Vallecano",
 "ids": [
@@ -6363,8 +6387,8 @@ null
 "101"
 ],
 "goles": [
-"0",
-"0"
+"4",
+"4"
 ],
 "es": true
 },
@@ -6374,8 +6398,8 @@ null
 "competicion": "Copa del Rey",
 "utc": "2026-12-01T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "111'",
 "local": "FC Cartagena",
 "visitante": "Elche",
 "ids": [
@@ -6383,8 +6407,8 @@ null
 "3751"
 ],
 "goles": [
-"0",
-"0"
+"4",
+"3"
 ],
 "es": true
 },
@@ -6394,8 +6418,8 @@ null
 "competicion": "Copa del Rey",
 "utc": "2026-12-01T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Gimnástica Torrelavega",
 "visitante": "Alavés",
 "ids": [
@@ -6404,7 +6428,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"2"
 ],
 "es": true
 },
@@ -6414,8 +6438,8 @@ null
 "competicion": "Copa del Rey",
 "utc": "2026-12-01T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Numancia",
 "visitante": "Athletic Club",
 "ids": [
@@ -6424,7 +6448,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"2"
 ],
 "es": true
 },
@@ -6434,8 +6458,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-01T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Coventry City",
 "visitante": "Ipswich Town",
 "ids": [
@@ -6443,7 +6467,7 @@ null
 "373"
 ],
 "goles": [
-"0",
+"2",
 "0"
 ],
 "es": false
@@ -7239,15 +7263,15 @@ null
 "id": "401936406",
 "utc": "2026-12-01T20:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "Copa del Rey",
 "local": "CD Extremadura",
 "visitante": "Real Betis",
 "en_casa": false,
 "estadio": "Francisco de la Hera",
 "goles": [
-null,
-null
+"1",
+"3"
 ]
 },
 {
@@ -7916,15 +7940,15 @@ null
 "id": "401936399",
 "utc": "2026-12-01T20:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "Copa del Rey",
 "local": "Numancia",
 "visitante": "Athletic Club",
 "en_casa": false,
 "estadio": "Los Pajaritos",
 "goles": [
-null,
-null
+"0",
+"2"
 ]
 },
 {
