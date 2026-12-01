@@ -167,3 +167,10 @@ Nombre más común entre las personas que viven hoy en España según su década
 **Pantalla:** 20 personas se apellidan Chimenea.
 **Cierre:** ¿Tu apellido es navideño? · cuantossellaman.es
 **Descripción:** ¿Conoces a algún Pavo o a alguna Chimenea? 🎄 Datos del INE #navidad #apellidos #curiosidades #españa #sabiasque
+
+## 24. «¿A cuántos te toca felicitar en diciembre?»
+
+**Santos (santoral de la web):** 4 Bárbara 21.224 · 8 Concepción 123.055 · 8 Inmaculada 76.016 · 13 Lucía 222.807 · 18 Esperanza 39.959 · 26 Esteban 28.434
+**Pantalla:** el 27, San Juan Evangelista: 298.933 Juanes. Las Concepción tienen 69 años de media; las Lucía, 26.
+**Cierre:** ¿A quién felicitas tú? · cuantossellaman.es
+**Descripción:** Apunta en el calendario 🗓️ Datos del INE #santos #diciembre #nombres #curiosidades #españa

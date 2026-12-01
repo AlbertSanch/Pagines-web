@@ -56,6 +56,11 @@ const VIDEOS = {
     rondas: [['pieza-lego', 'monopoly'], ['barbie', 'playmobil'], ['game-boy', 'tetris'], ['tamagotchi', 'playstation']],
     cierre: ['¿Cuántas has acertado? Un reto nuevo cada día', 'quefueantes.es']
   },
+  '10-espana-reciente': {
+    gancho: ['¿Qué pasó antes en España?', 'Especial puente de la Constitución'],
+    rondas: [['golpe-23f', 'constitucion-1978'], ['seat-600', 'primeras-emisiones-tve'], ['espana-cee', 'mundial-espana-1982'], ['llegada-euro', 'operacion-triunfo']],
+    cierre: ['¿Cuántas has acertado? Un reto nuevo cada día', 'quefueantes.es']
+  },
   '7-antiguos': {
     gancho: ['¿Qué fue antes?', 'Nivel difícil: historia antigua'],
     rondas: [['gran-piramide-guiza', 'invencion-rueda'], ['fundacion-roma', 'primeros-juegos-olimpicos-antiguos'], ['erupcion-vesubio-pompeya', 'asesinato-julio-cesar'], ['invencion-papel', 'erupcion-vesubio-pompeya']],
