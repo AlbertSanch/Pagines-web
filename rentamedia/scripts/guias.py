@@ -21,7 +21,36 @@ GUIAS = [
      "Qué parte de la renta de los hogares viene del salario, de las pensiones y de las prestaciones, por comunidades."),
     ("desigualdad-de-renta", "Desigualdad de renta en España: índice de Gini por comunidades",
      "Qué es el índice de Gini y la ratio P80/P20, cuánta desigualdad hay en cada comunidad y la distancia entre municipios."),
+    ("donde-estan-los-municipios-mas-ricos", "Dónde están los municipios más ricos y los más pobres de España",
+     "En qué provincias y comunidades se concentran los 100 municipios con más renta por persona y los 100 con menos, según el INE."),
+    ("renta-de-las-capitales-de-provincia", "La renta de las 50 capitales de provincia, de mayor a menor",
+     "Ranking de las capitales de provincia por renta neta media por persona y cuánto más ganan que el resto de su provincia."),
+    ("renta-pueblos-y-ciudades", "¿Hay más renta en los pueblos o en las ciudades?",
+     "La renta por persona y por hogar según el tamaño del municipio, y por qué los pueblos más pequeños salen mejor de lo que parece."),
+    ("cuanto-ha-subido-la-renta", "Cuánto ha subido la renta desde 2021 en cada comunidad y municipio",
+     "La evolución de la renta neta media por persona desde 2021: comunidades, y los municipios de más de 10.000 habitantes donde más y menos ha subido."),
+    ("cuanto-se-lleva-el-alquiler", "Qué parte de la renta de un hogar se lleva el alquiler",
+     "El alquiler mediano comparado con la renta media de los hogares en cada municipio: dónde pesa más y dónde menos, con datos de Hacienda y del INE."),
 ]
+
+
+CAPITALES = {"01": "Vitoria", "02": "Albacete", "03": "Alicante", "04": "Almería", "05": "Ávila", "06": "Badajoz", "07": "Palma",
+             "08": "Barcelona", "09": "Burgos", "10": "Cáceres", "11": "Cádiz", "12": "Castelló", "13": "Ciudad Real",
+             "14": "Córdoba", "15": "Coruña", "16": "Cuenca", "17": "Girona", "18": "Granada", "19": "Guadalajara", "20": "Donostia",
+             "21": "Huelva", "22": "Huesca", "23": "Jaén", "24": "León", "25": "Lleida", "26": "Logroño", "27": "Lugo", "28": "Madrid",
+             "29": "Málaga", "30": "Murcia", "31": "Pamplona", "32": "Ourense", "33": "Oviedo", "34": "Palencia", "35": "Las Palmas de Gran Canaria",
+             "36": "Pontevedra", "37": "Salamanca", "38": "Santa Cruz de Tenerife", "39": "Santander", "40": "Segovia", "41": "Sevilla",
+             "42": "Soria", "43": "Tarragona", "44": "Teruel", "45": "Toledo", "46": "València", "47": "Valladolid", "48": "Bilbao",
+             "49": "Zamora", "50": "Zaragoza"}
+
+
+def g_lista(xs):
+    return ", ".join(xs[:-1]) + " y " + xs[-1] if len(xs) > 1 else "".join(xs)
+
+
+def _norm(t):
+    import unicodedata
+    return unicodedata.normalize("NFD", t.lower()).encode("ascii", "ignore").decode()
 
 
 def generar(g, T, con_dato, anios):
@@ -227,6 +256,194 @@ def generar(g, T, con_dato, anios):
         ("¿Qué comunidad es la más desigual?",
          f"{mas_d['nombre']}, con un índice de Gini de {g.dec(mas_d['gini'])} en {u}."),
     ])
+
+
+    # ================================================= análisis (datos del INE y de Hacienda ya cruzados)
+    import statistics as st
+    P = g.PROVINCIAS
+    Dm, Fm = T["mun_demografia"], T["mun_fuentes"]
+    nombre_cc = {ine: nombre for ine, nombre in g.COMUNIDADES.items()}
+    cc_de = lambda m: nombre_cc.get(P[m["prov"]][2], P[m["prov"]][2])  # noqa: E731
+    enl = lambda m: f'<a href="{g.ruta_mun(m)}">{escape(m["nombre"])}</a>'  # noqa: E731
+
+    def contar(lista, clave):
+        c = {}
+        for m in lista:
+            c[clave(m)] = c.get(clave(m), 0) + 1
+        return sorted(c.items(), key=lambda x: -x[1])
+
+    # ------------------------------------------------ 6. dónde están los más ricos y los más pobres
+    top, cola = grandes[:100], grandes[-100:]
+    cc_top, cc_cola = contar(top, cc_de), contar(cola, cc_de)
+    art = lambda c: ("la " if c.startswith(("Comunidad", "Comunitat", "Región")) else "el " if c == "País Vasco" else "") + c  # noqa: E731
+    pv_top, pv_cola = contar(top, lambda m: P[m["prov"]][1]), contar(cola, lambda m: P[m["prov"]][1])
+    tres = sum(v for _, v in cc_top[:3])
+    lista_cc = lambda c: ", ".join(f"{escape(k)} ({v})" for k, v in c)  # noqa: E731
+    sin_top = sorted(set(nombre_cc[c] for c in nombre_cc if c not in ("Ceuta", "Melilla")) - {k for k, _ in cc_top})
+    tabla = lambda ms: "".join(f'<tr><td>{i}</td><td>{enl(m)}</td><td>{escape(P[m["prov"]][1])}</td><td class="num">{g.euros(m["renta"])}</td></tr>' for i, m in enumerate(ms, 1))  # noqa: E731
+    cuerpo = f"""<p class="lead">De los 100 municipios de más de {g.n(g.MIN_HAB_RANKING)} habitantes con más renta neta por persona en {u}, <strong>{tres} están en {escape(art(cc_top[0][0]))}, {escape(art(cc_top[1][0]))} y {escape(art(cc_top[2][0]))}</strong>. En el otro extremo, {cc_cola[0][1]} de los 100 con menos renta están en {escape(art(cc_cola[0][0]))}.</p>
+<div class="content">
+<h2>Los 100 más ricos, por comunidades</h2>
+<p>{lista_cc(cc_top)}. {f"No hay ninguno en {', '.join(escape(x) for x in sin_top)}." if sin_top else ""}</p>
+<p>Por provincias, los que más ponen en la lista son {lista_cc(pv_top[:5])}. Muchos son municipios de las afueras de las grandes ciudades, como los del norte y el oeste de Madrid, los del entorno de Barcelona o los del Gran Bilbao, y otros tantos son pueblos de Gipuzkoa.</p>
+<h2>Los 100 más pobres, por comunidades</h2>
+<p>{lista_cc(cc_cola)}. Por provincias: {lista_cc(pv_cola[:6])}.</p>
+<p>La distancia entre los dos extremos es grande: el primero de la lista, {enl(top[0])}, tiene {g.euros(top[0]['renta'])} por persona, y el último, {enl(cola[-1])}, {g.euros(cola[-1]['renta'])}. Son {g.dec(top[0]['renta'] / cola[-1]['renta'])} veces más.</p>
+<h2>Ojo: no es lo mismo renta que riqueza</h2>
+<p>Estas cifras miden ingresos anuales (sueldos, pensiones, prestaciones, rentas del capital) después de impuestos, divididos entre todos los habitantes. No miden el patrimonio, como las casas, las tierras o los ahorros, ni descuentan el coste de la vida: un municipio puede tener menos renta pero también una vivienda mucho más barata.</p>
+</div>
+<h2>Los 25 primeros</h2>
+<div class="table-wrap"><table class="data ranking"><thead><tr><th>#</th><th>Municipio</th><th>Provincia</th><th class="num">Por persona</th></tr></thead><tbody>{tabla(top[:25])}</tbody></table></div>
+<div class="content"><p>La lista completa está en los <a href="/municipios-mas-ricos-de-espana/">municipios más ricos</a> y los <a href="/municipios-mas-pobres-de-espana/">más pobres de España</a>.</p></div>"""
+    publicar(GUIAS[5][0], GUIAS[5][1], GUIAS[5][2], cuerpo, [
+        ("¿Dónde están los municipios más ricos de España?",
+         f"Sobre todo en {cc_top[0][0]}, {cc_top[1][0]} y {cc_top[2][0]}: {tres} de los 100 municipios de más de {g.n(g.MIN_HAB_RANKING)} habitantes con más renta por persona en {u}."),
+        ("¿Y los más pobres?", f"{cc_cola[0][1]} de los 100 con menos renta por persona están en {art(cc_cola[0][0])}, según el INE ({u})."),
+        ("¿La renta mide la riqueza?", "No. Mide los ingresos de un año después de impuestos; el patrimonio (viviendas, ahorros) no entra."),
+    ])
+
+    # ------------------------------------------------ 7. capitales de provincia
+    caps = []
+    for p, nom in CAPITALES.items():
+        cands = [m for m in con_dato if m["prov"] == p and _norm(nom)[:5] in _norm(m["nombre"])]
+        if cands:
+            m = max(cands, key=lambda m: m["poblacion"] or 0)
+            prov = g.agregado(T, g.clave_prov(p))[-1]
+            if prov:
+                caps.append((m, prov))
+    caps.sort(key=lambda x: -x[0]["renta"])
+    debajo = [m for m, pv in caps if m["renta"] < pv]
+    mas_dif = max(caps, key=lambda x: x[0]["renta"] / x[1])
+    menos_dif = sorted(caps, key=lambda x: x[0]["renta"] / x[1])[:3]
+    filas = "".join(f'<tr><td>{i}</td><td>{enl(m)}</td><td class="num">{g.euros(m["renta"])}</td><td class="num">{g.euros(pv)}</td>'
+                    f'<td class="num">{"+" if m["renta"] >= pv else ""}{g.pct((m["renta"] / pv - 1) * 100)}</td></tr>' for i, (m, pv) in enumerate(caps, 1))
+    cuerpo = f"""<p class="lead">La capital de provincia con más renta neta por persona en {u} es <strong>{escape(caps[0][0]['nombre'])}</strong> ({g.euros(caps[0][0]['renta'])}) y la que menos, <strong>{escape(caps[-1][0]['nombre'])}</strong> ({g.euros(caps[-1][0]['renta'])}). {"Y todas, sin excepción, superan la media de su provincia." if not debajo else f"{len(debajo)} quedan por debajo de la media de su provincia."}</p>
+<div class="content">
+<h2>Por qué la capital suele tener más renta</h2>
+<p>En las capitales se concentran la administración pública, los hospitales, las universidades y buena parte de los servicios, y en los pueblos de alrededor suele vivir más gente mayor, con más peso de las pensiones en los ingresos. La diferencia es mayor en las provincias con muchos municipios rurales: en {escape(mas_dif[0]['nombre'])} la renta por persona es un {g.pct((mas_dif[0]['renta'] / mas_dif[1] - 1) * 100, 0)} más alta que la media de su provincia.</p>
+<p>En cambio, donde hay otras zonas con mucha renta fuera de la capital, la diferencia casi desaparece: {g_lista([f"{escape(m['nombre'])} ({'+' if m['renta'] >= pv else ''}{g.pct((m['renta'] / pv - 1) * 100)})" for m, pv in menos_dif])} apenas superan la media de su provincia.</p>
+</div>
+<div class="table-wrap"><table class="data ranking"><thead><tr><th>#</th><th>Capital</th><th class="num">Renta por persona</th><th class="num">Media de la provincia</th><th class="num">Diferencia</th></tr></thead><tbody>{filas}</tbody></table></div>
+<div class="content"><p>Ceuta y Melilla no están en la tabla porque son a la vez ciudad y territorio. Para comparar con otras ciudades grandes, mira el ranking de <a href="/ciudades-mas-ricas-de-espana/">ciudades más ricas de España</a>.</p></div>"""
+    publicar(GUIAS[6][0], GUIAS[6][1], GUIAS[6][2], cuerpo, [
+        ("¿Cuál es la capital de provincia más rica de España?", f"{caps[0][0]['nombre']}, con {g.euros(caps[0][0]['renta'])} netos por persona en {u}, según el INE."),
+        ("¿Y la que tiene menos renta?", f"{caps[-1][0]['nombre']}, con {g.euros(caps[-1][0]['renta'])} por persona en {u}."),
+        ("¿Las capitales tienen más renta que su provincia?",
+         "Sí, todas las capitales de provincia superan la renta media de su provincia." if not debajo else f"La mayoría; {len(debajo)} quedan por debajo."),
+    ])
+
+    # ------------------------------------------------ 8. pueblos y ciudades
+    bandas = [(0, 1000, "Menos de 1.000"), (1000, 5000, "De 1.000 a 5.000"), (5000, 20000, "De 5.000 a 20.000"),
+              (20000, 100000, "De 20.000 a 100.000"), (100000, 10 ** 9, "Más de 100.000")]
+    filas_b, B = "", []
+    for a, b, et in bandas:
+        xs = [m for m in con_dato if m["poblacion"] and a <= m["poblacion"] < b]
+        med = lambda f: st.median(v for m in xs if (v := f(m)) is not None)  # noqa: E731
+        fila = {"et": et, "n": len(xs), "pob": sum(m["poblacion"] for m in xs), "persona": med(lambda m: m["renta"]),
+                "hogar": med(lambda m: m["hogar"]), "edad": med(lambda m: Dm.ultimo(m["cod"], "Edad media de la población")),
+                "mayores": med(lambda m: Dm.ultimo(m["cod"], "Porcentaje de población de 65 y más años")),
+                "tam": med(lambda m: Dm.ultimo(m["cod"], "Tamaño medio del hogar")),
+                "pens": med(lambda m: Fm.ultimo(m["cod"], "Fuente de ingreso: pensiones"))}
+        B.append(fila)
+        filas_b += (f'<tr><td>{et}</td><td class="num">{g.n(fila["n"])}</td><td class="num">{g.euros(fila["persona"])}</td><td class="num">{g.euros(fila["hogar"])}</td>'
+                    f'<td class="num">{g.dec(fila["edad"])}</td><td class="num">{g.pct(fila["mayores"])}</td><td class="num">{g.dec(fila["tam"])}</td><td class="num">{g.pct(fila["pens"])}</td></tr>')
+    peq, med2, gran = B[0], B[1], B[-1]
+    total_pob = sum(x["pob"] for x in B)
+    cuerpo = f"""<p class="lead">El municipio típico de más de 100.000 habitantes tiene una renta de {g.euros(gran['persona'])} por persona, y el de menos de 1.000, {g.euros(peq['persona'])}. {"Los pueblos más pequeños salen por encima de los de 1.000 a 5.000 habitantes (" + g.euros(med2['persona']) + "): no es que se gane más, es que viven pocas personas por casa y muchas son jubiladas." if peq['persona'] > med2['persona'] else ""}</p>
+<div class="table-wrap"><table class="data"><thead><tr><th>Habitantes</th><th class="num">Municipios</th><th class="num">Renta por persona</th><th class="num">Renta por hogar</th><th class="num">Edad media</th><th class="num">Mayores de 65</th><th class="num">Personas por hogar</th><th class="num">Peso de las pensiones</th></tr></thead><tbody>{filas_b}</tbody></table></div>
+<div class="content">
+<p>Cada cifra es la del municipio mediano de su grupo: la mitad de los municipios está por encima y la otra mitad por debajo. Así un pueblo con unos pocos vecinos muy ricos no mueve el resultado.</p>
+<h2>La trampa de la renta por persona en los pueblos</h2>
+<p>En los municipios de menos de 1.000 habitantes la edad media es de {g.dec(peq['edad'])} años, el {g.pct(peq['mayores'])} de los vecinos tiene más de 65 y en cada casa viven {g.dec(peq['tam'])} personas de media. Hay muy pocos niños, que cuentan como personas pero no tienen ingresos, y muchas pensiones, que son ingresos fijos: el {g.pct(peq['pens'])} de la renta de estos hogares viene de pensiones, frente al {g.pct(gran['pens'])} en las ciudades grandes.</p>
+<p>Por eso, si miramos la renta <strong>por hogar</strong>, el orden cambia: el hogar típico de un pueblo pequeño ingresa {g.euros(peq['hogar'])} al año y el de una ciudad de más de 100.000 habitantes, {g.euros(gran['hogar'])}. Las dos formas de medir son correctas, pero responden a preguntas distintas (lo explicamos en <a href="/guias/renta-por-persona-o-por-hogar/">renta por persona o por hogar</a>).</p>
+<h2>Muchos pueblos, poca gente</h2>
+<p>Los {g.n(peq['n'])} municipios de menos de 1.000 habitantes son más de la mitad de los de España, pero en ellos vive solo el {g.pct(peq['pob'] / total_pob * 100)} de la población. En las {g.n(gran['n'])} ciudades de más de 100.000 vive el {g.pct(gran['pob'] / total_pob * 100)}.</p>
+</div>"""
+    publicar(GUIAS[7][0], GUIAS[7][1], GUIAS[7][2], cuerpo, [
+        ("¿Se gana más en las ciudades que en los pueblos?",
+         f"Por hogar, sí: el hogar típico de una ciudad de más de 100.000 habitantes ingresa {g.euros(gran['hogar'])} netos al año y el de un pueblo de menos de 1.000, {g.euros(peq['hogar'])} ({u})."),
+        ("¿Por qué algunos pueblos pequeños tienen una renta por persona alta?",
+         "Porque viven pocas personas por hogar, hay pocos niños y muchas pensiones: la renta se reparte entre menos gente."),
+        ("¿Cuánta gente vive en pueblos de menos de 1.000 habitantes?", f"El {g.pct(peq['pob'] / total_pob * 100)} de la población de los municipios con datos del INE."),
+    ])
+
+    # ------------------------------------------------ 9. cuánto ha subido la renta
+    i_ini = next(i for i, v in enumerate(serie_es) if v)  # primer año con el total de España (y de las comunidades)
+    a_ini = anios[i_ini]
+    sube = []
+    for c in ccaa:
+        v0 = c["serie"][i_ini]
+        if v0:
+            sube.append((c, (c["persona"] / v0 - 1) * 100, v0))
+    sube.sort(key=lambda x: -x[1])
+    es0 = serie_es[i_ini]
+    crec_es = (d["persona"] / es0 - 1) * 100 if es0 else None
+    diez = [m for m in con_dato if (m["poblacion"] or 0) >= 10000 and m["serie"][i_ini]]
+    for m in diez:
+        m["_crec"] = (m["renta"] / m["serie"][i_ini] - 1) * 100
+    diez.sort(key=lambda m: -m["_crec"])
+    med_crec = st.median(m["_crec"] for m in diez)
+    filas_c = "".join(f'<tr><td><a href="{c["ruta"]}">{escape(c["nombre"])}</a></td><td class="num">{g.euros(v0)}</td><td class="num">{g.euros(c["persona"])}</td><td class="num">+{g.pct(x)}</td></tr>' for c, x, v0 in sube)
+    tabla_m = lambda ms: "".join(f'<tr><td>{enl(m)}</td><td>{escape(P[m["prov"]][1])}</td><td class="num">{g.euros(m["serie"][i_ini])}</td><td class="num">{g.euros(m["renta"])}</td><td class="num">{"+" if m["_crec"] >= 0 else ""}{g.pct(m["_crec"])}</td></tr>' for m in ms)  # noqa: E731
+    islas = sum(1 for m in diez[:20] if P[m["prov"]][1] in ("Illes Balears", "Las Palmas", "Santa Cruz de Tenerife"))
+    cab_m = f'<thead><tr><th>Municipio</th><th>Provincia</th><th class="num">{a_ini}</th><th class="num">{u}</th><th class="num">Subida</th></tr></thead>'
+    cuerpo = f"""<p class="lead">Entre {a_ini} y {u}, la renta neta media por persona en España pasó de {g.euros(es0)} a {g.euros(d['persona'])}: un <strong>{g.pct(crec_es)} más</strong>. Son euros de cada año, sin descontar la subida de los precios.</p>
+<div class="content">
+<h2>Por comunidades</h2>
+<p>La que más ha subido es {escape(sube[0][0]['nombre'])} ({g.pct(sube[0][1])}) y la que menos, {escape(sube[-1][0]['nombre'])} ({g.pct(sube[-1][1])}).</p>
+</div>
+<div class="table-wrap"><table class="data"><thead><tr><th>Comunidad</th><th class="num">{a_ini}</th><th class="num">{u}</th><th class="num">Subida</th></tr></thead><tbody>{filas_c}</tbody></table></div>
+<div class="content">
+<h2>Los municipios donde más ha subido</h2>
+<p>Entre los {g.n(len(diez))} municipios de más de 10.000 habitantes, la subida típica ha sido del {g.pct(med_crec)}. {f"De los 20 que más han subido, {islas} están en Baleares o Canarias, casi todos municipios muy turísticos." if islas >= 8 else ""}</p>
+</div>
+<div class="table-wrap"><table class="data">{cab_m}<tbody>{tabla_m(diez[:15])}</tbody></table></div>
+<div class="content"><h2>Y donde menos</h2></div>
+<div class="table-wrap"><table class="data">{cab_m}<tbody>{tabla_m(list(reversed(diez[-15:])))}</tbody></table></div>
+<div class="content">
+<h2>¿Por qué desde {a_ini}?</h2>
+<p>El INE publica el Atlas de renta desde 2015, pero los totales de España y de cada comunidad con la metodología actual empiezan en {a_ini}. Para comparar todo con la misma base, usamos ese año también en los municipios.</p>
+</div>"""
+    publicar(GUIAS[8][0], GUIAS[8][1], GUIAS[8][2], cuerpo, [
+        (f"¿Cuánto ha subido la renta en España desde {a_ini}?", f"Un {g.pct(crec_es)}: de {g.euros(es0)} a {g.euros(d['persona'])} netos por persona en {u}, sin descontar la inflación."),
+        ("¿Qué comunidad ha subido más?", f"{sube[0][0]['nombre']}, un {g.pct(sube[0][1])} entre {a_ini} y {u}."),
+        ("¿Dónde ha subido más la renta?", f"Entre los municipios de más de 10.000 habitantes, en {diez[0]['nombre']} ({P[diez[0]['prov']][1]}): un {g.pct(diez[0]['_crec'])}."),
+    ])
+
+    # ------------------------------------------------ 10. cuánto se lleva el alquiler
+    A = g.ALQ
+    esf = []
+    if A:
+        anio_a = A["anios"][-1]
+        for m in con_dato:
+            f = g.alq_ultimo(A["mun"].get(m["cod"]))
+            if f and (f[g.I_N] or 0) >= g.MIN_VIV_ALQUILER_ANALISIS and m["hogar"]:
+                esf.append((f[g.I_EUR] * 12 / m["hogar"] * 100, m, f[g.I_EUR]))
+        esf.sort(key=lambda x: x[0])
+    if esf:
+        med_e = st.median(e for e, _, _ in esf)
+        grandes_c = sorted((x for x in esf if (x[1]["poblacion"] or 0) >= 200000), key=lambda x: -x[0])
+        fila_e = lambda x: f'<tr><td>{enl(x[1])}</td><td class="num">{g.euros(x[2])}</td><td class="num">{g.euros(x[1]["hogar"])}</td><td class="num">{g.pct(x[0])}</td></tr>'  # noqa: E731
+        cab_e = '<thead><tr><th>Municipio</th><th class="num">Alquiler mediano al mes</th><th class="num">Renta media por hogar al año</th><th class="num">Alquiler / renta</th></tr></thead>'
+        cuerpo = f"""<p class="lead">En el municipio típico con datos suficientes, pagar un año del alquiler mediano equivale al <strong>{g.pct(med_e)}</strong> de la renta neta media de sus hogares. Donde más pesa es en {enl(esf[-1][1])} ({g.pct(esf[-1][0])}) y donde menos, en {enl(esf[0][1])} ({g.pct(esf[0][0])}).</p>
+<div class="content">
+<h2>Cómo lo hemos calculado</h2>
+<p>Dividimos lo que cuesta un año del alquiler mediano de un piso en cada municipio (datos de Hacienda de {anio_a}, a partir de los contratos declarados) entre la renta neta media por hogar del INE de {u}. Solo entran los {g.n(len(esf))} municipios con al menos {g.n(g.MIN_VIV_ALQUILER_ANALISIS)} pisos alquilados declarados, para que la cifra sea fiable.</p>
+<p>Es una aproximación: la renta media es la de todos los hogares, también los que tienen casa en propiedad, y los inquilinos suelen ingresar menos que la media. El esfuerzo real de quien alquila es, por tanto, mayor que el de la tabla. Pero sirve para comparar municipios entre sí.</p>
+<h2>Las ciudades de más de 200.000 habitantes</h2>
+</div>
+<div class="table-wrap"><table class="data">{cab_e}<tbody>{"".join(fila_e(x) for x in grandes_c)}</tbody></table></div>
+<div class="content"><h2>Donde el alquiler pesa más</h2>
+<p>Muchos de los municipios de esta lista están en la costa o junto a las grandes ciudades, donde los alquileres son altos sin que la renta de los vecinos lo sea tanto.</p></div>
+<div class="table-wrap"><table class="data">{cab_e}<tbody>{"".join(fila_e(x) for x in reversed(esf[-15:]))}</tbody></table></div>
+<div class="content"><h2>Donde pesa menos</h2></div>
+<div class="table-wrap"><table class="data">{cab_e}<tbody>{"".join(fila_e(x) for x in esf[:15])}</tbody></table></div>
+<div class="content"><p>El precio del alquiler de cada municipio está en su página y en la sección de <a href="/alquiler/">alquiler</a>.</p></div>"""
+        publicar(GUIAS[9][0], GUIAS[9][1], GUIAS[9][2], cuerpo, [
+            ("¿Qué parte de la renta se va en el alquiler?", f"En el municipio típico, un año de alquiler mediano equivale al {g.pct(med_e)} de la renta neta media de los hogares ({anio_a} y {u})."),
+            ("¿En qué gran ciudad pesa más el alquiler?", f"En {grandes_c[0][1]['nombre']}: el alquiler mediano ({g.euros(grandes_c[0][2])} al mes) equivale al {g.pct(grandes_c[0][0])} de la renta media de un hogar." if grandes_c else "No hay datos suficientes."),
+            ("¿Es el esfuerzo real de quien alquila?", "Es una aproximación por lo bajo: la renta media incluye a los propietarios, y quienes alquilan suelen ingresar menos."),
+        ], (AEAT_IRPF,))
 
     # ------------------------------------------------ índice
     tarjetas = "".join(f'<a class="card" href="/guias/{s}/"><h3>{escape(t)}</h3><p>{escape(ds)}</p></a>' for s, t, ds in GUIAS)
