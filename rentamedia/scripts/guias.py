@@ -31,6 +31,10 @@ GUIAS = [
      "La evolución de la renta neta media por persona desde 2021: comunidades, y los municipios de más de 10.000 habitantes donde más y menos ha subido."),
     ("cuanto-se-lleva-el-alquiler", "Qué parte de la renta de un hogar se lleva el alquiler",
      "El alquiler mediano comparado con la renta media de los hogares en cada municipio: dónde pesa más y dónde menos, con datos de Hacienda y del INE."),
+    ("pensiones-o-salarios", "Los municipios que viven más de pensiones que de salarios",
+     "Dónde las pensiones aportan más renta a los hogares que el trabajo asalariado: cuántos municipios son, en qué provincias están y cómo son."),
+    ("cuanto-se-paga-en-impuestos", "Cuánto se paga en impuestos y cotizaciones en cada municipio",
+     "La diferencia entre la renta bruta y la neta de cada municipio: dónde se lleva más el IRPF y la Seguridad Social, y por qué."),
 ]
 
 
@@ -444,6 +448,73 @@ def generar(g, T, con_dato, anios):
             ("¿En qué gran ciudad pesa más el alquiler?", f"En {grandes_c[0][1]['nombre']}: el alquiler mediano ({g.euros(grandes_c[0][2])} al mes) equivale al {g.pct(grandes_c[0][0])} de la renta media de un hogar." if grandes_c else "No hay datos suficientes."),
             ("¿Es el esfuerzo real de quien alquila?", "Es una aproximación por lo bajo: la renta media incluye a los propietarios, y quienes alquilan suelen ingresar menos."),
         ], (AEAT_IRPF,))
+
+    # ------------------------------------------------ 11. pensiones o salarios
+    sal = lambda m: Fm.ultimo(m["cod"], "Fuente de ingreso: salario")  # noqa: E731
+    pen = lambda m: Fm.ultimo(m["cod"], "Fuente de ingreso: pensiones")  # noqa: E731
+    con_f = [m for m in con_dato if sal(m) is not None and pen(m) is not None]
+    pm = [m for m in con_f if pen(m) > sal(m)]
+    if pm:
+        pv_pm = contar(pm, lambda m: P[m["prov"]][1])
+        pob_pm = sum(m["poblacion"] or 0 for m in pm)
+        med_pm = lambda f: st.median(v for m in pm if (v := f(m)) is not None)  # noqa: E731
+        edad_pm = med_pm(lambda m: Dm.ultimo(m["cod"], "Edad media de la población"))
+        may_pm = med_pm(lambda m: Dm.ultimo(m["cod"], "Porcentaje de población de 65 y más años"))
+        pob_med = st.median(m["poblacion"] for m in pm if m["poblacion"])
+        mayores5 = sorted((m for m in pm if (m["poblacion"] or 0) >= 5000), key=lambda m: -(m["poblacion"] or 0))
+        filas_p = "".join(f'<tr><td>{enl(m)}</td><td>{escape(P[m["prov"]][1])}</td><td class="num">{g.n(m["poblacion"])}</td><td class="num">{g.pct(pen(m))}</td><td class="num">{g.pct(sal(m))}</td></tr>'
+                          for m in sorted(pm, key=lambda m: -(m["poblacion"] or 0))[:25])
+        cuerpo = f"""<p class="lead">En España, el {g.pct(d['fuentes']['Salarios'])} de la renta bruta de los hogares viene de los salarios y el {g.pct(d['fuentes']['Pensiones'])} de las pensiones. Pero hay <strong>{g.n(len(pm))} municipios</strong> (de {g.n(len(con_f))} con datos) donde las pensiones aportan más que el trabajo asalariado.</p>
+<div class="content">
+<h2>Cómo son estos municipios</h2>
+<p>Son casi todos pueblos pequeños: el mediano tiene {g.n(pob_med)} habitantes, una edad media de {g.dec(edad_pm)} años y un {g.pct(may_pm)} de vecinos mayores de 65. Entre todos suman {g.n(pob_pm)} habitantes, el {g.pct(pob_pm / sum(m['poblacion'] or 0 for m in con_f) * 100)} de la población. {f"Solo {len(mayores5)} pasan de 5.000 habitantes: {g_lista([escape(m['nombre']) for m in mayores5])}." if mayores5 else "Ninguno pasa de 5.000 habitantes."}</p>
+<h2>En qué provincias están</h2>
+<p>{", ".join(f"{escape(k)} ({v})" for k, v in pv_pm[:8])}. Son sobre todo provincias del interior y del noroeste, con muchos pueblos envejecidos.</p>
+<h2>Qué significa para la renta</h2>
+<p>Que vivan de pensiones no quiere decir que su renta por persona sea baja: como viven pocas personas por hogar y casi no hay niños, la renta se reparte entre menos gente (lo explicamos en <a href="/guias/renta-pueblos-y-ciudades/">pueblos y ciudades</a>). Lo que sí indica es una población muy envejecida.</p>
+</div>
+<h2>Los más poblados</h2>
+<div class="table-wrap"><table class="data"><thead><tr><th>Municipio</th><th>Provincia</th><th class="num">Habitantes</th><th class="num">Pensiones</th><th class="num">Salarios</th></tr></thead><tbody>{filas_p}</tbody></table></div>
+<div class="content"><p>Los porcentajes son la parte de la renta bruta de los hogares que viene de cada fuente, según el INE ({u}). El resto son otras prestaciones, como el paro, y otros ingresos, como el trabajo por cuenta propia, los alquileres o los intereses. Más detalle en <a href="/guias/renta-y-salario/">renta y salario</a>.</p></div>"""
+        publicar(GUIAS[10][0], GUIAS[10][1], GUIAS[10][2], cuerpo, [
+            ("¿En cuántos municipios pesan más las pensiones que los salarios?", f"En {g.n(len(pm))} de los {g.n(len(con_f))} municipios con datos del INE ({u})."),
+            ("¿En qué provincias hay más?", f"{pv_pm[0][0]} ({pv_pm[0][1]} municipios), {pv_pm[1][0]} ({pv_pm[1][1]}) y {pv_pm[2][0]} ({pv_pm[2][1]})."),
+            ("¿Qué parte de la renta viene de las pensiones en España?", f"El {g.pct(d['fuentes']['Pensiones'])} de la renta bruta de los hogares en {u}; los salarios, el {g.pct(d['fuentes']['Salarios'])}."),
+        ])
+
+    # ------------------------------------------------ 12. impuestos y cotizaciones
+    xs = [m for m in con_dato if m["bruta"] and m["renta"] and (m["poblacion"] or 0) >= 10000]
+    for m in xs:
+        m["_imp"] = (1 - m["renta"] / m["bruta"]) * 100
+    xs.sort(key=lambda m: -m["_imp"])
+    med_imp = st.median(m["_imp"] for m in xs)
+    imp_es = (d["bruta"] - d["persona"]) / d["bruta"] * 100
+    quint = sorted(xs, key=lambda m: m["bruta"])
+    k = len(quint) // 5
+    q_bajo, q_alto = st.median(m["_imp"] for m in quint[:k]), st.median(m["_imp"] for m in quint[-k:])
+    fila_i = lambda m: f'<tr><td>{enl(m)}</td><td>{escape(P[m["prov"]][1])}</td><td class="num">{g.euros(m["bruta"])}</td><td class="num">{g.euros(m["renta"])}</td><td class="num">{g.pct(m["_imp"])}</td></tr>'  # noqa: E731
+    cab_i = '<thead><tr><th>Municipio</th><th>Provincia</th><th class="num">Bruta por persona</th><th class="num">Neta por persona</th><th class="num">Se va en impuestos</th></tr></thead>'
+    cm = [m for m in xs if m["prov"] in ("51", "52")]
+    cuerpo = f"""<p class="lead">La renta bruta es lo que se ingresa antes de pagar el IRPF y las cotizaciones a la Seguridad Social; la neta, lo que queda después. En España, la diferencia es del <strong>{g.pct(imp_es)}</strong>: de {g.euros(d['bruta'])} brutos por persona quedan {g.euros(d['persona'])} netos ({u}).</p>
+<div class="content">
+<h2>Cuanta más renta, más porcentaje</h2>
+<p>El IRPF es progresivo: el tipo sube a medida que sube la renta. Se ve muy claro municipio a municipio. Entre los de más de 10.000 habitantes, en el 20 % con menos renta bruta se va de media el {g.pct(q_bajo)} en impuestos y cotizaciones, y en el 20 % con más, el {g.pct(q_alto)}. El municipio típico se queda en el {g.pct(med_imp)}.</p>
+{f"<p>Ceuta y Melilla salen con los porcentajes más bajos porque sus residentes tienen una bonificación especial en el IRPF.</p>" if cm else ""}
+</div>
+<h2>Donde más se paga</h2>
+<div class="table-wrap"><table class="data">{cab_i}<tbody>{"".join(fila_i(m) for m in xs[:15])}</tbody></table></div>
+<div class="content"><p>Son los mismos que encabezan los <a href="/municipios-mas-ricos-de-espana/">municipios más ricos</a>: no pagan más porque haya otros impuestos, sino porque ingresan más y les toca un tipo de IRPF más alto.</p></div>
+<h2>Donde menos</h2>
+<div class="table-wrap"><table class="data">{cab_i}<tbody>{"".join(fila_i(m) for m in reversed(xs[-15:]))}</tbody></table></div>
+<div class="content">
+<h2>Qué entra en la cuenta</h2>
+<p>La diferencia entre bruta y neta incluye el IRPF y las cotizaciones sociales que paga el trabajador. No incluye el IVA ni otros impuestos sobre el consumo o el patrimonio, como el IBI. Tampoco las cotizaciones que paga la empresa, que no llegan a aparecer en la renta de los hogares.</p>
+</div>"""
+    publicar(GUIAS[11][0], GUIAS[11][1], GUIAS[11][2], cuerpo, [
+        ("¿Cuánto se paga de media en impuestos sobre la renta en España?", f"Entre IRPF y cotizaciones, el {g.pct(imp_es)} de la renta bruta de los hogares en {u}, según el INE."),
+        ("¿Dónde se paga más?", f"Entre los municipios de más de 10.000 habitantes, en {xs[0]['nombre']}: el {g.pct(xs[0]['_imp'])} de su renta bruta."),
+        ("¿Incluye el IVA?", "No. Solo el IRPF y las cotizaciones sociales del trabajador, que son lo que separa la renta bruta de la neta."),
+    ])
 
     # ------------------------------------------------ índice
     tarjetas = "".join(f'<a class="card" href="/guias/{s}/"><h3>{escape(t)}</h3><p>{escape(ds)}</p></a>' for s, t, ds in GUIAS)
