@@ -31,6 +31,7 @@ DATOS = RAIZ / "data"
 WEB = RAIZ / "web"
 PLANTILLA = RAIZ / "plantilla"
 DOMINIO = "https://rentamedia.es"
+INDEXNOW = "800cb7dff4418cc770413eca09c7a5d7"  # clave pública de IndexNow: el robot avisa a Bing de las páginas que cambian
 SITIO = "Renta Media"
 VERSION = "5"
 ADSENSE = "ca-pub-8810566450749484"  # la misma cuenta que Ahorrómetro y ¿Cuántos se llaman?
@@ -1492,6 +1493,7 @@ def main():
     (WEB / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"  <url><loc>{DOMINIO}{u}</loc><lastmod>{lastmod(u, hoy)}</lastmod></url>\n" for u in urls) + "</urlset>\n",
                                      encoding="utf-8")
+    (WEB / f"{INDEXNOW}.txt").write_text(INDEXNOW + "\n", encoding="utf-8")  # clave de IndexNow (Bing, Yandex…)
     (WEB / "ads.txt").write_text(f"google.com, {ADSENSE.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n", encoding="utf-8")
     (WEB / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /indice/\n\nSitemap: {DOMINIO}/sitemap.xml\n", encoding="utf-8")
     print(f"Web generada: {len(municipios)} municipios ({len(con_dato)} con renta de {anios[-1]}), {len(rutas)} páginas más, "
