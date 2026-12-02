@@ -33,6 +33,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 WEB = RAIZ / "web"
 PLANTILLA = RAIZ / "plantilla"
 DOMINIO = "https://festivosde.es"
+INDEXNOW = "d418f6cc1aa95fb9fcbf7e59ae160dd8"  # clave pública de IndexNow: el robot avisa a Bing de las páginas que cambian
 CUANTOS_DIAS = "https://cuantosdiasfaltan.es"
 SITIO = "Festivos de"
 VERSION = "17"
@@ -1875,6 +1876,7 @@ def main():
                                      + "".join(f"<url><loc>{DOMINIO}{r}</loc><lastmod>{hoy}</lastmod></url>\n" for r in rutas_sitemap)
                                      + "</urlset>\n", encoding="utf-8")
     (WEB / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {DOMINIO}/sitemap.xml\n", encoding="utf-8")
+    (WEB / f"{INDEXNOW}.txt").write_text(INDEXNOW + "\n", encoding="utf-8")  # clave de IndexNow (Bing, Yandex…)
     (WEB / "ads.txt").write_text(f"google.com, {ADSENSE.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n", encoding="utf-8")
     print(f"Web generada: {len(info)} municipios ({indexables} con fiestas locales, indexables), "
           f"{len(por_prov)} provincias, {len(COMUNIDADES)} comunidades, años {ANIOS}.")
