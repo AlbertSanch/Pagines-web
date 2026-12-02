@@ -79,3 +79,15 @@ jobs:
             sleep 5
           done
           exit 1
+      - name: Avisar a Bing de las páginas cambiadas (IndexNow)
+        if: success()
+        continue-on-error: true
+        run: |
+          if [ "$(git log -1 --format=%s)" != "Festivos: actualizar datos y web" ]; then echo "Nada publicado"; exit 0; fi
+          clave=$(grep -oP '^INDEXNOW = "\K[0-9a-f]+' festivos/scripts/generar_web.py)
+          git diff --name-only HEAD~1 HEAD -- festivos/web | grep '/index.html$' | sed 's#^festivos/web#https://festivosde.es#; s#index.html$##' | head -9000 > urls.txt
+          n=$(wc -l < urls.txt); echo "Páginas cambiadas: $n"
+          [ "$n" -gt 0 ] || exit 0
+          sleep 120  # que Cloudflare Pages termine de publicar
+          python3 -c "import json,sys; print(json.dumps({'host':'festivosde.es','key':sys.argv[1],'keyLocation':'https://festivosde.es/'+sys.argv[1]+'.txt','urlList':open('urls.txt').read().split()}))" "$clave" > indexnow.json
+          curl -s -o /dev/null -w "IndexNow: HTTP %{http_code}\n" -H "Content-Type: application/json; charset=utf-8" --data @indexnow.json https://api.indexnow.org/indexnow
