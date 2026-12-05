@@ -1649,7 +1649,7 @@
 ],
 "2027": []
 },
-"descargado": "2026-12-04",
+"descargado": "2026-12-05",
 "madrid": [
 {
 "id": "401898187",
@@ -2103,8 +2103,8 @@ null
 },
 {
 "id": "401882749",
-"utc": "2027-01-03T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-03T15:15Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Real Madrid",
@@ -2870,8 +2870,8 @@ null
 },
 {
 "id": "401882754",
-"utc": "2027-01-03T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-02T20:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Espanyol",
@@ -4715,8 +4715,8 @@ null
 },
 {
 "id": "401882750",
-"utc": "2027-01-03T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-02T13:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Rayo Vallecano",
@@ -5493,8 +5493,8 @@ null
 "competicion": "LaLiga",
 "utc": "2026-12-05T13:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "10'",
 "local": "Racing Santander",
 "visitante": "Deportivo La Coruña",
 "ids": [
@@ -7046,8 +7046,8 @@ null
 },
 {
 "id": "401882756",
-"utc": "2027-01-03T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-04T20:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Real Betis",
@@ -7738,8 +7738,8 @@ null
 },
 {
 "id": "401882751",
-"utc": "2027-01-03T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-03T17:30Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Racing Santander",
@@ -8385,8 +8385,8 @@ null
 },
 {
 "id": "401882747",
-"utc": "2027-01-03T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-03T13:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Villarreal",
@@ -9017,8 +9017,8 @@ null
 },
 {
 "id": "401882753",
-"utc": "2027-01-03T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-02T15:15Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Levante",
@@ -9679,8 +9679,8 @@ null
 },
 {
 "id": "401882752",
-"utc": "2027-01-03T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-03T17:30Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Málaga",
@@ -10387,7 +10387,7 @@ null
 {
 "id": "401882755",
 "utc": "2027-01-03T20:00Z",
-"hora_valida": false,
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Celta Vigo",
