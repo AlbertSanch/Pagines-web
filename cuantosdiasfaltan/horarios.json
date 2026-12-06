@@ -2030,15 +2030,15 @@
 "id": "401882785",
 "utc": "2026-12-06T15:15Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "LALIGA",
 "local": "Athletic Club",
 "visitante": "Real Madrid",
 "en_casa": false,
 "estadio": "San Mamés",
 "goles": [
-null,
-null
+"1",
+"1"
 ]
 },
 {
@@ -4124,9 +4124,9 @@ null
 "id": "186881",
 "gira": "WTA",
 "torneo": "Open Angers Loire Trélazé",
-"utc": "2026-12-06T14:00Z",
+"utc": "2026-12-06T14:25Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Final",
 "pista": "Central",
 "jugadores": [
@@ -4134,15 +4134,23 @@ null
 "id": "14566",
 "n": "Aliona Falei",
 "pais": "Bielorrusia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+7,
+6,
+4
+]
 },
 {
 "id": "3508",
 "n": "Clara Burel",
 "pais": "Francia",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+7,
+6
+]
 }
 ]
 },
@@ -4150,9 +4158,9 @@ null
 "id": "186920",
 "gira": "WTA",
 "torneo": "Quito Open",
-"utc": "2026-12-06T16:00Z",
+"utc": "2026-12-06T16:10Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Final",
 "pista": "Center Court",
 "jugadores": [
@@ -4160,15 +4168,21 @@ null
 "id": "6769",
 "n": "Darja Semenistaja",
 "pais": "Letonia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+1,
+0
+]
 },
 {
 "id": "10197",
 "n": "Ipek Oz",
 "pais": "Turquía",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
 }
 ]
 }
@@ -4538,15 +4552,15 @@ null
 "id": "401882784",
 "utc": "2026-12-06T20:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "LALIGA",
 "local": "Atlético de Madrid",
 "visitante": "Real Betis",
 "en_casa": true,
 "estadio": "Riyadh Air Metropolitano",
 "goles": [
-null,
-null
+"5",
+"6"
 ]
 },
 {
@@ -5369,8 +5383,8 @@ null
 "competicion": "Serie A",
 "utc": "2026-12-06T11:30Z",
 "hora_valida": true,
-"estado": "in",
-"detalle": "86'",
+"estado": "post",
+"detalle": "F",
 "local": "Génova",
 "visitante": "Torino",
 "ids": [
@@ -5379,7 +5393,7 @@ null
 ],
 "goles": [
 "2",
-"1"
+"2"
 ],
 "es": false
 },
@@ -5389,8 +5403,8 @@ null
 "competicion": "LaLiga",
 "utc": "2026-12-06T13:00Z",
 "hora_valida": true,
-"estado": "in",
-"detalle": "14'",
+"estado": "post",
+"detalle": "F",
 "local": "Osasuna",
 "visitante": "Elche",
 "ids": [
@@ -5398,7 +5412,7 @@ null
 "3751"
 ],
 "goles": [
-"1",
+"2",
 "0"
 ],
 "es": true
@@ -5409,8 +5423,8 @@ null
 "competicion": "Segunda División",
 "utc": "2026-12-06T13:00Z",
 "hora_valida": true,
-"estado": "in",
-"detalle": "13'",
+"estado": "post",
+"detalle": "F",
 "local": "RC Celta Fortuna",
 "visitante": "Mallorca",
 "ids": [
@@ -5419,7 +5433,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"1"
 ],
 "es": true
 },
@@ -5429,8 +5443,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-06T14:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Everton",
 "visitante": "Fulham",
 "ids": [
@@ -5438,8 +5452,8 @@ null
 "370"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"2"
 ],
 "es": false
 },
@@ -5449,8 +5463,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-06T14:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Newcastle United",
 "visitante": "Sunderland",
 "ids": [
@@ -5459,7 +5473,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"1"
 ],
 "es": false
 },
@@ -5469,8 +5483,8 @@ null
 "competicion": "Serie A",
 "utc": "2026-12-06T14:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Lazio",
 "visitante": "Atalanta",
 "ids": [
@@ -5478,8 +5492,8 @@ null
 "105"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"2"
 ],
 "es": false
 },
@@ -5489,8 +5503,8 @@ null
 "competicion": "Ligue 1",
 "utc": "2026-12-06T14:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Troyes",
 "visitante": "Lyon",
 "ids": [
@@ -5498,8 +5512,8 @@ null
 "167"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"2"
 ],
 "es": false
 },
@@ -5509,8 +5523,8 @@ null
 "competicion": "Bundesliga",
 "utc": "2026-12-06T14:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Schalke 04",
 "visitante": "Borussia Dortmund",
 "ids": [
@@ -5519,7 +5533,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"1"
 ],
 "es": false
 },
@@ -5529,8 +5543,8 @@ null
 "competicion": "LaLiga",
 "utc": "2026-12-06T15:15Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Athletic Club",
 "visitante": "Real Madrid",
 "ids": [
@@ -5538,8 +5552,8 @@ null
 "86"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": true
 },
@@ -5549,8 +5563,8 @@ null
 "competicion": "Segunda División",
 "utc": "2026-12-06T15:15Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Castellón",
 "visitante": "Almería",
 "ids": [
@@ -5558,7 +5572,7 @@ null
 "6832"
 ],
 "goles": [
-"0",
+"2",
 "0"
 ],
 "es": true
@@ -5569,8 +5583,8 @@ null
 "competicion": "Liga Portugal",
 "utc": "2026-12-06T15:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Estrela",
 "visitante": "Gil Vicente",
 "ids": [
@@ -5578,7 +5592,7 @@ null
 "3699"
 ],
 "goles": [
-"0",
+"1",
 "0"
 ],
 "es": false
@@ -5589,8 +5603,8 @@ null
 "competicion": "Liga Portugal",
 "utc": "2026-12-06T15:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Rio Ave",
 "visitante": "Casa Pia",
 "ids": [
@@ -5598,8 +5612,8 @@ null
 "21581"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"2"
 ],
 "es": false
 },
@@ -5609,8 +5623,8 @@ null
 "competicion": "Ligue 1",
 "utc": "2026-12-06T16:15Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Stade Rennais",
 "visitante": "Brest",
 "ids": [
@@ -5618,8 +5632,8 @@ null
 "6997"
 ],
 "goles": [
-"0",
-"0"
+"4",
+"3"
 ],
 "es": false
 },
@@ -5629,8 +5643,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-06T16:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Tottenham Hotspur",
 "visitante": "Arsenal",
 "ids": [
@@ -5638,8 +5652,8 @@ null
 "359"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": false
 },
@@ -5649,8 +5663,8 @@ null
 "competicion": "Bundesliga",
 "utc": "2026-12-06T16:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "SV Elversberg",
 "visitante": "VfB Stuttgart",
 "ids": [
@@ -5658,8 +5672,8 @@ null
 "134"
 ],
 "goles": [
-"0",
-"0"
+"5",
+"2"
 ],
 "es": false
 },
@@ -5669,8 +5683,8 @@ null
 "competicion": "Serie A",
 "utc": "2026-12-06T17:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Juventus",
 "visitante": "Udinese",
 "ids": [
@@ -5678,7 +5692,7 @@ null
 "118"
 ],
 "goles": [
-"0",
+"4",
 "0"
 ],
 "es": false
@@ -5689,8 +5703,8 @@ null
 "competicion": "LaLiga",
 "utc": "2026-12-06T17:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Getafe",
 "visitante": "Valencia",
 "ids": [
@@ -5699,7 +5713,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"3"
 ],
 "es": true
 },
@@ -5709,8 +5723,8 @@ null
 "competicion": "Segunda División",
 "utc": "2026-12-06T17:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Ceuta",
 "visitante": "Albacete",
 "ids": [
@@ -5729,8 +5743,8 @@ null
 "competicion": "Segunda División",
 "utc": "2026-12-06T17:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Sporting Gijón",
 "visitante": "Granada",
 "ids": [
@@ -5749,8 +5763,8 @@ null
 "competicion": "Liga Portugal",
 "utc": "2026-12-06T18:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Estoril",
 "visitante": "Vitória de Guimaraes",
 "ids": [
@@ -5769,8 +5783,8 @@ null
 "competicion": "Serie A",
 "utc": "2026-12-06T19:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "59'",
 "local": "AC Milan",
 "visitante": "Parma",
 "ids": [
@@ -5789,8 +5803,8 @@ null
 "competicion": "Ligue 1",
 "utc": "2026-12-06T19:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "59'",
 "local": "Marseille",
 "visitante": "Nice",
 "ids": [
@@ -5799,7 +5813,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"1"
 ],
 "es": false
 },
@@ -5809,8 +5823,8 @@ null
 "competicion": "LaLiga",
 "utc": "2026-12-06T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Atlético de Madrid",
 "visitante": "Real Betis",
 "ids": [
@@ -5818,8 +5832,8 @@ null
 "244"
 ],
 "goles": [
-"0",
-"0"
+"5",
+"6"
 ],
 "es": true
 },
@@ -5829,8 +5843,8 @@ null
 "competicion": "Segunda División",
 "utc": "2026-12-06T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Girona",
 "visitante": "Real Valladolid",
 "ids": [
@@ -5838,7 +5852,7 @@ null
 "95"
 ],
 "goles": [
-"0",
+"2",
 "0"
 ],
 "es": true
@@ -5849,8 +5863,8 @@ null
 "competicion": "Liga Portugal",
 "utc": "2026-12-06T20:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "31'",
 "local": "FC Famalicao",
 "visitante": "Académico de Viseu",
 "ids": [
@@ -6349,15 +6363,15 @@ null
 "id": "401882784",
 "utc": "2026-12-06T20:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "LALIGA",
 "local": "Atlético de Madrid",
 "visitante": "Real Betis",
 "en_casa": false,
 "estadio": "Riyadh Air Metropolitano",
 "goles": [
-null,
-null
+"5",
+"6"
 ]
 },
 {
@@ -7041,15 +7055,15 @@ null
 "id": "401882785",
 "utc": "2026-12-06T15:15Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "LALIGA",
 "local": "Athletic Club",
 "visitante": "Real Madrid",
 "en_casa": true,
 "estadio": "San Mamés",
 "goles": [
-null,
-null
+"1",
+"1"
 ]
 },
 {
@@ -8335,15 +8349,15 @@ null
 "id": "401882782",
 "utc": "2026-12-06T17:30Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "LALIGA",
 "local": "Getafe",
 "visitante": "Valencia",
 "en_casa": false,
 "estadio": "Estadio Coliseum",
 "goles": [
-null,
-null
+"0",
+"3"
 ]
 },
 {
