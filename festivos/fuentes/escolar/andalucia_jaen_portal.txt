@@ -2011,6 +2011,38 @@
  
  
  
+ 04 dic 2026 
+ 
+ 
+ Resolución de la Delegación Territorial de Educación en Jaén por la que se hace pública la adjudicación, en régimen de comisión de servicios, de la adscripción de personal funcionario de carrera docente para tareas específicas del ámbito educativo 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ delegaciones territoriales 
+ general 
+ Jaén 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  12 nov 2026 
  
  
@@ -2304,38 +2336,6 @@
  
  
  
- delegaciones territoriales 
- general 
- Jaén 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 13 oct 2026 
- 
- 
- Propuesta provisional de la Comisión Provincial de Evaluación de la Resolución de la Delegación Territorial de Educación en Jaén de concesión de subvenciones a entidades sin ánimo de lucro para la prevención, seguimiento y control del absentismo escolar para el curso 2026-2027 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
  
  
  
@@ -2549,7 +2549,7 @@
 	
 
 
- Nodo: sv0665:8080
+ Nodo: sv0666:8080
  Oculto 
 
 
@@ -3186,6 +3186,20 @@
 
 
  Ir al inicio de la página 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
