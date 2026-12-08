@@ -174,3 +174,10 @@ Nombre más común entre las personas que viven hoy en España según su década
 **Pantalla:** el 27, San Juan Evangelista: 298.933 Juanes. Las Concepción tienen 69 años de media; las Lucía, 26.
 **Cierre:** ¿A quién felicitas tú? · cuantossellaman.es
 **Descripción:** Apunta en el calendario 🗓️ Datos del INE #santos #diciembre #nombres #curiosidades #españa
+
+## 25. «¿Cuántos se llaman como los personajes de Navidad?»
+
+**Filas:** Nicolás (Papá Noel) 65.659 · Kevin (Solo en casa) 17.120 · Elsa (Frozen) 19.408 · Rodolfo (el reno) 4.511
+**Pantalla:** 276 hombres se llaman Olaf; 81 se llaman Claus.
+**Cierre:** ¿Conoces a algún Kevin o a algún Olaf? · cuantossellaman.es
+**Descripción:** ¿Conoces a algún Olaf? ☃️ Datos del INE #navidad #nombres #frozen #soloencasa #curiosidades
