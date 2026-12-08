@@ -1432,15 +1432,27 @@ def paginas_legales(anios):
 <p>Puedes ejercer tus derechos de acceso, rectificación, supresión y demás escribiendo a {t['email']}. También puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).</p></div>"""
     nosotros = f"""<h1>Sobre nosotros</h1><div class="content">
 <p>{SITIO} es un proyecto independiente que quiere responder de forma clara a una pregunta que se hace mucha gente: <strong>¿cuánto se gana en mi municipio?</strong></p>
-<p>El INE publica cada año la renta de todos los municipios, distritos y secciones censales de España, pero en tablas difíciles de consultar. Aquí la ordenamos por municipio, la comparamos con la provincia y con España, la ponemos en mapas y la acompañamos de los datos de Hacienda y del precio del alquiler, siempre con fuentes oficiales y sin estimar cifras que no se publican.</p>
+<p>El INE publica cada año la renta de todos los municipios, distritos y secciones censales de España, pero en tablas enormes y difíciles de consultar. Aquí la ordenamos por municipio, la comparamos con la provincia y con España, la ponemos en mapas y la acompañamos de los datos de Hacienda y del precio del alquiler, siempre con fuentes oficiales y sin estimar cifras que no se publican.</p>
+<h2>Quién está detrás</h2>
+<p>{SITIO} la hace {t['nombre']}, que también publica otras webs de datos públicos, como el calendario de festivos <a href="https://festivosde.es/" rel="noopener">festivosde.es</a>. No tenemos relación con el INE, la Agencia Tributaria ni ningún otro organismo: solo reutilizamos los datos que publican como datos abiertos, tal y como permiten sus condiciones de uso.</p>
+<h2>Qué encontrarás</h2>
+<ul>
+<li><strong>Una página por municipio</strong>, con su renta por persona y por hogar, su evolución desde 2015, su puesto en España y en su provincia, de dónde salen los ingresos de sus hogares, la desigualdad y, si los hay, los datos de Hacienda, los barrios y el precio del alquiler. Búscalo en la <a href="/">portada</a>.</li>
+<li><strong>Rankings</strong>: <a href="/municipios-mas-ricos-de-espana/">municipios más ricos</a> y <a href="/municipios-mas-pobres-de-espana/">más pobres</a>, <a href="/ciudades-mas-ricas-de-espana/">ciudades</a>, <a href="/barrios-mas-ricos-de-espana/">barrios</a> y <a href="/provincias/">provincias y comunidades</a>.</li>
+<li><strong><a href="/guias/">Guías y análisis</a></strong> que explican qué significa cada cifra y qué cuentan los datos: dónde se concentra la renta, cuánto ha subido, cuánto se lleva el alquiler o qué parte se va en impuestos. Todas las cifras de las guías se calculan a partir de los datos oficiales, ninguna está escrita a mano.</li>
+<li><strong>Herramientas</strong> como el <a href="/comparar-renta/">comparador de renta</a>, para saber si tu hogar está por encima o por debajo de la media.</li>
+</ul>
 <h2>Cómo trabajamos</h2>
 <ul>
-<li>Solo usamos datos oficiales: el Atlas de Distribución de Renta de los Hogares del INE, la estadística de declarantes del IRPF de la Agencia Tributaria y el Sistema Estatal de Referencia del Precio del Alquiler de Vivienda (SERPAVI) del Ministerio de Vivienda.</li>
-<li>La web se actualiza automáticamente cuando se publican datos nuevos.</li>
-<li>Si un dato no está publicado, lo decimos: nunca lo inventamos. Más detalles en <a href="/sobre-los-datos/">Sobre los datos</a>.</li>
+<li><strong>Solo datos oficiales</strong>: el Atlas de Distribución de Renta de los Hogares del INE, la estadística de declarantes del IRPF de la Agencia Tributaria y el Sistema Estatal de Referencia del Precio del Alquiler de Vivienda (SERPAVI) del Ministerio de Vivienda.</li>
+<li><strong>Descarga directa de la fuente</strong>: las tablas se descargan completas de las webs oficiales, sin copiar cifras a mano, y se comprueba que no falte ninguna provincia antes de publicar. Cada cierto tiempo contrastamos una muestra de municipios con las tablas originales del INE.</li>
+<li><strong>Actualización automática</strong>: la web se regenera cuando los organismos publican datos nuevos. El INE suele publicar el Atlas una vez al año, con unos dos años de retraso, porque necesita las declaraciones de la renta.</li>
+<li><strong>Sin inventar</strong>: si un dato no está publicado (por ejemplo, porque un municipio es demasiado pequeño y el INE lo protege por secreto estadístico), lo decimos. Más detalles en <a href="/sobre-los-datos/">Sobre los datos</a>.</li>
 </ul>
+<h2>Cómo se financia</h2>
+<p>La web es gratuita y se financia con publicidad de Google. Los anuncios no influyen en los datos ni en los textos. Puedes ver qué cookies se usan y cambiar tu elección en <a href="/privacidad/">Privacidad y cookies</a>.</p>
 <h2>Contacto</h2>
-<p>¿Has visto un error o echas algo en falta? Escríbenos desde la página de <a href="/contacto/">contacto</a>.</p></div>"""
+<p>¿Has visto un error o echas algo en falta? Escríbenos desde la página de <a href="/contacto/">contacto</a>: revisamos cada aviso y, si el error es nuestro, lo corregimos.</p></div>"""
     contacto = f"""<h1>Contacto</h1><div class="content">
 <p>¿Has encontrado un error, quieres proponer una mejora o tienes una pregunta sobre los datos? Escríbenos a <a href="mailto:{t['email']}">{t['email']}</a> y te responderemos lo antes posible.</p>
 <p>Si nos avisas de un dato que crees que está mal, indica el municipio y el año. Recuerda que las cifras son las que publica el INE: si hay una errata en el origen, te diremos cómo comunicarla.</p></div>"""
