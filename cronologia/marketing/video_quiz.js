@@ -61,6 +61,11 @@ const VIDEOS = {
     rondas: [['golpe-23f', 'constitucion-1978'], ['seat-600', 'primeras-emisiones-tve'], ['espana-cee', 'mundial-espana-1982'], ['llegada-euro', 'operacion-triunfo']],
     cierre: ['¿Cuántas has acertado? Un reto nuevo cada día', 'quefueantes.es']
   },
+  '11-internet': {
+    gancho: ['¿Qué llegó antes?', 'Edición internet: ¿te acuerdas?'],
+    rondas: [['instagram', 'whatsapp'], ['youtube', 'fundacion-facebook'], ['spotify', 'bitcoin'], ['chatgpt', 'pokemon-go']],
+    cierre: ['¿Cuántas has acertado? Un reto nuevo cada día', 'quefueantes.es']
+  },
   '7-antiguos': {
     gancho: ['¿Qué fue antes?', 'Nivel difícil: historia antigua'],
     rondas: [['gran-piramide-guiza', 'invencion-rueda'], ['fundacion-roma', 'primeros-juegos-olimpicos-antiguos'], ['erupcion-vesubio-pompeya', 'asesinato-julio-cesar'], ['invencion-papel', 'erupcion-vesubio-pompeya']],

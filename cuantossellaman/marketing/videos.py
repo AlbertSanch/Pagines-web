@@ -337,6 +337,14 @@ VIDEOS = {
         (4.0, 0.6, [("texto", "Las Concepción tienen de media 69 años."), ("texto", "Las Lucía…"), ("cifra", "26")]),
         CIERRE("¿A quién felicitas tú?"),
     ],
+    "25-personajes-navidad": [
+        (3.0, 0.0, [("gancho", "¿Cuántos se llaman como los personajes de Navidad?")]),
+        (5.4, 0.6, [("fila", "Nicolás (Papá Noel)", "65.659"), ("fila", "Kevin (Solo en casa)", "17.120"), ("fila", "Elsa (Frozen)", "19.408"),
+                    ("fila", "Rodolfo (el reno)", "4.511")]),
+        (4.2, 0.6, [("texto", "Y hay hombres que se llaman Olaf:"), ("cifra", "276"), ("texto", "como el muñeco de nieve")]),
+        (3.8, 0.6, [("texto", "Y se llaman Claus…"), ("cifra", "81"), ("texto", "¿Será alguno Santa?")]),
+        CIERRE("¿Conoces a algún Kevin o a algún Olaf?"),
+    ],
     "22-mas-comunes": [
         (3.0, 0.0, [("gancho", "Los nombres más comunes de España")]),
         (5.6, 0.55, [("titulo", "Hombres"), ("fila", "Antonio", "590.938"), ("fila", "Manuel", "525.628"), ("fila", "José", "487.678"),
@@ -470,6 +478,13 @@ VOCES = {
         "Y el veintisiete, San Juan Evangelista: casi trescientos mil Juanes.",
         "Las Concepción tienen de media sesenta y nueve años. Las Lucía, veintiséis.",
         f"¿A quién felicitas tú? Busca su nombre en {WEB_DICHA}.",
+    ],
+    "25-personajes-navidad": [
+        "¿Cuántos se llaman como los personajes de Navidad?",
+        "Nicolás, como Papá Noel, sesenta y cinco mil. Kevin, como en Solo en casa, diecisiete mil. Elsa, como en Frozen, diecinueve mil. Y Rodolfo, como el reno, cuatro mil quinientos.",
+        "Y hay doscientos setenta y seis hombres que se llaman Olaf, como el muñeco de nieve.",
+        "Y ochenta y uno se llaman Claus. ¿Será alguno Santa?",
+        f"¿Conoces a algún Kevin o a algún Olaf? Búscalo en {WEB_DICHA}.",
     ],
     "22-mas-comunes": [
         "Los nombres más comunes de España.",
