@@ -5421,8 +5421,8 @@ null
 "competicion": "Liga F",
 "utc": "2026-12-08T11:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "43'",
 "local": "Athletic Club",
 "visitante": "Alavés",
 "ids": [
