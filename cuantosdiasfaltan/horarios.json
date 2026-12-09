@@ -4124,9 +4124,9 @@ null
 "id": "187758",
 "gira": "ATP",
 "torneo": "Next Gen ATP Finals",
-"utc": "2026-12-09T13:00Z",
+"utc": "2026-12-09T13:10Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Group Stage",
 "pista": "Centre Court",
 "jugadores": [
@@ -4134,15 +4134,27 @@ null
 "id": "15203",
 "n": "Pierluigi Basile",
 "pais": "Italia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+4,
+4,
+1,
+3,
+3
+]
 },
 {
 "id": "15473",
 "n": "Moise Kouame",
 "pais": "Francia",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+2,
+2,
+4,
+4,
+4
+]
 }
 ]
 },
@@ -4150,9 +4162,9 @@ null
 "id": "187759",
 "gira": "ATP",
 "torneo": "Next Gen ATP Finals",
-"utc": "2026-12-09T14:30Z",
+"utc": "2026-12-09T15:45Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Group Stage",
 "pista": "Centre Court",
 "jugadores": [
@@ -4160,15 +4172,23 @@ null
 "id": "10640",
 "n": "Jan Kumstat",
 "pais": "Chequia",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+4,
+4,
+4
+]
 },
 {
 "id": "13871",
 "n": "Rei Sakamoto",
 "pais": "Japón",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+1,
+1,
+1
+]
 }
 ]
 },
@@ -5629,8 +5649,8 @@ null
 "competicion": "Liga F",
 "utc": "2026-12-09T17:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "MT",
 "local": "Deportivo",
 "visitante": "Real Sociedad",
 "ids": [
@@ -5638,7 +5658,7 @@ null
 "21428"
 ],
 "goles": [
-"0",
+"2",
 "0"
 ],
 "es": true
@@ -5649,8 +5669,8 @@ null
 "competicion": "Champions League",
 "utc": "2026-12-09T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "1'",
 "local": "Real Betis",
 "visitante": "Como",
 "ids": [
@@ -5669,8 +5689,8 @@ null
 "competicion": "Champions League",
 "utc": "2026-12-09T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "1'",
 "local": "Slovan Bratislava",
 "visitante": "Shakhtar Donetsk",
 "ids": [
@@ -5709,8 +5729,8 @@ null
 "competicion": "LaLiga",
 "utc": "2026-12-09T19:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "Susp",
 "local": "Rayo Vallecano",
 "visitante": "Athletic Club",
 "ids": [
@@ -7750,21 +7770,6 @@ null
 "goles": [
 "1",
 "1"
-]
-},
-{
-"id": "401882849",
-"utc": "2026-12-09T19:00Z",
-"hora_valida": true,
-"estado": "pre",
-"competicion": "LALIGA",
-"local": "Rayo Vallecano",
-"visitante": "Athletic Club",
-"en_casa": false,
-"estadio": "Estadio de Vallecas",
-"goles": [
-null,
-null
 ]
 },
 {
