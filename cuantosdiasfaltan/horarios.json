@@ -4124,9 +4124,9 @@ null
 "id": "187760",
 "gira": "ATP",
 "torneo": "Next Gen ATP Finals",
-"utc": "2026-12-10T13:00Z",
+"utc": "2026-12-10T13:05Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Group Stage",
 "pista": "Centre Court",
 "jugadores": [
@@ -4134,15 +4134,23 @@ null
 "id": "15203",
 "n": "Pierluigi Basile",
 "pais": "Italia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+3,
+2,
+1
+]
 },
 {
 "id": "13871",
 "n": "Rei Sakamoto",
 "pais": "Japón",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+4,
+4,
+4
+]
 }
 ]
 },
@@ -4150,9 +4158,9 @@ null
 "id": "187757",
 "gira": "ATP",
 "torneo": "Next Gen ATP Finals",
-"utc": "2026-12-10T14:30Z",
+"utc": "2026-12-10T14:35Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Group Stage",
 "pista": "Centre Court",
 "jugadores": [
@@ -4160,15 +4168,23 @@ null
 "id": "10640",
 "n": "Jan Kumstat",
 "pais": "Chequia",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+4,
+4,
+4
+]
 },
 {
 "id": "15473",
 "n": "Moise Kouame",
 "pais": "Francia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+0,
+1,
+2
+]
 }
 ]
 },
@@ -4176,9 +4192,9 @@ null
 "id": "187754",
 "gira": "ATP",
 "torneo": "Next Gen ATP Finals",
-"utc": "2026-12-10T18:30Z",
+"utc": "2026-12-10T18:35Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "in",
 "ronda": "Group Stage",
 "pista": "Centre Court",
 "jugadores": [
@@ -4187,14 +4203,20 @@ null
 "n": "Joel Josef Schwaerzler",
 "pais": "Austria",
 "gano": null,
-"sets": []
+"sets": [
+4,
+2
+]
 },
 {
 "id": "14601",
 "n": "Federico Cina",
 "pais": "Italia",
 "gano": null,
-"sets": []
+"sets": [
+3,
+1
+]
 }
 ]
 },
@@ -5496,7 +5518,7 @@ null
 "local": "España",
 "visitante": "Francia",
 "en_casa": true,
-"estadio": "",
+"estadio": "Mestalla Stadium",
 "goles": [
 null,
 null
@@ -5511,7 +5533,7 @@ null
 "local": "Francia",
 "visitante": "España",
 "en_casa": false,
-"estadio": "",
+"estadio": "Stade de France",
 "goles": [
 null,
 null
@@ -5545,8 +5567,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-10T15:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Kairat Almaty",
 "visitante": "Universitatea Craiova",
 "ids": [
@@ -5555,7 +5577,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"3"
 ],
 "es": false
 },
@@ -5565,8 +5587,8 @@ null
 "competicion": "Europa League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "88'",
 "local": "Anderlecht",
 "visitante": "TSG Hoffenheim",
 "ids": [
@@ -5575,7 +5597,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"4"
 ],
 "es": false
 },
@@ -5585,8 +5607,8 @@ null
 "competicion": "Europa League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "86'",
 "local": "Ararat-Armenia",
 "visitante": "NEC Nijmegen",
 "ids": [
@@ -5594,8 +5616,8 @@ null
 "147"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"2"
 ],
 "es": false
 },
@@ -5605,8 +5627,8 @@ null
 "competicion": "Europa League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "87'",
 "local": "AZ Alkmaar",
 "visitante": "SK Sturm Graz",
 "ids": [
@@ -5614,7 +5636,7 @@ null
 "3746"
 ],
 "goles": [
-"0",
+"1",
 "0"
 ],
 "es": false
@@ -5625,8 +5647,8 @@ null
 "competicion": "Europa League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "85'",
 "local": "Hapoel Be'er",
 "visitante": "Juventus",
 "ids": [
@@ -5635,7 +5657,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"5"
 ],
 "es": false
 },
@@ -5645,8 +5667,8 @@ null
 "competicion": "Europa League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "82'",
 "local": "Jagiellonia Bialystok",
 "visitante": "Crystal Palace",
 "ids": [
@@ -5654,8 +5676,8 @@ null
 "384"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"2"
 ],
 "es": false
 },
@@ -5665,8 +5687,8 @@ null
 "competicion": "Europa League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "86'",
 "local": "Marseille",
 "visitante": "Celta Vigo",
 "ids": [
@@ -5674,8 +5696,8 @@ null
 "85"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": true
 },
@@ -5685,8 +5707,8 @@ null
 "competicion": "Europa League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "88'",
 "local": "NK Celje",
 "visitante": "Olympiacos",
 "ids": [
@@ -5694,8 +5716,8 @@ null
 "435"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": false
 },
@@ -5705,8 +5727,8 @@ null
 "competicion": "Europa League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "86'",
 "local": "Omonia Nicosia",
 "visitante": "Celtic",
 "ids": [
@@ -5714,8 +5736,8 @@ null
 "256"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"2"
 ],
 "es": false
 },
@@ -5725,8 +5747,8 @@ null
 "competicion": "Europa League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "86'",
 "local": "Stade Rennais",
 "visitante": "Dinamo Zagreb",
 "ids": [
@@ -5734,8 +5756,8 @@ null
 "597"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"1"
 ],
 "es": false
 },
@@ -5745,8 +5767,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "86'",
 "local": "F.C. København",
 "visitante": "FC Lugano",
 "ids": [
@@ -5754,8 +5776,8 @@ null
 "7672"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": false
 },
@@ -5765,8 +5787,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "86'",
 "local": "Getafe",
 "visitante": "Inter D'Escaldes",
 "ids": [
@@ -5774,8 +5796,8 @@ null
 "20703"
 ],
 "goles": [
-"0",
-"0"
+"4",
+"1"
 ],
 "es": true
 },
@@ -5785,8 +5807,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "86'",
 "local": "Iberia 1999",
 "visitante": "Red Star Belgrade",
 "ids": [
@@ -5795,7 +5817,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"1"
 ],
 "es": false
 },
@@ -5805,8 +5827,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "88'",
 "local": "KuPS Kuopio",
 "visitante": "CSKA Sofia",
 "ids": [
@@ -5815,7 +5837,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"1"
 ],
 "es": false
 },
@@ -5825,8 +5847,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "84'",
 "local": "Lincoln Red Imps",
 "visitante": "FC Midtjylland",
 "ids": [
@@ -5835,7 +5857,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"3"
 ],
 "es": false
 },
@@ -5845,8 +5867,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "87'",
 "local": "Riga FC",
 "visitante": "Atalanta",
 "ids": [
@@ -5855,7 +5877,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"5"
 ],
 "es": false
 },
@@ -5865,8 +5887,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "87'",
 "local": "SC Freiburg",
 "visitante": "Panathinaikos",
 "ids": [
@@ -5874,8 +5896,8 @@ null
 "443"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"1"
 ],
 "es": false
 },
@@ -5885,8 +5907,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "88'",
 "local": "SK Brann",
 "visitante": "Braga",
 "ids": [
@@ -5894,7 +5916,7 @@ null
 "2994"
 ],
 "goles": [
-"0",
+"1",
 "0"
 ],
 "es": false
@@ -5905,8 +5927,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "84'",
 "local": "Trabzonspor",
 "visitante": "Jablonec",
 "ids": [
@@ -5914,7 +5936,7 @@ null
 "7922"
 ],
 "goles": [
-"0",
+"1",
 "0"
 ],
 "es": false
@@ -10115,15 +10137,15 @@ null
 "id": "401915495",
 "utc": "2026-12-10T17:45Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "in",
 "competicion": "Liga Europa de la UEFA",
 "local": "Marseille",
 "visitante": "Celta Vigo",
 "en_casa": false,
 "estadio": "Stade Vélodrome",
 "goles": [
-null,
-null
+"1",
+"1"
 ]
 },
 {
