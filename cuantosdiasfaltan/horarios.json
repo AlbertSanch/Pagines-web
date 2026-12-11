@@ -4124,9 +4124,9 @@ null
 "id": "187761",
 "gira": "ATP",
 "torneo": "Next Gen ATP Finals",
-"utc": "2026-12-11T13:00Z",
+"utc": "2026-12-11T13:10Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Group Stage",
 "pista": "Centre Court",
 "jugadores": [
@@ -4134,6 +4134,138 @@ null
 "id": "15203",
 "n": "Pierluigi Basile",
 "pais": "Italia",
+"gano": false,
+"sets": [
+1,
+0,
+1
+]
+},
+{
+"id": "10640",
+"n": "Jan Kumstat",
+"pais": "Chequia",
+"gano": true,
+"sets": [
+4,
+4,
+4
+]
+}
+]
+},
+{
+"id": "187756",
+"gira": "ATP",
+"torneo": "Next Gen ATP Finals",
+"utc": "2026-12-11T14:15Z",
+"hora_valida": true,
+"estado": "post",
+"ronda": "Group Stage",
+"pista": "Centre Court",
+"jugadores": [
+{
+"id": "13871",
+"n": "Rei Sakamoto",
+"pais": "Japón",
+"gano": true,
+"sets": [
+4,
+4,
+4
+]
+},
+{
+"id": "15473",
+"n": "Moise Kouame",
+"pais": "Francia",
+"gano": false,
+"sets": [
+3,
+2,
+1
+]
+}
+]
+},
+{
+"id": "187750",
+"gira": "ATP",
+"torneo": "Next Gen ATP Finals",
+"utc": "2026-12-11T18:30Z",
+"hora_valida": true,
+"estado": "post",
+"ronda": "Group Stage",
+"pista": "Centre Court",
+"jugadores": [
+{
+"id": "14601",
+"n": "Federico Cina",
+"pais": "Italia",
+"gano": false,
+"sets": [
+3,
+0,
+3
+]
+},
+{
+"id": "11640",
+"n": "Martin Landaluce",
+"pais": "España",
+"gano": true,
+"sets": [
+4,
+4,
+4
+]
+}
+]
+},
+{
+"id": "187755",
+"gira": "ATP",
+"torneo": "Next Gen ATP Finals",
+"utc": "2026-12-11T20:20Z",
+"hora_valida": true,
+"estado": "in",
+"ronda": "Group Stage",
+"pista": "Centre Court",
+"jugadores": [
+{
+"id": "11457",
+"n": "Joel Josef Schwaerzler",
+"pais": "Austria",
+"gano": null,
+"sets": [
+1
+]
+},
+{
+"id": "11641",
+"n": "Darwin Blanch",
+"pais": "USA",
+"gano": null,
+"sets": [
+4
+]
+}
+]
+},
+{
+"id": "187762",
+"gira": "ATP",
+"torneo": "Next Gen ATP Finals",
+"utc": "2026-12-12T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Semifinal",
+"pista": "",
+"jugadores": [
+{
+"id": "-4",
+"n": "TBD",
+"pais": "",
 "gano": null,
 "sets": []
 },
@@ -4147,14 +4279,14 @@ null
 ]
 },
 {
-"id": "187756",
+"id": "187763",
 "gira": "ATP",
 "torneo": "Next Gen ATP Finals",
-"utc": "2026-12-11T14:30Z",
-"hora_valida": true,
+"utc": "2026-12-12T05:00Z",
+"hora_valida": false,
 "estado": "pre",
-"ronda": "Group Stage",
-"pista": "Centre Court",
+"ronda": "Semifinal",
+"pista": "",
 "jugadores": [
 {
 "id": "13871",
@@ -4164,61 +4296,9 @@ null
 "sets": []
 },
 {
-"id": "15473",
-"n": "Moise Kouame",
-"pais": "Francia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187750",
-"gira": "ATP",
-"torneo": "Next Gen ATP Finals",
-"utc": "2026-12-11T18:30Z",
-"hora_valida": true,
-"estado": "pre",
-"ronda": "Group Stage",
-"pista": "Centre Court",
-"jugadores": [
-{
-"id": "14601",
-"n": "Federico Cina",
-"pais": "Italia",
-"gano": null,
-"sets": []
-},
-{
-"id": "11640",
-"n": "Martin Landaluce",
-"pais": "España",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187755",
-"gira": "ATP",
-"torneo": "Next Gen ATP Finals",
-"utc": "2026-12-11T20:00Z",
-"hora_valida": true,
-"estado": "pre",
-"ronda": "Group Stage",
-"pista": "Centre Court",
-"jugadores": [
-{
-"id": "11457",
-"n": "Joel Josef Schwaerzler",
-"pais": "Austria",
-"gano": null,
-"sets": []
-},
-{
-"id": "11641",
-"n": "Darwin Blanch",
-"pais": "USA",
+"id": "-3",
+"n": "TBD",
+"pais": "",
 "gano": null,
 "sets": []
 }
@@ -5421,8 +5501,8 @@ null
 "competicion": "Segunda División",
 "utc": "2026-12-11T19:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "49'",
 "local": "Almería",
 "visitante": "Albacete",
 "ids": [
@@ -5430,8 +5510,8 @@ null
 "2737"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"1"
 ],
 "es": true
 },
@@ -5441,8 +5521,8 @@ null
 "competicion": "Bundesliga",
 "utc": "2026-12-11T19:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "52'",
 "local": "Hamburg SV",
 "visitante": "Schalke 04",
 "ids": [
@@ -5451,7 +5531,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"3"
 ],
 "es": false
 },
@@ -5461,8 +5541,8 @@ null
 "competicion": "Serie A",
 "utc": "2026-12-11T19:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "MT",
 "local": "Udinese",
 "visitante": "Frosinone",
 "ids": [
@@ -5470,8 +5550,8 @@ null
 "4057"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"2"
 ],
 "es": false
 },
@@ -5481,8 +5561,8 @@ null
 "competicion": "Ligue 1",
 "utc": "2026-12-11T19:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "MT",
 "local": "AJ Auxerre",
 "visitante": "Toulouse",
 "ids": [
@@ -5501,8 +5581,8 @@ null
 "competicion": "LaLiga",
 "utc": "2026-12-11T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "40'",
 "local": "Elche",
 "visitante": "Sevilla FC",
 "ids": [
@@ -5521,8 +5601,8 @@ null
 "competicion": "Liga Portugal",
 "utc": "2026-12-11T20:15Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "25'",
 "local": "Académico de Viseu",
 "visitante": "Arouca",
 "ids": [
@@ -5531,7 +5611,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"1"
 ],
 "es": false
 },
