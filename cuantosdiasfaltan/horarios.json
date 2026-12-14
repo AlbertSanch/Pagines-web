@@ -1647,7 +1647,48 @@
 "ronda": 21
 }
 ],
-"2027": []
+"2027": [
+{
+"gp": "GP de Tailandia",
+"circuito": "Chang International Circuit",
+"ciudad": "",
+"sesiones": [
+{
+"n": "Libres 1",
+"utc": "2027-03-05T05:00:00+00:00"
+},
+{
+"n": "Libres 2",
+"utc": "2027-03-05T08:15:00+00:00"
+},
+{
+"n": "Clasificación 1",
+"utc": "2027-03-06T05:00:00+00:00"
+},
+{
+"n": "Clasificación 2",
+"utc": "2027-03-06T05:25:00+00:00"
+},
+{
+"n": "Sprint",
+"utc": "2027-03-06T09:00:00+00:00"
+},
+{
+"n": "Carrera de Moto3",
+"utc": "2027-03-07T05:00:00+00:00"
+},
+{
+"n": "Carrera de Moto2",
+"utc": "2027-03-07T06:20:00+00:00"
+},
+{
+"n": "Carrera",
+"utc": "2027-03-07T08:00:00+00:00"
+}
+],
+"ronda": 1
+}
+]
 },
 "descargado": "2026-12-14",
 "madrid": [
@@ -4124,9 +4165,9 @@ null
 "id": "187600",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-14T10:30Z",
+"utc": "2026-12-14T10:40Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Centre",
 "jugadores": [
@@ -4134,15 +4175,21 @@ null
 "id": "10501",
 "n": "Maria Timofeeva",
 "pais": "Uzbekistán",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
 },
 {
 "id": "12855",
 "n": "Emma Lene",
 "pais": "Francia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+4,
+1
+]
 }
 ]
 },
@@ -4150,9 +4197,9 @@ null
 "id": "187601",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-14T12:00Z",
+"utc": "2026-12-14T12:10Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Centre",
 "jugadores": [
@@ -4160,15 +4207,21 @@ null
 "id": "8067",
 "n": "Lucrezia Stefanini",
 "pais": "Italia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+4,
+4
+]
 },
 {
 "id": "12171",
 "n": "Jenny Lim",
 "pais": "Francia",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
 }
 ]
 },
@@ -4176,9 +4229,9 @@ null
 "id": "187603",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-14T13:30Z",
+"utc": "2026-12-14T14:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Centre",
 "jugadores": [
@@ -4186,15 +4239,21 @@ null
 "id": "6508",
 "n": "Lucie Nguyen Tan",
 "pais": "Francia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+1,
+1
+]
 },
 {
 "id": "3705",
 "n": "Joanna Garland",
 "pais": "Taipei Chino",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
 }
 ]
 },
@@ -4202,9 +4261,9 @@ null
 "id": "187597",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-14T15:00Z",
+"utc": "2026-12-14T15:15Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Centre",
 "jugadores": [
@@ -4212,15 +4271,19 @@ null
 "id": "18648",
 "n": "Liv Boulard",
 "pais": "Francia",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6
+]
 },
 {
 "id": "3954",
 "n": "Mariam Bolkvadze",
 "pais": "Georgia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+1
+]
 }
 ]
 },
@@ -4228,9 +4291,9 @@ null
 "id": "187591",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-14T16:30Z",
+"utc": "2026-12-14T16:10Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "in",
 "ronda": "Round 1",
 "pista": "Centre",
 "jugadores": [
@@ -4239,14 +4302,18 @@ null
 "n": "Aneta Laboutkova",
 "pais": "Chequia",
 "gano": null,
-"sets": []
+"sets": [
+4
+]
 },
 {
 "id": "8411",
 "n": "Lisa Pigato",
 "pais": "Italia",
 "gano": null,
-"sets": []
+"sets": [
+4
+]
 }
 ]
 },
@@ -4254,7 +4321,7 @@ null
 "id": "187602",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-14T18:00Z",
+"utc": "2026-12-14T17:40Z",
 "hora_valida": true,
 "estado": "pre",
 "ronda": "Round 1",
@@ -4277,118 +4344,14 @@ null
 ]
 },
 {
-"id": "187593",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-15T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "3040",
-"n": "Tamara Korpatsch",
-"pais": "Alemania",
-"gano": null,
-"sets": []
-},
-{
-"id": "2506",
-"n": "Anna-Lena Friedsam",
-"pais": "Alemania",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187588",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-15T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "3286",
-"n": "Jessika Ponchet",
-"pais": "Francia",
-"gano": null,
-"sets": []
-},
-{
-"id": "14947",
-"n": "Amandine Monnot",
-"pais": "Francia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187589",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-15T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "2282",
-"n": "Ekaterine Gorgodze",
-"pais": "Georgia",
-"gano": null,
-"sets": []
-},
-{
-"id": "17107",
-"n": "Samira De Stefano",
-"pais": "Italia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187599",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-15T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "14444",
-"n": "Julia Avdeeva",
-"pais": "Rusia",
-"gano": null,
-"sets": []
-},
-{
-"id": "707",
-"n": "Zhang Shuai",
-"pais": "China",
-"gano": null,
-"sets": []
-}
-]
-},
-{
 "id": "187590",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-15T05:00Z",
-"hora_valida": false,
+"utc": "2026-12-15T09:00Z",
+"hora_valida": true,
 "estado": "pre",
 "ronda": "Round 1",
-"pista": "",
+"pista": "Centre",
 "jugadores": [
 {
 "id": "17104",
@@ -4407,78 +4370,26 @@ null
 ]
 },
 {
-"id": "187592",
+"id": "187589",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-15T05:00Z",
-"hora_valida": false,
+"utc": "2026-12-15T10:30Z",
+"hora_valida": true,
 "estado": "pre",
 "ronda": "Round 1",
-"pista": "",
+"pista": "Centre",
 "jugadores": [
 {
-"id": "8681",
-"n": "Weronika Falkowska",
-"pais": "Polonia",
+"id": "2282",
+"n": "Ekaterine Gorgodze",
+"pais": "Georgia",
 "gano": null,
 "sets": []
 },
 {
-"id": "3182",
-"n": "Ekaterina Alexandrova",
-"pais": "Rusia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187594",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-15T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "6061",
-"n": "Elsa Jacquemot",
-"pais": "Francia",
-"gano": null,
-"sets": []
-},
-{
-"id": "2929",
-"n": "Sara Sorribes Tormo",
-"pais": "España",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187598",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-15T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "",
-"jugadores": [
-{
-"id": "17702",
-"n": "Vendula Valdmannova",
-"pais": "Chequia",
-"gano": null,
-"sets": []
-},
-{
-"id": "10166",
-"n": "Tina Nadine Smith",
-"pais": "Australia",
+"id": "17107",
+"n": "Samira De Stefano",
+"pais": "Italia",
 "gano": null,
 "sets": []
 }
@@ -4488,11 +4399,11 @@ null
 "id": "187596",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-15T05:00Z",
-"hora_valida": false,
+"utc": "2026-12-15T11:30Z",
+"hora_valida": true,
 "estado": "pre",
 "ronda": "Round 1",
-"pista": "",
+"pista": "Centre",
 "jugadores": [
 {
 "id": "2617",
@@ -4511,14 +4422,66 @@ null
 ]
 },
 {
+"id": "187592",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-15T14:30Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 1",
+"pista": "Centre",
+"jugadores": [
+{
+"id": "8681",
+"n": "Weronika Falkowska",
+"pais": "Polonia",
+"gano": null,
+"sets": []
+},
+{
+"id": "3182",
+"n": "Ekaterina Alexandrova",
+"pais": "Rusia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187593",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-15T16:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 1",
+"pista": "Centre",
+"jugadores": [
+{
+"id": "3040",
+"n": "Tamara Korpatsch",
+"pais": "Alemania",
+"gano": null,
+"sets": []
+},
+{
+"id": "2506",
+"n": "Anna-Lena Friedsam",
+"pais": "Alemania",
+"gano": null,
+"sets": []
+}
+]
+},
+{
 "id": "187595",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-15T05:00Z",
-"hora_valida": false,
+"utc": "2026-12-15T17:30Z",
+"hora_valida": true,
 "estado": "pre",
 "ronda": "Round 1",
-"pista": "",
+"pista": "Centre",
 "jugadores": [
 {
 "id": "13369",
@@ -5733,8 +5696,8 @@ null
 "competicion": "Serie A",
 "utc": "2026-12-14T17:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "73'",
 "local": "Atalanta",
 "visitante": "Génova",
 "ids": [
@@ -5742,7 +5705,7 @@ null
 "3263"
 ],
 "goles": [
-"0",
+"2",
 "0"
 ],
 "es": false
@@ -5753,8 +5716,8 @@ null
 "competicion": "Segunda División",
 "utc": "2026-12-14T19:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "51'",
 "local": "Eldense",
 "visitante": "FC Andorra",
 "ids": [
@@ -5762,8 +5725,8 @@ null
 "20179"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"2"
 ],
 "es": true
 },
@@ -5793,8 +5756,8 @@ null
 "competicion": "LaLiga",
 "utc": "2026-12-14T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "36'",
 "local": "Espanyol",
 "visitante": "Celta Vigo",
 "ids": [
@@ -5802,7 +5765,7 @@ null
 "85"
 ],
 "goles": [
-"0",
+"1",
 "0"
 ],
 "es": true
@@ -9698,15 +9661,15 @@ null
 "id": "401882772",
 "utc": "2026-12-14T20:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "in",
 "competicion": "LALIGA",
 "local": "Espanyol",
 "visitante": "Celta Vigo",
 "en_casa": false,
 "estadio": "RCDE Stadium",
 "goles": [
-null,
-null
+"1",
+"0"
 ]
 },
 {
