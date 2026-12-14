@@ -2011,6 +2011,44 @@
  
  
  
+ 09 dic 2026 
+ 
+ 
+ Propuesta provisional de resolución de la Delegación Territorial de Educación en Jaén, para la concesión de ayudas por desplazamiento, en régimen de concurrencia competitiva, dirigidas a personas que cursan enseñanzas sostenidas con fondos públicos para la realización del módulo profesional de Formación en Centros de Trabajo o la formación en empresa u organismo equiparado de los grados D y E de Formación Profesional, curso 2025-2026 
+ 
+ 
+ 
+ Acceso a la consulta individualizada 
+ 
+ Plazo de presentación de alegaciones: del 10 al 23 de diciembre, ambos inclusive. Acceso al trámite 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ delegaciones territoriales 
+ general 
+ Jaén 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  04 dic 2026 
  
  
@@ -2304,38 +2342,6 @@
  
  
  
- delegaciones territoriales 
- general 
- Jaén 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 13 oct 2026 
- 
- 
- Propuesta provisional de la Comisión Provincial de Evaluación de la Resolución de la Delegación Territorial de Educación en Jaén de concesión de subvenciones a entidades locales para la prevención, seguimiento y control del absentismo escolar, así como para la atención al alumnado inmigrante para el curso 2026/2027 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
  
  
  
@@ -2549,7 +2555,7 @@
 	
 
 
- Nodo: sv0666:8080
+ Nodo: sv0665:8080
  Oculto 
 
 
