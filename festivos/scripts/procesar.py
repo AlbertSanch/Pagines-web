@@ -140,6 +140,15 @@ def leer_general(txt, anio, ccaa):
     punto y guion, tabla en columnas, nombre en una línea y fechas en la siguiente), con cabeceras de provincia."""
     entradas, prov, pendiente = [], None, None
     lineas, crudas = [], txt.replace("\ufffd", " ").splitlines()
+    if ccaa == "valenciana" and anio >= 2027:
+        # «ELCHE: …; 29 de diciembre, Festividad de la» / «Venida de la Virgen.»: el nombre sigue en la línea siguiente
+        unidas = []
+        for c in crudas:
+            if unidas and c.strip() and ":" not in c and not unidas[-1].rstrip().endswith((".", ":")) and re.search(r"\d", unidas[-1]):
+                unidas[-1] = unidas[-1].rstrip() + " " + c.strip()
+            else:
+                unidas.append(c)
+        crudas = unidas
     # «8 de» al final de una línea y el mes en la siguiente (celdas partidas): se juntan
     for i in range(len(crudas) - 1):
         if re.search(r"\b\d{1,2} de\s*$", crudas[i]):

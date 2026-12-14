@@ -102,13 +102,13 @@
   "url": "https://noticias.juridicas.com/base_datos/CCAA/1012195-r-trabajo-y-seguridad-social-12-sep-2026-bizkaia-calendario-de-fiestas-locales.html"
  },
  "boe_2026": {
-  "descargado": "2026-12-13",
+  "descargado": "2026-12-14",
   "id": "BOE-A-2025-21667",
   "sha1": "bb9ce634cbbdbe83c91f24548a484c335a7acf5b",
   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-21667"
  },
  "boe_2027": {
-  "descargado": "2026-12-13",
+  "descargado": "2026-12-14",
   "id": "BOE-A-2026-21254",
   "sha1": "865b1e34a2d4495ebed54541e7cd04b846d23197",
   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-21254"
@@ -412,5 +412,11 @@
   "descargado_de": "https://dogv.gva.es/datos/2026/03/03/pdf/2026_6733_es.pdf",
   "sha1": "6a109052e5707dce1e8e9c40bde2b43bdb9a9af8",
   "url": "https://dogv.gva.es/datos/2026/03/03/pdf/2026_6733_es.pdf"
+ },
+ "valenciana_2027": {
+  "descargado": "2026-12-14",
+  "descargado_de": "https://www.laboral-social.com/sites/laboral-social.com/files/FIESTAS-LOCALES-COMUNIDAD-VALENCIANA-2027.pdf",
+  "sha1": "93e878eb265ba4aaeeece964bb9317a8f1e3dfa7",
+  "url": "https://www.laboral-social.com/sites/laboral-social.com/files/FIESTAS-LOCALES-COMUNIDAD-VALENCIANA-2027.pdf"
  }
 }
