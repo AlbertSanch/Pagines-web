@@ -201,6 +201,7 @@ galicia 2027 galicia_2027: 6 nombres sin municipio del INE (pedanías o variante
 extremadura 2027 extremadura_2027: 58 nombres sin municipio del INE (pedanías o variantes): ALMORCHÓN, ALONSO DE OJEDA, AZABAL, BARBAÑO, BARQUILLA DE PINARES, BATÁN (EL), BAZANA (LA), BRONCO (EL), BROVALES, CASAR DE MIAJADAS, CORTEGANA, ENTRERRÍOS, ENTRÍN ALTO, GARGÁLIGAS, GARVÍN DE LA JARA, GUADAJIRA, GUADALPERALES (LOS), HELECHAL, HERNÁN CORTÉS, MAJADAS DE TIETAR, MOHEDA DE GATA (LA), NAVA (LA), NAVATRASIERRA, OBANDO, PALAZUELO, PALLARES, PIZARRO, PRADOCHANO, PUEBLA DE ALCOLLARÍN, PUERTO HURRACO, RETAMAR, RETAMOSA DE CABAÑAS, ROTURA DE CABAÑAS, RUECAS, SAN BENITO DE LA CONTIENDA, SAN FRANCISCO DE OLIVENZA, SAN GIL, SAN JORGE DE ALOR, SAN RAFAEL DE OLIVENZA, SANTA MARÍA DE LAS LOMAS, SANTA MARÍA DE NAVAS, SANTO DOMINGO DE GUZMÁN, SOLANA DE CABAÑAS, TORREFRESNEDA, TORVISCAL (EL), TREVEJO, VALDEHORNILLOS, VALDENCÍN, VALDESALOR, VALDEÍÑIGOS, VALDIVIA, VALRÍO, VALUENGO, VEGAS ALTAS, VILLARREAL, VIVARES, YELBES, ZURBARÁN
 aragon 2027 aragon_2027: 109 nombres sin municipio del INE (pedanías o variantes): Algayón, Alins del Monte, Anciles, Aneto, Aniés, Artasona, Asque, Asín de Broto, Bacamorta, Binaced-Valcarca, Blecua-Torres, Buera, Buesa, Calasanz, Callén, Campillo, Cantalobos, Cartuja de Monegros, Castejón de Arbaniés, Cerler, Chisagüés, Cofita, Coscujuela de Fantova, Cuatrocorz, Cuevas de Cañart (Las), Curbe, Enate, Eresué, Eriste, Escarrilla, Espierba, Espluga, Esquedas, Estiche de Cinca, Fañanás, Fornillos de Ilche, Fraella, Gabasa, Huerta de Vero, Isábena (La Puebla de Roda), Javierre, La Masadera, Lacort, Lafortunada, Laguarres, Las Colladas, Lascasas, Lascorz, Lastanosa, Lierta, Liesa, Linas de Marcuello, Marcén, Monesma de San Juan, Monesma y Cajigar (Noguero), Monflorite-Lascasas (Monflorite), Montesusín, Morilla, Morillo de Liena, Navarri
 cantabria 2027 cantabria_2027: 4 nombres sin municipio del INE (pedanías o variantes): ARENAS IGUÑA, HDAD. CAMPOO DE SUSO, ROZAS DE VALDEARROYO, TRESVISO, LA VILLA DE
+valenciana 2027 valenciana_2027: 3 nombres sin municipio del INE (pedanías o variantes): CALLOSA D'ENSARRIÀ, POBLA DE TORNESA, LA, RÀFOL DE SALEM, EL
 == 2027 andalucia: 757 de 786 municipios con fiestas locales
 == 2027 aragon: 515 de 731 municipios con fiestas locales
 == 2027 asturias: 72 de 78 municipios con fiestas locales
@@ -217,6 +218,6 @@ cantabria 2027 cantabria_2027: 4 nombres sin municipio del INE (pedanías o vari
 == 2027 navarra: 0 de 272 municipios con fiestas locales
 == 2027 pais-vasco: 240 de 252 municipios con fiestas locales
 == 2027 la-rioja: 165 de 174 municipios con fiestas locales
-== 2027 valenciana: 0 de 543 municipios con fiestas locales
+== 2027 valenciana: 538 de 543 municipios con fiestas locales
 == 2027 ceuta: 1 de 1 municipios con fiestas locales
 == 2027 melilla: 0 de 1 municipios con fiestas locales
