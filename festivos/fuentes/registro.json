@@ -102,13 +102,13 @@
   "url": "https://noticias.juridicas.com/base_datos/CCAA/1012195-r-trabajo-y-seguridad-social-12-sep-2026-bizkaia-calendario-de-fiestas-locales.html"
  },
  "boe_2026": {
-  "descargado": "2026-12-14",
+  "descargado": "2026-12-15",
   "id": "BOE-A-2025-21667",
   "sha1": "bb9ce634cbbdbe83c91f24548a484c335a7acf5b",
   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-21667"
  },
  "boe_2027": {
-  "descargado": "2026-12-14",
+  "descargado": "2026-12-15",
   "id": "BOE-A-2026-21254",
   "sha1": "865b1e34a2d4495ebed54541e7cd04b846d23197",
   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-21254"
@@ -382,6 +382,12 @@
   "descargado_de": "https://www.iberley.es/legislacion/resolucion-765-2025-22-diciembre-director-general-economia-social-trabajo-modifican-fiestas-locales-ano-2026-caracter-retribuido-no-recuperable-ambito-comunicad-foral-navarra-27285650",
   "sha1": "33267ace0721a82a618c8bb0acf7cb4522a3408f",
   "url": "https://www.iberley.es/legislacion/resolucion-765-2025-22-diciembre-director-general-economia-social-trabajo-modifican-fiestas-locales-ano-2026-caracter-retribuido-no-recuperable-ambito-comunicad-foral-navarra-27285650"
+ },
+ "navarra_2027": {
+  "descargado": "2026-12-15",
+  "descargado_de": "https://cof-navarra.com/wp-content/uploads/2026/12/Fiestas-Oficiales-por-Poblacion-2027.pdf",
+  "sha1": "b86adacddee14eb17e4d44b1666ae740ec4e3d6c",
+  "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/243/20"
  },
  "rioja_2026": {
   "descargado": "2026-12-14",
