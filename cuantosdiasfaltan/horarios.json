@@ -1690,7 +1690,7 @@
 }
 ]
 },
-"descargado": "2026-12-14",
+"descargado": "2026-12-15",
 "madrid": [
 {
 "id": "401898187",
@@ -4162,188 +4162,6 @@ null
 },
 "tenis_hoy": [
 {
-"id": "187600",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-14T10:40Z",
-"hora_valida": true,
-"estado": "post",
-"ronda": "Round 1",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "10501",
-"n": "Maria Timofeeva",
-"pais": "Uzbekistán",
-"gano": true,
-"sets": [
-6,
-6
-]
-},
-{
-"id": "12855",
-"n": "Emma Lene",
-"pais": "Francia",
-"gano": false,
-"sets": [
-4,
-1
-]
-}
-]
-},
-{
-"id": "187601",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-14T12:10Z",
-"hora_valida": true,
-"estado": "post",
-"ronda": "Round 1",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "8067",
-"n": "Lucrezia Stefanini",
-"pais": "Italia",
-"gano": false,
-"sets": [
-4,
-4
-]
-},
-{
-"id": "12171",
-"n": "Jenny Lim",
-"pais": "Francia",
-"gano": true,
-"sets": [
-6,
-6
-]
-}
-]
-},
-{
-"id": "187603",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-14T14:00Z",
-"hora_valida": true,
-"estado": "post",
-"ronda": "Round 1",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "6508",
-"n": "Lucie Nguyen Tan",
-"pais": "Francia",
-"gano": false,
-"sets": [
-1,
-1
-]
-},
-{
-"id": "3705",
-"n": "Joanna Garland",
-"pais": "Taipei Chino",
-"gano": true,
-"sets": [
-6,
-6
-]
-}
-]
-},
-{
-"id": "187597",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-14T15:15Z",
-"hora_valida": true,
-"estado": "post",
-"ronda": "Round 1",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "18648",
-"n": "Liv Boulard",
-"pais": "Francia",
-"gano": true,
-"sets": [
-6
-]
-},
-{
-"id": "3954",
-"n": "Mariam Bolkvadze",
-"pais": "Georgia",
-"gano": false,
-"sets": [
-1
-]
-}
-]
-},
-{
-"id": "187591",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-14T16:10Z",
-"hora_valida": true,
-"estado": "in",
-"ronda": "Round 1",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "5133",
-"n": "Aneta Laboutkova",
-"pais": "Chequia",
-"gano": null,
-"sets": [
-4
-]
-},
-{
-"id": "8411",
-"n": "Lisa Pigato",
-"pais": "Italia",
-"gano": null,
-"sets": [
-4
-]
-}
-]
-},
-{
-"id": "187602",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-14T17:40Z",
-"hora_valida": true,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "17027",
-"n": "Aneta Kucmova",
-"pais": "Chequia",
-"gano": null,
-"sets": []
-},
-{
-"id": "3141",
-"n": "Berfu Cengiz",
-"pais": "Turquía",
-"gano": null,
-"sets": []
-}
-]
-},
-{
 "id": "187590",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
@@ -4494,6 +4312,318 @@ null
 "id": "2910",
 "n": "Greet Minnen",
 "pais": "Bélgica",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187610",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-16T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Round 2",
+"pista": "",
+"jugadores": [
+{
+"id": "18648",
+"n": "Liv Boulard",
+"pais": "Francia",
+"gano": null,
+"sets": []
+},
+{
+"id": "8411",
+"n": "Lisa Pigato",
+"pais": "Italia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187594",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-16T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Round 1",
+"pista": "",
+"jugadores": [
+{
+"id": "6061",
+"n": "Elsa Jacquemot",
+"pais": "Francia",
+"gano": null,
+"sets": []
+},
+{
+"id": "2929",
+"n": "Sara Sorribes Tormo",
+"pais": "España",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187615",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-16T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Round 2",
+"pista": "",
+"jugadores": [
+{
+"id": "-4",
+"n": "TBD",
+"pais": "",
+"gano": null,
+"sets": []
+},
+{
+"id": "-3",
+"n": "TBD",
+"pais": "",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187614",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-16T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Round 2",
+"pista": "",
+"jugadores": [
+{
+"id": "-4",
+"n": "TBD",
+"pais": "",
+"gano": null,
+"sets": []
+},
+{
+"id": "-3",
+"n": "TBD",
+"pais": "",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187613",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-16T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Round 2",
+"pista": "",
+"jugadores": [
+{
+"id": "-4",
+"n": "TBD",
+"pais": "",
+"gano": null,
+"sets": []
+},
+{
+"id": "-3",
+"n": "TBD",
+"pais": "",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187598",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-16T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Round 1",
+"pista": "",
+"jugadores": [
+{
+"id": "17702",
+"n": "Vendula Valdmannova",
+"pais": "Chequia",
+"gano": null,
+"sets": []
+},
+{
+"id": "10166",
+"n": "Tina Nadine Smith",
+"pais": "Australia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187609",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-16T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Round 2",
+"pista": "",
+"jugadores": [
+{
+"id": "10501",
+"n": "Maria Timofeeva",
+"pais": "Uzbekistán",
+"gano": null,
+"sets": []
+},
+{
+"id": "-3",
+"n": "TBD",
+"pais": "",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187608",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-16T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Round 2",
+"pista": "",
+"jugadores": [
+{
+"id": "-4",
+"n": "TBD",
+"pais": "",
+"gano": null,
+"sets": []
+},
+{
+"id": "3705",
+"n": "Joanna Garland",
+"pais": "Taipei Chino",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187607",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-16T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Round 2",
+"pista": "",
+"jugadores": [
+{
+"id": "-4",
+"n": "TBD",
+"pais": "",
+"gano": null,
+"sets": []
+},
+{
+"id": "-3",
+"n": "TBD",
+"pais": "",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187606",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-16T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Round 2",
+"pista": "",
+"jugadores": [
+{
+"id": "12171",
+"n": "Jenny Lim",
+"pais": "Francia",
+"gano": null,
+"sets": []
+},
+{
+"id": "17027",
+"n": "Aneta Kucmova",
+"pais": "Chequia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187588",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-16T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Round 1",
+"pista": "",
+"jugadores": [
+{
+"id": "3286",
+"n": "Jessika Ponchet",
+"pais": "Francia",
+"gano": null,
+"sets": []
+},
+{
+"id": "14947",
+"n": "Amandine Monnot",
+"pais": "Francia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187599",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-16T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Round 1",
+"pista": "",
+"jugadores": [
+{
+"id": "14444",
+"n": "Julia Avdeeva",
+"pais": "Rusia",
+"gano": null,
+"sets": []
+},
+{
+"id": "707",
+"n": "Zhang Shuai",
+"pais": "China",
 "gano": null,
 "sets": []
 }
@@ -5691,126 +5821,6 @@ null
 ],
 "futbol_hoy": [
 {
-"id": "401875032",
-"liga": "ita.1",
-"competicion": "Serie A",
-"utc": "2026-12-14T17:30Z",
-"hora_valida": true,
-"estado": "in",
-"detalle": "73'",
-"local": "Atalanta",
-"visitante": "Génova",
-"ids": [
-"105",
-"3263"
-],
-"goles": [
-"2",
-"0"
-],
-"es": false
-},
-{
-"id": "401882289",
-"liga": "esp.2",
-"competicion": "Segunda División",
-"utc": "2026-12-14T19:30Z",
-"hora_valida": true,
-"estado": "in",
-"detalle": "51'",
-"local": "Eldense",
-"visitante": "FC Andorra",
-"ids": [
-"7320",
-"20179"
-],
-"goles": [
-"1",
-"2"
-],
-"es": true
-},
-{
-"id": "401874783",
-"liga": "ita.1",
-"competicion": "Serie A",
-"utc": "2026-12-14T19:45Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Juventus",
-"visitante": "Monza",
-"ids": [
-"111",
-"4007"
-],
-"goles": [
-"0",
-"0"
-],
-"es": false
-},
-{
-"id": "401882772",
-"liga": "esp.1",
-"competicion": "LaLiga",
-"utc": "2026-12-14T20:00Z",
-"hora_valida": true,
-"estado": "in",
-"detalle": "36'",
-"local": "Espanyol",
-"visitante": "Celta Vigo",
-"ids": [
-"88",
-"85"
-],
-"goles": [
-"1",
-"0"
-],
-"es": true
-},
-{
-"id": "401879205",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-14T20:00Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Hull City",
-"visitante": "Tottenham Hotspur",
-"ids": [
-"306",
-"367"
-],
-"goles": [
-"0",
-"0"
-],
-"es": false
-},
-{
-"id": "401885368",
-"liga": "por.1",
-"competicion": "Liga Portugal",
-"utc": "2026-12-14T20:15Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Benfica",
-"visitante": "Braga",
-"ids": [
-"1929",
-"2994"
-],
-"goles": [
-"0",
-"0"
-],
-"es": false
-},
-{
 "id": "401938086",
 "liga": "esp.copa_del_rey",
 "competicion": "Copa del Rey",
@@ -5903,6 +5913,166 @@ null
 "ids": [
 "91",
 "83"
+],
+"goles": [
+"0",
+"0"
+],
+"es": true
+},
+{
+"id": "401938088",
+"liga": "esp.copa_del_rey",
+"competicion": "Copa del Rey",
+"utc": "2026-12-16T18:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Castellón",
+"visitante": "Albacete",
+"ids": [
+"4438",
+"2737"
+],
+"goles": [
+"0",
+"0"
+],
+"es": true
+},
+{
+"id": "401938085",
+"liga": "esp.copa_del_rey",
+"competicion": "Copa del Rey",
+"utc": "2026-12-16T18:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Girona",
+"visitante": "Alavés",
+"ids": [
+"9812",
+"96"
+],
+"goles": [
+"0",
+"0"
+],
+"es": true
+},
+{
+"id": "401938082",
+"liga": "esp.copa_del_rey",
+"competicion": "Copa del Rey",
+"utc": "2026-12-16T18:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Reus FC Reddis",
+"visitante": "Real Sociedad",
+"ids": [
+"131470",
+"89"
+],
+"goles": [
+"0",
+"0"
+],
+"es": true
+},
+{
+"id": "401882466",
+"liga": "esp.w.1",
+"competicion": "Liga F",
+"utc": "2026-12-16T19:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Tenerife",
+"visitante": "Alavés",
+"ids": [
+"131393",
+"21378"
+],
+"goles": [
+"0",
+"0"
+],
+"es": true
+},
+{
+"id": "401938081",
+"liga": "esp.copa_del_rey",
+"competicion": "Copa del Rey",
+"utc": "2026-12-16T20:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Arosa",
+"visitante": "Atlético de Madrid",
+"ids": [
+"22080",
+"1068"
+],
+"goles": [
+"0",
+"0"
+],
+"es": true
+},
+{
+"id": "401938084",
+"liga": "esp.copa_del_rey",
+"competicion": "Copa del Rey",
+"utc": "2026-12-16T20:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Mirandés",
+"visitante": "Deportivo La Coruña",
+"ids": [
+"4515",
+"90"
+],
+"goles": [
+"0",
+"0"
+],
+"es": true
+},
+{
+"id": "401938067",
+"liga": "esp.copa_del_rey",
+"competicion": "Copa del Rey",
+"utc": "2026-12-16T20:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Rayo Majadahonda",
+"visitante": "Osasuna",
+"ids": [
+"9028",
+"97"
+],
+"goles": [
+"0",
+"0"
+],
+"es": true
+},
+{
+"id": "401938069",
+"liga": "esp.copa_del_rey",
+"competicion": "Copa del Rey",
+"utc": "2026-12-16T20:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Sant Andreu",
+"visitante": "Valencia",
+"ids": [
+"5424",
+"94"
 ],
 "goles": [
 "0",
@@ -9661,7 +9831,7 @@ null
 "id": "401882772",
 "utc": "2026-12-14T20:00Z",
 "hora_valida": true,
-"estado": "in",
+"estado": "post",
 "competicion": "LALIGA",
 "local": "Espanyol",
 "visitante": "Celta Vigo",
@@ -9669,7 +9839,7 @@ null
 "estadio": "RCDE Stadium",
 "goles": [
 "1",
-"0"
+"1"
 ]
 },
 {
