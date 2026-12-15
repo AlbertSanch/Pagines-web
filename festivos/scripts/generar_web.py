@@ -553,6 +553,24 @@ def pagina_provincia(datos, codp, muni_prov):
                   indexable=alguno and len(muni_prov) > 1)  # Ceuta y Melilla: la página del municipio ya lo dice todo
 
 
+IMPRIMIBLES = "https://imprimibles.es"
+
+
+def _imprimibles():
+    """Qué calendarios para imprimir hay en imprimibles.es (misma web del autor): comunidades del calendario 2027 y
+    territorios del calendario escolar. Si falta algún fichero, no se enlaza nada."""
+    base = RAIZ.parent / "imprimibles" / "content" / "datos"
+    try:
+        cal = json.loads((base / "festivos-2027.json").read_text(encoding="utf-8"))["comunidades"]
+        esc = json.loads((base / "escolar-2026-2027.json").read_text(encoding="utf-8"))
+        return set(cal), esc["curso"], [(t["ccaa"], t["slug"], t["nombre"]) for t in esc["territorios"]]
+    except (OSError, KeyError, ValueError):
+        return set(), "", []
+
+
+IMP_CAL, IMP_CURSO, IMP_ESC = _imprimibles()
+
+
 def pagina_comunidad(datos, ccaa, provs):
     nombre = COMUNIDADES[ccaa][0]
     secciones = []
@@ -567,7 +585,8 @@ def pagina_comunidad(datos, ccaa, provs):
     cuerpo = f"""<h1>Calendario laboral {escape(nombre)} {max(ANIOS)}</h1>
 <p class="lead">Festivos de {escape(nombre)} en {' y '.join(map(str, ANIOS))}: festivos nacionales y autonómicos. Busca tu municipio para ver también sus fiestas locales.</p>
 {''.join(secciones)}
-<section><h2>Fiestas locales por provincia</h2><ul class="lista-municipios">{enlaces}</ul></section>"""
+<section><h2>Fiestas locales por provincia</h2><ul class="lista-municipios">{enlaces}</ul></section>
+{f'<section><h2>Calendario 2027 para imprimir</h2><p>¿Lo quieres en papel? En imprimibles.es tienes el <a href="{IMPRIMIBLES}/calendarios/2027-{ccaa}/" rel="noopener">calendario 2027 {escape(de(nombre))} para imprimir</a>, con estos festivos ya marcados, en PDF y en Excel. Gratis.</p></section>' if ccaa in IMP_CAL else ''}"""
     return pagina(f"/comunidad/{ccaa}/", f"Calendario laboral {nombre} {max(ANIOS)}: festivos y puentes",
                   f"Festivos de {nombre} en {' y '.join(map(str, ANIOS))} según el BOE: fiestas nacionales y autonómicas, puentes y fiestas locales por provincia.",
                   cuerpo, [(nombre, None)])
@@ -1293,6 +1312,21 @@ def seccion_escolar(t, datos, titulo):
 </section>"""
 
 
+def imprimir_escolar(ccaa, nombre):
+    """Enlace al calendario escolar para imprimir de imprimibles.es (uno por comunidad o por provincia)."""
+    ts = [(sl, n) for c, sl, n in IMP_ESC if c == ccaa]
+    if not ts:
+        return ""
+    url = lambda sl: f"{IMPRIMIBLES}/calendarios/escolar-{IMP_CURSO}-{sl}/"  # noqa: E731
+    if len(ts) == 1:
+        enlace = f'el <a href="{url(ts[0][0])}" rel="noopener">calendario escolar {IMP_CURSO} {escape(de(nombre))} para imprimir</a>'
+    else:
+        enlace = ("el calendario escolar para imprimir de cada provincia: "
+                  + lista_y([f'<a href="{url(sl)}" rel="noopener">{escape(n)}</a>' for sl, n in ts]))
+    return (f'<section><h2>Calendario escolar para imprimir</h2><p>Para tenerlo en la nevera: en imprimibles.es tienes {enlace}, '
+            "de septiembre a junio en una hoja A4, con las vacaciones y los días sin clase ya marcados. PDF gratis.</p></section>")
+
+
 def pagina_escolar_ccaa(esc, ccaa, datos):
     nombre = COMUNIDADES[ccaa][0]
     ts = [t for t in esc["territorios"] if t["ccaa"] == ccaa]
@@ -1332,6 +1366,7 @@ def pagina_escolar_ccaa(esc, ccaa, datos):
 <section class="contenido"><h2>Organiza las vacaciones con las de los niños</h2>
 <p>Mira los <a href="/comunidad/{ccaa}/">festivos {escape(de(nombre))}</a> y las fiestas locales de tu municipio, que también son días sin clase, o usa el <a href="/planificador-vacaciones/">planificador de vacaciones</a> para encadenar puentes. Puedes ver el <a href="/calendario-escolar/">calendario escolar de todas las comunidades</a>.</p>
 <p>Cada centro puede tener además días de libre disposición o fiestas propias: confírmalos siempre con el colegio o el instituto.</p></section>
+{imprimir_escolar(ccaa, nombre)}
 <section><h2>Preguntas frecuentes</h2><div class="faq">{faq_html(preguntas)}</div></section>"""
     return pagina(f"/calendario-escolar/{ccaa}/", f"Calendario escolar {curso} {de(nombre)}: inicio de curso y vacaciones",
                   f"Cuándo empiezan las clases en {nombre} en el curso {curso}, las vacaciones de Navidad y Semana Santa y los días no lectivos, según la norma oficial.",
