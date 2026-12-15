@@ -423,7 +423,7 @@ def pagina_municipio(datos, cod, m, vecinos):
     lista_vecinos = "".join(f'<li><a href="{v["url"]}">{escape(v["nombre"])}</a></li>' for v in vecinos)
     proximos = [x for a in ANIOS for x in festivos_de(datos, a, cod) if x["f"] >= HOY.isoformat()][:4]
     cuerpo = f"""<section class="cabecera-muni">
-<div><h1>Festivos en {escape(N)}</h1>
+<div><h1>Calendario laboral {escape(N)} {max(ANIOS)}</h1>
 <p class="lead">Calendario laboral de {escape(N)} ({escape(prov_nombre)}): fiestas locales, {escape(de(ccaa_nombre))} y nacionales de {' y '.join(map(str, ANIOS))}.</p>
 <ul class="chips"><li><a href="/planificador-vacaciones/?m={cod}&amp;a={max(ANIOS)}">🏖️ Planificar vacaciones</a></li><li><a href="/calculadora-dias-laborables/?m={cod}">🧮 Días laborables</a></li><li><a href="/puentes-{max(ANIOS)}/">🌉 Puentes {max(ANIOS)}</a></li><li><a href="{RUTAS_PROV[cod[:2]]}">Provincia de {escape(prov_nombre)}</a></li><li><a href="/comunidad/{ccaa}/">{escape(ccaa_nombre)}</a></li></ul></div>
 <div class="hoy" id="hoy" data-municipio="{escape(N)}"></div>
@@ -437,9 +437,12 @@ def pagina_municipio(datos, cod, m, vecinos):
 <p><a href="{RUTAS_PROV[cod[:2]]}">Todos los festivos locales de la provincia de {escape(prov_nombre)} →</a> · <a href="/comunidad/{ccaa}/">Calendario laboral {escape(de(ccaa_nombre))} →</a></p></section>
 <script type="application/json" id="datos-festivos">{json.dumps({"municipio": N, "festivos": embebido, "locales": [a for a in ANIOS if tiene_locales(datos, a, cod)]}, ensure_ascii=False, separators=(",", ":"))}</script>"""
     anio_tit = max(a for a in ANIOS)
-    titulo = f"Festivos en {corto(m['nombre_ine'])} {min(ANIOS)} y {anio_tit}: calendario laboral"
+    # Desde mediados de diciembre se busca «calendario laboral <municipio> <año siguiente>»: el título lo dice así
+    titulo = f"Calendario laboral {corto(m['nombre_ine'])} {anio_tit}: festivos locales"
     if len(titulo) > 65:
-        titulo = f"Festivos en {corto(m['nombre_ine'])} {min(ANIOS)} y {anio_tit}"
+        titulo = f"Calendario laboral {corto(m['nombre_ine'])} {anio_tit}: festivos"
+    if len(titulo) > 65:
+        titulo = f"Calendario laboral {corto(m['nombre_ine'])} {anio_tit}"
     con_locales = [a for a in ANIOS if tiene_locales(datos, a, cod)]
     # Descripción para Google: qué hay en la página, sin dar las fechas (si las da, nadie entra)
     desc = (f"Cuáles son las fiestas locales de {N} en {' y '.join(map(str, ANIOS))}, el próximo festivo, "
@@ -561,11 +564,11 @@ def pagina_comunidad(datos, ccaa, provs):
 {tabla_festivos(lista)}{bloque_puentes(lista, anio)}{notas}
 <p class="fuente">Fuente: <a href="{datos[anio]['boe']['url']}" rel="nofollow noopener">{escape(datos[anio]['boe']['titulo'])}</a>.</p></section>""")
     enlaces = "".join(f'<li><a href="{RUTAS_PROV[p]}">{escape(PROVINCIAS[p][0])}</a></li>' for p in provs)
-    cuerpo = f"""<h1>Festivos en {escape(nombre)}</h1>
-<p class="lead">Calendario laboral de {escape(nombre)} en {' y '.join(map(str, ANIOS))}: festivos nacionales y autonómicos. Busca tu municipio para ver también sus fiestas locales.</p>
+    cuerpo = f"""<h1>Calendario laboral {escape(nombre)} {max(ANIOS)}</h1>
+<p class="lead">Festivos de {escape(nombre)} en {' y '.join(map(str, ANIOS))}: festivos nacionales y autonómicos. Busca tu municipio para ver también sus fiestas locales.</p>
 {''.join(secciones)}
 <section><h2>Fiestas locales por provincia</h2><ul class="lista-municipios">{enlaces}</ul></section>"""
-    return pagina(f"/comunidad/{ccaa}/", f"Calendario laboral {nombre} {min(ANIOS)} y {max(ANIOS)}: festivos",
+    return pagina(f"/comunidad/{ccaa}/", f"Calendario laboral {nombre} {max(ANIOS)}: festivos y puentes",
                   f"Festivos de {nombre} en {' y '.join(map(str, ANIOS))} según el BOE: fiestas nacionales y autonómicas, puentes y fiestas locales por provincia.",
                   cuerpo, [(nombre, None)])
 
