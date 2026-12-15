@@ -499,6 +499,14 @@
    "anio": 2027,
    "descarga": "https://www.laboral-social.com/sites/laboral-social.com/files/FIESTAS-LOCALES-COMUNIDAD-VALENCIANA-2027.pdf",
    "nota": "Resolución de 25 de noviembre de 2026 de la DG de Trabajo, Cooperativismo y Seguridad Laboral (DOGV de 4 de diciembre de 2026)"
+  },
+  {
+   "id": "navarra_2027",
+   "ccaa": "navarra",
+   "anio": 2027,
+   "descarga": "https://cof-navarra.com/wp-content/uploads/2026/12/Fiestas-Oficiales-por-Poblacion-2027.pdf",
+   "oficial": "https://bon.navarra.es/es/anuncio/-/texto/2026/243/20",
+   "nota": "Resolución 584/2026, de 19 de noviembre (BON 243 de 4 de diciembre de 2026)"
   }
  ]
 }
