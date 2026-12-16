@@ -2159,8 +2159,8 @@ null
 },
 {
 "id": "401882739",
-"utc": "2027-01-10T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-09T20:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Real Madrid",
@@ -2927,7 +2927,7 @@ null
 {
 "id": "401882740",
 "utc": "2027-01-10T20:00Z",
-"hora_valida": false,
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Osasuna",
@@ -4165,9 +4165,9 @@ null
 "id": "187598",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-16T09:00Z",
+"utc": "2026-12-16T09:05Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Centre",
 "jugadores": [
@@ -4175,15 +4175,21 @@ null
 "id": "17702",
 "n": "Vendula Valdmannova",
 "pais": "Chequia",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+7,
+7
+]
 },
 {
 "id": "10166",
 "n": "Tina Nadine Smith",
 "pais": "Australia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+6,
+5
+]
 }
 ]
 },
@@ -4191,9 +4197,9 @@ null
 "id": "187599",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-16T10:30Z",
+"utc": "2026-12-16T11:55Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 1",
 "pista": "Centre",
 "jugadores": [
@@ -4201,15 +4207,21 @@ null
 "id": "14444",
 "n": "Julia Avdeeva",
 "pais": "Rusia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+1,
+3
+]
 },
 {
 "id": "707",
 "n": "Zhang Shuai",
 "pais": "China",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
 }
 ]
 },
@@ -4217,9 +4229,9 @@ null
 "id": "187594",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-16T12:00Z",
+"utc": "2026-12-16T13:05Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "in",
 "ronda": "Round 1",
 "pista": "Centre",
 "jugadores": [
@@ -4228,14 +4240,22 @@ null
 "n": "Elsa Jacquemot",
 "pais": "Francia",
 "gano": null,
-"sets": []
+"sets": [
+6,
+1,
+3
+]
 },
 {
 "id": "2929",
 "n": "Sara Sorribes Tormo",
 "pais": "España",
 "gano": null,
-"sets": []
+"sets": [
+3,
+6,
+4
+]
 }
 ]
 },
@@ -4243,7 +4263,7 @@ null
 "id": "187588",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-16T13:30Z",
+"utc": "2026-12-16T15:30Z",
 "hora_valida": true,
 "estado": "pre",
 "ronda": "Round 1",
@@ -4269,7 +4289,7 @@ null
 "id": "187610",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-16T16:30Z",
+"utc": "2026-12-16T17:30Z",
 "hora_valida": true,
 "estado": "pre",
 "ronda": "Round 2",
@@ -4295,7 +4315,7 @@ null
 "id": "187609",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-16T18:00Z",
+"utc": "2026-12-16T18:30Z",
 "hora_valida": true,
 "estado": "pre",
 "ronda": "Round 2",
@@ -4927,8 +4947,8 @@ null
 },
 {
 "id": "401882744",
-"utc": "2027-01-10T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-09T13:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Atlético de Madrid",
@@ -6718,8 +6738,8 @@ null
 },
 {
 "id": "401882741",
-"utc": "2027-01-10T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-10T15:15Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Espanyol",
@@ -7410,8 +7430,8 @@ null
 },
 {
 "id": "401882745",
-"utc": "2027-01-10T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-10T17:30Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Athletic Club",
@@ -8057,8 +8077,8 @@ null
 },
 {
 "id": "401882738",
-"utc": "2027-01-10T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-11T20:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Sevilla FC",
@@ -8689,8 +8709,8 @@ null
 },
 {
 "id": "401882737",
-"utc": "2027-01-10T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-09T17:30Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Valencia",
@@ -9351,8 +9371,8 @@ null
 },
 {
 "id": "401882737",
-"utc": "2027-01-10T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-09T17:30Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Valencia",
@@ -10058,8 +10078,8 @@ null
 },
 {
 "id": "401882738",
-"utc": "2027-01-10T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-11T20:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Sevilla FC",
