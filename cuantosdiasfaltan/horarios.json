@@ -4162,176 +4162,52 @@ null
 },
 "tenis_hoy": [
 {
-"id": "187598",
+"id": "187608",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-16T09:05Z",
+"utc": "2026-12-17T09:00Z",
 "hora_valida": true,
-"estado": "post",
-"ronda": "Round 1",
+"estado": "pre",
+"ronda": "Round 2",
+"pista": "Centre",
+"jugadores": [
+{
+"id": "2282",
+"n": "Ekaterine Gorgodze",
+"pais": "Georgia",
+"gano": null,
+"sets": []
+},
+{
+"id": "3705",
+"n": "Joanna Garland",
+"pais": "Taipei Chino",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187614",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-17T10:30Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Round 2",
 "pista": "Centre",
 "jugadores": [
 {
 "id": "17702",
 "n": "Vendula Valdmannova",
 "pais": "Chequia",
-"gano": true,
-"sets": [
-7,
-7
-]
-},
-{
-"id": "10166",
-"n": "Tina Nadine Smith",
-"pais": "Australia",
-"gano": false,
-"sets": [
-6,
-5
-]
-}
-]
-},
-{
-"id": "187599",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-16T11:55Z",
-"hora_valida": true,
-"estado": "post",
-"ronda": "Round 1",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "14444",
-"n": "Julia Avdeeva",
-"pais": "Rusia",
-"gano": false,
-"sets": [
-1,
-3
-]
+"gano": null,
+"sets": []
 },
 {
 "id": "707",
 "n": "Zhang Shuai",
 "pais": "China",
-"gano": true,
-"sets": [
-6,
-6
-]
-}
-]
-},
-{
-"id": "187594",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-16T13:05Z",
-"hora_valida": true,
-"estado": "in",
-"ronda": "Round 1",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "6061",
-"n": "Elsa Jacquemot",
-"pais": "Francia",
-"gano": null,
-"sets": [
-6,
-1,
-3
-]
-},
-{
-"id": "2929",
-"n": "Sara Sorribes Tormo",
-"pais": "España",
-"gano": null,
-"sets": [
-3,
-6,
-4
-]
-}
-]
-},
-{
-"id": "187588",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-16T15:30Z",
-"hora_valida": true,
-"estado": "pre",
-"ronda": "Round 1",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "3286",
-"n": "Jessika Ponchet",
-"pais": "Francia",
-"gano": null,
-"sets": []
-},
-{
-"id": "14947",
-"n": "Amandine Monnot",
-"pais": "Francia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187610",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-16T17:30Z",
-"hora_valida": true,
-"estado": "pre",
-"ronda": "Round 2",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "18648",
-"n": "Liv Boulard",
-"pais": "Francia",
-"gano": null,
-"sets": []
-},
-{
-"id": "8411",
-"n": "Lisa Pigato",
-"pais": "Italia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187609",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-16T18:30Z",
-"hora_valida": true,
-"estado": "pre",
-"ronda": "Round 2",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "10501",
-"n": "Maria Timofeeva",
-"pais": "Uzbekistán",
-"gano": null,
-"sets": []
-},
-{
-"id": "2910",
-"n": "Greet Minnen",
-"pais": "Bélgica",
 "gano": null,
 "sets": []
 }
@@ -4341,11 +4217,11 @@ null
 "id": "187606",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T05:00Z",
-"hora_valida": false,
+"utc": "2026-12-17T11:30Z",
+"hora_valida": true,
 "estado": "pre",
 "ronda": "Round 2",
-"pista": "",
+"pista": "Centre",
 "jugadores": [
 {
 "id": "12171",
@@ -4367,11 +4243,11 @@ null
 "id": "187607",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T05:00Z",
-"hora_valida": false,
+"utc": "2026-12-17T13:00Z",
+"hora_valida": true,
 "estado": "pre",
 "ronda": "Round 2",
-"pista": "",
+"pista": "Centre",
 "jugadores": [
 {
 "id": "2506",
@@ -4381,35 +4257,9 @@ null
 "sets": []
 },
 {
-"id": "-3",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187608",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Round 2",
-"pista": "",
-"jugadores": [
-{
-"id": "2282",
-"n": "Ekaterine Gorgodze",
-"pais": "Georgia",
-"gano": null,
-"sets": []
-},
-{
-"id": "3705",
-"n": "Joanna Garland",
-"pais": "Taipei Chino",
+"id": "3286",
+"n": "Jessika Ponchet",
+"pais": "Francia",
 "gano": null,
 "sets": []
 }
@@ -4419,11 +4269,11 @@ null
 "id": "187613",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T05:00Z",
-"hora_valida": false,
+"utc": "2026-12-17T14:30Z",
+"hora_valida": true,
 "estado": "pre",
 "ronda": "Round 2",
-"pista": "",
+"pista": "Centre",
 "jugadores": [
 {
 "id": "13219",
@@ -4442,13 +4292,39 @@ null
 ]
 },
 {
-"id": "187614",
+"id": "187615",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T05:00Z",
-"hora_valida": false,
+"utc": "2026-12-17T16:00Z",
+"hora_valida": true,
 "estado": "pre",
 "ronda": "Round 2",
+"pista": "Centre",
+"jugadores": [
+{
+"id": "2929",
+"n": "Sara Sorribes Tormo",
+"pais": "España",
+"gano": null,
+"sets": []
+},
+{
+"id": "5161",
+"n": "Alice Tubello",
+"pais": "Francia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187612",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-18T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Quarterfinal",
 "pista": "",
 "jugadores": [
 {
@@ -4468,13 +4344,13 @@ null
 ]
 },
 {
-"id": "187615",
+"id": "187611",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T05:00Z",
+"utc": "2026-12-18T05:00Z",
 "hora_valida": false,
 "estado": "pre",
-"ronda": "Round 2",
+"ronda": "Quarterfinal",
 "pista": "",
 "jugadores": [
 {
@@ -4485,9 +4361,61 @@ null
 "sets": []
 },
 {
-"id": "5161",
-"n": "Alice Tubello",
-"pais": "Francia",
+"id": "-3",
+"n": "TBD",
+"pais": "",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187605",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-18T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Quarterfinal",
+"pista": "",
+"jugadores": [
+{
+"id": "-4",
+"n": "TBD",
+"pais": "",
+"gano": null,
+"sets": []
+},
+{
+"id": "-3",
+"n": "TBD",
+"pais": "",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187604",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-18T05:00Z",
+"hora_valida": false,
+"estado": "pre",
+"ronda": "Quarterfinal",
+"pista": "",
+"jugadores": [
+{
+"id": "-4",
+"n": "TBD",
+"pais": "",
+"gano": null,
+"sets": []
+},
+{
+"id": "8411",
+"n": "Lisa Pigato",
+"pais": "Italia",
 "gano": null,
 "sets": []
 }
@@ -4904,15 +4832,15 @@ null
 "id": "401938081",
 "utc": "2026-12-16T20:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "Copa del Rey",
 "local": "Arosa",
 "visitante": "Atlético de Madrid",
 "en_casa": false,
 "estadio": "Estadio de A Lomba",
 "goles": [
-null,
-null
+"0",
+"5"
 ]
 },
 {
@@ -5685,166 +5613,6 @@ null
 ],
 "futbol_hoy": [
 {
-"id": "401938088",
-"liga": "esp.copa_del_rey",
-"competicion": "Copa del Rey",
-"utc": "2026-12-16T18:00Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Castellón",
-"visitante": "Albacete",
-"ids": [
-"4438",
-"2737"
-],
-"goles": [
-"0",
-"0"
-],
-"es": true
-},
-{
-"id": "401938085",
-"liga": "esp.copa_del_rey",
-"competicion": "Copa del Rey",
-"utc": "2026-12-16T18:00Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Girona",
-"visitante": "Alavés",
-"ids": [
-"9812",
-"96"
-],
-"goles": [
-"0",
-"0"
-],
-"es": true
-},
-{
-"id": "401938082",
-"liga": "esp.copa_del_rey",
-"competicion": "Copa del Rey",
-"utc": "2026-12-16T18:00Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Reus FC Reddis",
-"visitante": "Real Sociedad",
-"ids": [
-"131470",
-"89"
-],
-"goles": [
-"0",
-"0"
-],
-"es": true
-},
-{
-"id": "401882466",
-"liga": "esp.w.1",
-"competicion": "Liga F",
-"utc": "2026-12-16T19:00Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Tenerife",
-"visitante": "Alavés",
-"ids": [
-"131393",
-"21378"
-],
-"goles": [
-"0",
-"0"
-],
-"es": true
-},
-{
-"id": "401938081",
-"liga": "esp.copa_del_rey",
-"competicion": "Copa del Rey",
-"utc": "2026-12-16T20:00Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Arosa",
-"visitante": "Atlético de Madrid",
-"ids": [
-"22080",
-"1068"
-],
-"goles": [
-"0",
-"0"
-],
-"es": true
-},
-{
-"id": "401938084",
-"liga": "esp.copa_del_rey",
-"competicion": "Copa del Rey",
-"utc": "2026-12-16T20:00Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Mirandés",
-"visitante": "Deportivo La Coruña",
-"ids": [
-"4515",
-"90"
-],
-"goles": [
-"0",
-"0"
-],
-"es": true
-},
-{
-"id": "401938067",
-"liga": "esp.copa_del_rey",
-"competicion": "Copa del Rey",
-"utc": "2026-12-16T20:00Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Rayo Majadahonda",
-"visitante": "Osasuna",
-"ids": [
-"9028",
-"97"
-],
-"goles": [
-"0",
-"0"
-],
-"es": true
-},
-{
-"id": "401938069",
-"liga": "esp.copa_del_rey",
-"competicion": "Copa del Rey",
-"utc": "2026-12-16T20:00Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Sant Andreu",
-"visitante": "Valencia",
-"ids": [
-"5424",
-"94"
-],
-"goles": [
-"0",
-"0"
-],
-"es": true
-},
-{
 "id": "401938068",
 "liga": "esp.copa_del_rey",
 "competicion": "Copa del Rey",
@@ -6277,6 +6045,66 @@ null
 "ids": [
 "8089",
 "909"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401875016",
+"liga": "ita.1",
+"competicion": "Serie A",
+"utc": "2026-12-18T17:30Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Frosinone",
+"visitante": "Lazio",
+"ids": [
+"4057",
+"112"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401884700",
+"liga": "ger.1",
+"competicion": "Bundesliga",
+"utc": "2026-12-18T19:30Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Bayern München",
+"visitante": "Werder Bremen",
+"ids": [
+"132",
+"137"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401874996",
+"liga": "ita.1",
+"competicion": "Serie A",
+"utc": "2026-12-18T19:45Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Lecce",
+"visitante": "Internazionale",
+"ids": [
+"113",
+"110"
 ],
 "goles": [
 "0",
@@ -8666,15 +8494,15 @@ null
 "id": "401938069",
 "utc": "2026-12-16T20:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "Copa del Rey",
 "local": "Sant Andreu",
 "visitante": "Valencia",
 "en_casa": false,
 "estadio": "Narcís Sala",
 "goles": [
-null,
-null
+"1",
+"2"
 ]
 },
 {
