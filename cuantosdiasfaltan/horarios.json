@@ -1690,7 +1690,7 @@
 }
 ]
 },
-"descargado": "2026-12-16",
+"descargado": "2026-12-17",
 "madrid": [
 {
 "id": "401898187",
@@ -4165,9 +4165,9 @@ null
 "id": "187608",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T09:00Z",
+"utc": "2026-12-17T09:05Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 2",
 "pista": "Centre",
 "jugadores": [
@@ -4175,15 +4175,21 @@ null
 "id": "2282",
 "n": "Ekaterine Gorgodze",
 "pais": "Georgia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+3,
+5
+]
 },
 {
 "id": "3705",
 "n": "Joanna Garland",
 "pais": "Taipei Chino",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+7
+]
 }
 ]
 },
@@ -4191,7 +4197,7 @@ null
 "id": "187614",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T10:30Z",
+"utc": "2026-12-17T11:00Z",
 "hora_valida": true,
 "estado": "pre",
 "ronda": "Round 2",
@@ -4217,7 +4223,7 @@ null
 "id": "187606",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T11:30Z",
+"utc": "2026-12-17T12:30Z",
 "hora_valida": true,
 "estado": "pre",
 "ronda": "Round 2",
@@ -4243,7 +4249,7 @@ null
 "id": "187607",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T13:00Z",
+"utc": "2026-12-17T14:00Z",
 "hora_valida": true,
 "estado": "pre",
 "ronda": "Round 2",
@@ -4269,7 +4275,7 @@ null
 "id": "187613",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T14:30Z",
+"utc": "2026-12-17T15:30Z",
 "hora_valida": true,
 "estado": "pre",
 "ronda": "Round 2",
@@ -4295,7 +4301,7 @@ null
 "id": "187615",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T16:00Z",
+"utc": "2026-12-17T17:00Z",
 "hora_valida": true,
 "estado": "pre",
 "ronda": "Round 2",
@@ -4406,9 +4412,9 @@ null
 "pista": "",
 "jugadores": [
 {
-"id": "-4",
-"n": "TBD",
-"pais": "",
+"id": "2910",
+"n": "Greet Minnen",
+"pais": "Bélgica",
 "gano": null,
 "sets": []
 },
