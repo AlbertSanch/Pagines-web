@@ -2116,15 +2116,15 @@
 "id": "401938083",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "in",
 "competicion": "Copa del Rey",
 "local": "Real Ávila",
 "visitante": "Real Madrid",
 "en_casa": false,
 "estadio": "Municipal Adolfo Suárez",
 "goles": [
-null,
-null
+"0",
+"1"
 ]
 },
 {
@@ -4199,7 +4199,7 @@ null
 "torneo": "Open BLS de Limoges",
 "utc": "2026-12-17T11:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Round 2",
 "pista": "Centre",
 "jugadores": [
@@ -4207,6 +4207,218 @@ null
 "id": "17702",
 "n": "Vendula Valdmannova",
 "pais": "Chequia",
+"gano": false,
+"sets": [
+2,
+4
+]
+},
+{
+"id": "707",
+"n": "Zhang Shuai",
+"pais": "China",
+"gano": true,
+"sets": [
+6,
+6
+]
+}
+]
+},
+{
+"id": "187606",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-17T12:30Z",
+"hora_valida": true,
+"estado": "post",
+"ronda": "Round 2",
+"pista": "Centre",
+"jugadores": [
+{
+"id": "12171",
+"n": "Jenny Lim",
+"pais": "Francia",
+"gano": true,
+"sets": [
+6,
+6
+]
+},
+{
+"id": "17027",
+"n": "Aneta Kucmova",
+"pais": "Chequia",
+"gano": false,
+"sets": [
+1,
+1
+]
+}
+]
+},
+{
+"id": "187607",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-17T13:50Z",
+"hora_valida": true,
+"estado": "post",
+"ronda": "Round 2",
+"pista": "Centre",
+"jugadores": [
+{
+"id": "2506",
+"n": "Anna-Lena Friedsam",
+"pais": "Alemania",
+"gano": false,
+"sets": [
+3,
+4
+]
+},
+{
+"id": "3286",
+"n": "Jessika Ponchet",
+"pais": "Francia",
+"gano": true,
+"sets": [
+6,
+6
+]
+}
+]
+},
+{
+"id": "187613",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-17T15:35Z",
+"hora_valida": true,
+"estado": "post",
+"ronda": "Round 2",
+"pista": "Centre",
+"jugadores": [
+{
+"id": "13219",
+"n": "Mia Ristic",
+"pais": "República Serbia",
+"gano": false,
+"sets": [
+5,
+2
+]
+},
+{
+"id": "3182",
+"n": "Ekaterina Alexandrova",
+"pais": "Rusia",
+"gano": true,
+"sets": [
+7,
+6
+]
+}
+]
+},
+{
+"id": "187615",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-17T16:55Z",
+"hora_valida": true,
+"estado": "post",
+"ronda": "Round 2",
+"pista": "Centre",
+"jugadores": [
+{
+"id": "2929",
+"n": "Sara Sorribes Tormo",
+"pais": "España",
+"gano": false,
+"sets": [
+3,
+1
+]
+},
+{
+"id": "5161",
+"n": "Alice Tubello",
+"pais": "Francia",
+"gano": true,
+"sets": [
+6,
+6
+]
+}
+]
+},
+{
+"id": "187604",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-18T10:30Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Quarterfinal",
+"pista": "Centre",
+"jugadores": [
+{
+"id": "2910",
+"n": "Greet Minnen",
+"pais": "Bélgica",
+"gano": null,
+"sets": []
+},
+{
+"id": "8411",
+"n": "Lisa Pigato",
+"pais": "Italia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187605",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-18T12:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Quarterfinal",
+"pista": "Centre",
+"jugadores": [
+{
+"id": "3286",
+"n": "Jessika Ponchet",
+"pais": "Francia",
+"gano": null,
+"sets": []
+},
+{
+"id": "3705",
+"n": "Joanna Garland",
+"pais": "Taipei Chino",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "187611",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-18T13:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Quarterfinal",
+"pista": "Centre",
+"jugadores": [
+{
+"id": "12171",
+"n": "Jenny Lim",
+"pais": "Francia",
 "gano": null,
 "sets": []
 },
@@ -4220,71 +4432,19 @@ null
 ]
 },
 {
-"id": "187606",
+"id": "187612",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T12:30Z",
+"utc": "2026-12-18T14:30Z",
 "hora_valida": true,
 "estado": "pre",
-"ronda": "Round 2",
+"ronda": "Quarterfinal",
 "pista": "Centre",
 "jugadores": [
 {
-"id": "12171",
-"n": "Jenny Lim",
+"id": "5161",
+"n": "Alice Tubello",
 "pais": "Francia",
-"gano": null,
-"sets": []
-},
-{
-"id": "17027",
-"n": "Aneta Kucmova",
-"pais": "Chequia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187607",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T14:00Z",
-"hora_valida": true,
-"estado": "pre",
-"ronda": "Round 2",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "2506",
-"n": "Anna-Lena Friedsam",
-"pais": "Alemania",
-"gano": null,
-"sets": []
-},
-{
-"id": "3286",
-"n": "Jessika Ponchet",
-"pais": "Francia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187613",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T15:30Z",
-"hora_valida": true,
-"estado": "pre",
-"ronda": "Round 2",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "13219",
-"n": "Mia Ristic",
-"pais": "República Serbia",
 "gano": null,
 "sets": []
 },
@@ -4292,136 +4452,6 @@ null
 "id": "3182",
 "n": "Ekaterina Alexandrova",
 "pais": "Rusia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187615",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-17T17:00Z",
-"hora_valida": true,
-"estado": "pre",
-"ronda": "Round 2",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "2929",
-"n": "Sara Sorribes Tormo",
-"pais": "España",
-"gano": null,
-"sets": []
-},
-{
-"id": "5161",
-"n": "Alice Tubello",
-"pais": "Francia",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187612",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-18T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Quarterfinal",
-"pista": "",
-"jugadores": [
-{
-"id": "-4",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-},
-{
-"id": "-3",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187611",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-18T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Quarterfinal",
-"pista": "",
-"jugadores": [
-{
-"id": "-4",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-},
-{
-"id": "-3",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187605",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-18T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Quarterfinal",
-"pista": "",
-"jugadores": [
-{
-"id": "-4",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-},
-{
-"id": "-3",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-}
-]
-},
-{
-"id": "187604",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-18T05:00Z",
-"hora_valida": false,
-"estado": "pre",
-"ronda": "Quarterfinal",
-"pista": "",
-"jugadores": [
-{
-"id": "2910",
-"n": "Greet Minnen",
-"pais": "Bélgica",
-"gano": null,
-"sets": []
-},
-{
-"id": "8411",
-"n": "Lisa Pigato",
-"pais": "Italia",
 "gano": null,
 "sets": []
 }
@@ -5624,8 +5654,8 @@ null
 "competicion": "Copa del Rey",
 "utc": "2026-12-17T18:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "AET",
 "local": "Cádiz",
 "visitante": "Sporting Gijón",
 "ids": [
@@ -5633,8 +5663,8 @@ null
 "3788"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"4"
 ],
 "es": true
 },
@@ -5644,8 +5674,8 @@ null
 "competicion": "Copa del Rey",
 "utc": "2026-12-17T18:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "Pens",
 "local": "FC Andorra",
 "visitante": "Tenerife",
 "ids": [
@@ -5653,8 +5683,8 @@ null
 "245"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": true
 },
@@ -5664,8 +5694,8 @@ null
 "competicion": "Copa del Rey",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "41'",
 "local": "Granada",
 "visitante": "Athletic Club",
 "ids": [
@@ -5674,7 +5704,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"3"
 ],
 "es": true
 },
@@ -5684,8 +5714,8 @@ null
 "competicion": "Copa del Rey",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "Real Ávila",
 "visitante": "Real Madrid",
 "ids": [
@@ -5694,7 +5724,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"1"
 ],
 "es": true
 },
@@ -5704,8 +5734,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "41'",
 "local": "Ajax Amsterdam",
 "visitante": "Getafe",
 "ids": [
@@ -5713,7 +5743,7 @@ null
 "2922"
 ],
 "goles": [
-"0",
+"1",
 "0"
 ],
 "es": true
@@ -5724,8 +5754,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "AS Mónaco",
 "visitante": "Lincoln Red Imps",
 "ids": [
@@ -5733,7 +5763,7 @@ null
 "17856"
 ],
 "goles": [
-"0",
+"4",
 "0"
 ],
 "es": false
@@ -5744,8 +5774,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "41'",
 "local": "Atalanta",
 "visitante": "Mjällby AIF",
 "ids": [
@@ -5753,7 +5783,7 @@ null
 "20301"
 ],
 "goles": [
-"0",
+"2",
 "0"
 ],
 "es": false
@@ -5764,8 +5794,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "Borac Banja Luka",
 "visitante": "Riga FC",
 "ids": [
@@ -5774,7 +5804,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"1"
 ],
 "es": false
 },
@@ -5784,8 +5814,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "43'",
 "local": "Braga",
 "visitante": "Egnatia",
 "ids": [
@@ -5793,8 +5823,8 @@ null
 "21943"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"2"
 ],
 "es": false
 },
@@ -5804,8 +5834,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "CSKA Sofia",
 "visitante": "FC Thun",
 "ids": [
@@ -5813,7 +5843,7 @@ null
 "3024"
 ],
 "goles": [
-"0",
+"1",
 "0"
 ],
 "es": false
@@ -5824,8 +5854,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "FC Lugano",
 "visitante": "Sint-Truidense",
 "ids": [
@@ -5833,7 +5863,7 @@ null
 "936"
 ],
 "goles": [
-"0",
+"2",
 "0"
 ],
 "es": false
@@ -5844,8 +5874,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "FC Midtjylland",
 "visitante": "Hajduk Split",
 "ids": [
@@ -5864,8 +5894,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "FC Nordsjælland",
 "visitante": "KuPS Kuopio",
 "ids": [
@@ -5873,7 +5903,7 @@ null
 "8169"
 ],
 "goles": [
-"0",
+"1",
 "0"
 ],
 "es": false
@@ -5884,8 +5914,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "FC Twente",
 "visitante": "Kairat Almaty",
 "ids": [
@@ -5893,7 +5923,7 @@ null
 "2528"
 ],
 "goles": [
-"0",
+"1",
 "0"
 ],
 "es": false
@@ -5904,8 +5934,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "Inter D'Escaldes",
 "visitante": "Aarhus GF",
 "ids": [
@@ -5924,8 +5954,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "Jablonec",
 "visitante": "Iberia 1999",
 "ids": [
@@ -5944,8 +5974,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "KAA Gent",
 "visitante": "SK Brann",
 "ids": [
@@ -5953,8 +5983,8 @@ null
 "620"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": false
 },
@@ -5964,8 +5994,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "Kauno Zalgiris",
 "visitante": "SC Freiburg",
 "ids": [
@@ -5984,8 +6014,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "Pafos",
 "visitante": "Heart of Midlothian",
 "ids": [
@@ -5994,7 +6024,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"1"
 ],
 "es": false
 },
@@ -6004,8 +6034,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "Panathinaikos",
 "visitante": "Brighton & Hove Albion",
 "ids": [
@@ -6014,7 +6044,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"1"
 ],
 "es": false
 },
@@ -6024,8 +6054,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "Red Star Belgrade",
 "visitante": "Trabzonspor",
 "ids": [
@@ -6044,8 +6074,8 @@ null
 "competicion": "Conference League",
 "utc": "2026-12-17T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "42'",
 "local": "Universitatea Craiova",
 "visitante": "F.C. København",
 "ids": [
@@ -6054,7 +6084,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"1"
 ],
 "es": false
 },
