@@ -99,6 +99,7 @@ table.festivos { width: 100%; border-collapse: collapse; font-size: .97rem; }
   body { font-size: 16px; }
   .menu { gap: 12px; }
   .festivos th:nth-child(2), .festivos td:nth-child(2) { display: none; }
+  .festivos.eclipse th:nth-child(2), .festivos.eclipse td:nth-child(2) { display: table-cell; }
   .festivos td, .festivos th { padding: 9px 10px; }
 }
 
@@ -335,3 +336,10 @@ ul.guias span { color: var(--suave); font-size: .95rem; }
 .leyenda-mapa { list-style: none; padding: 0; margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .92rem; }
 .leyenda-mapa .muestra { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
 .tabla-provincias td.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* eclipse 2027 */
+.eclipse-dibujo { margin: 18px auto; max-width: 260px; text-align: center; }
+.eclipse-dibujo svg { width: 100%; height: auto; }
+.eclipse-dibujo figcaption { font-size: .9rem; color: var(--suave); }
+.aviso-seguridad { background: #fff4e5; border-left: 4px solid #e8a33d; padding: 12px 14px; border-radius: 8px; margin: 18px 0; }
+.lista-tot li { margin-bottom: 6px; }
