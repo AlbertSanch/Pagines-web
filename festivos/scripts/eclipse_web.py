@@ -83,6 +83,31 @@ def dibujo(r, total):
             f'<figcaption>{pie}. Dibujo aproximado.</figcaption></figure>')
 
 
+def mapa(E, coords, info):
+    """Un punto por municipio coloreado por la parte del Sol tapada; en negro, donde es total. Canarias en un recuadro."""
+    import math as m
+    escalas = [(97, "#3b1f5c"), (92, "#7a2e8a"), (87, "#c2448a"), (82, "#ee6b5e"), (77, "#f8a64b"), (0, "#fcd86b")]
+    capas = {c: [] for _, c in escalas}
+    capas["#000"] = []
+    for cod, r in E.items():
+        if cod not in coords or cod not in info:
+            continue
+        lat, lon = coords[cod]
+        if cod[:2] in CANARIAS:
+            x, y = 22 + (lon + 18.3) * 44 * m.cos(m.radians(28.3)), 545 + (29.5 - lat) * 44
+        else:
+            x, y = (lon + 9.6) * 60 * m.cos(m.radians(40)), (44.0 - lat) * 60
+        color = "#000" if "dur" in r else next(c for umbral, c in escalas if r["tapado"] >= umbral)
+        capas[color].append(f"M{x:.0f} {y:.0f}h0")
+    trazos = "".join(f'<path d="{"".join(v)}" stroke="{c}" stroke-width="{5 if c == "#000" else 3.4}" stroke-linecap="round"/>' for c, v in capas.items() if v)
+    leyenda = "".join(f'<li><i style="background:{c}"></i>{"total" if c == "#000" else ("más del " + str(u) + " %" if u else "menos del 77 %")}</li>'
+                      for u, c in [(None, "#000")] + escalas)
+    return (f'<figure class="mapa-eclipse"><svg viewBox="0 0 700 640" role="img" aria-label="Mapa de España con la parte del Sol tapada en cada municipio el 2 de agosto de 2027">'
+            '<rect x="10" y="530" width="215" height="100" rx="10" fill="none" stroke="#c9bfae"/>'
+            f'{trazos}</svg><figcaption>Parte del Sol que tapará la Luna en el máximo, municipio a municipio. Canarias, en el recuadro.</figcaption>'
+            f'<ul class="leyenda-eclipse">{leyenda}</ul></figure>')
+
+
 AVISO = ('<div class="aviso-seguridad"><strong>⚠️ Nunca mires al Sol sin protección</strong>, ni con gafas de sol normales, radiografías o cristales ahumados: '
          'puede dañar la vista para siempre. Usa gafas de eclipse homologadas (norma ISO 12312-2) o un proyector casero. '
          'Solo durante la totalidad, en la franja donde el eclipse es total, se puede mirar sin gafas, y hay que volver a ponérselas en cuanto reaparece el Sol.</div>')
@@ -217,6 +242,7 @@ def generar(g, info):
 {g.caja_cuenta(dt.date(2027, 8, 2), "para el eclipse del 2 de agosto de 2027") if hasattr(g, "caja_cuenta") else ""}
 {buscador}
 <h2>Dónde será total</h2>
+{mapa(E, coords, info)}
 <p>La franja de totalidad entra por el estrecho de Gibraltar y cruza el sur de Andalucía. Según nuestro cálculo, el eclipse será total en <strong>{len(totales)} municipios</strong>, donde viven {"unos " + f"{hab_total / 1e6:.1f}".replace(".", ",") + " millones de personas" if hab_total >= 1e6 else "unas " + g.miles(round(hab_total, -3)) + " personas"}. {f"La totalidad más larga de España será en {escape(nombre(mas_largo))}{'' if nombre(mas_largo) == prov(mas_largo) else ' (' + escape(prov(mas_largo)) + ')'}: {dur(totales[mas_largo]['dur'])}." if mas_largo else ""}</p>
 <ul class="lista-tot">{lista_tot}</ul>
 <h2>A qué hora en cada provincia</h2>
