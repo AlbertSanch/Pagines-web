@@ -36,7 +36,7 @@ DOMINIO = "https://festivosde.es"
 INDEXNOW = "d418f6cc1aa95fb9fcbf7e59ae160dd8"  # clave pública de IndexNow: el robot avisa a Bing de las páginas que cambian
 CUANTOS_DIAS = "https://cuantosdiasfaltan.es"
 SITIO = "Festivos de"
-VERSION = "17"
+VERSION = "18"
 HOY = dt.date.fromisoformat(os.environ["FESTIVOS_HOY"]) if os.environ.get("FESTIVOS_HOY") else dt.date.today()  # FESTIVOS_HOY: para probar
 ADSENSE = "ca-pub-8810566450749484"  # la misma cuenta que las otras webs
 REGIONES_CONSENTIMIENTO = ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT",
@@ -291,7 +291,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, migas=None, extra_ld=None, indexab
 <footer class="pie">
   <div class="contenedor">
     <p><strong>festivosde.es</strong> reúne los días festivos de cada municipio de España a partir del Boletín Oficial del Estado y de los boletines oficiales de cada comunidad autónoma.</p>
-    <div class="enlaces"><a href="/">Buscar un municipio</a>{''.join(f'<a href="/calendario-laboral-{a}/">Calendario laboral {a}</a><a href="/puentes-{a}/">Puentes {a}</a>' for a in ANIOS)}<a href="/es-festivo/">¿Es festivo hoy?</a><a href="/cuanto-falta/">Cuánto falta para…</a><a href="/calculadora-dias-laborables/">Calculadora de días laborables</a><a href="/planificador-vacaciones/">Planificador de vacaciones</a><a href="/calendario-escolar/">Calendario escolar</a><a href="/calendario-laboral-para-imprimir/">Calendario para imprimir</a><a href="/guias/">Guías</a><a href="/#comunidades">Comunidades autónomas</a><a href="/provincias-de-espana/">Provincias de España</a><a href="/sobre-nosotros/">Sobre nosotros</a><a href="/sobre-los-datos/">De dónde salen los datos</a><a href="/contacto/">Contacto</a><a href="/aviso-legal/">Aviso legal</a><a href="/privacidad/">Privacidad y cookies</a>{CONFIGURAR_COOKIES}</div>
+    <div class="enlaces"><a href="/">Buscar un municipio</a>{''.join(f'<a href="/calendario-laboral-{a}/">Calendario laboral {a}</a><a href="/puentes-{a}/">Puentes {a}</a>' for a in ANIOS)}<a href="/es-festivo/">¿Es festivo hoy?</a><a href="/cuanto-falta/">Cuánto falta para…</a><a href="/eclipse-2027/">Eclipse 2027</a><a href="/calculadora-dias-laborables/">Calculadora de días laborables</a><a href="/planificador-vacaciones/">Planificador de vacaciones</a><a href="/calendario-escolar/">Calendario escolar</a><a href="/calendario-laboral-para-imprimir/">Calendario para imprimir</a><a href="/guias/">Guías</a><a href="/#comunidades">Comunidades autónomas</a><a href="/provincias-de-espana/">Provincias de España</a><a href="/sobre-nosotros/">Sobre nosotros</a><a href="/sobre-los-datos/">De dónde salen los datos</a><a href="/contacto/">Contacto</a><a href="/aviso-legal/">Aviso legal</a><a href="/privacidad/">Privacidad y cookies</a>{CONFIGURAR_COOKIES}</div>
     <p>Las fechas se toman de las publicaciones oficiales. Si ves un error, escríbenos a {TITULAR['email']}.</p>
   </div>
 </footer>
@@ -1444,6 +1444,8 @@ def proximas_cuentas(datos, esc):
     cambio = proximo_cambio_de_hora(HOY)
     if cambio:
         lista.append((cambio[0][0], "Cambio de hora", "/cuanto-falta/cambio-de-hora/"))
+    if dt.date(2027, 8, 2) >= HOY:
+        lista.append((dt.date(2027, 8, 2), "Eclipse total de Sol", "/eclipse-2027/"))
     for s, (nombre, f) in COLE.items():
         fechas = sorted(dt.date.fromisoformat(x) for t in (esc or {}).get("territorios", []) if (x := f(t)) and x >= HOY.isoformat())
         if fechas:
@@ -1888,6 +1890,8 @@ def main():
     guardar("/provincias-de-espana/", pagina_provincias_espana())
     rutas_sitemap.append("/provincias-de-espana/")
     rutas_sitemap += generar_cuentas(datos, cargar_escolar(), idx)
+    import eclipse_web  # noqa: E402  (eclipse total del 2 de agosto de 2027: /eclipse-2027/…)
+    rutas_sitemap += eclipse_web.generar(sys.modules[__name__], info)
     for mes in range(1, 13):
         for dia in range(1, 32):
             try:
