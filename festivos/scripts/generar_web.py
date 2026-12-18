@@ -36,7 +36,7 @@ DOMINIO = "https://festivosde.es"
 INDEXNOW = "d418f6cc1aa95fb9fcbf7e59ae160dd8"  # clave pública de IndexNow: el robot avisa a Bing de las páginas que cambian
 CUANTOS_DIAS = "https://cuantosdiasfaltan.es"
 SITIO = "Festivos de"
-VERSION = "17"
+VERSION = "18"
 HOY = dt.date.fromisoformat(os.environ["FESTIVOS_HOY"]) if os.environ.get("FESTIVOS_HOY") else dt.date.today()  # FESTIVOS_HOY: para probar
 ADSENSE = "ca-pub-8810566450749484"  # la misma cuenta que las otras webs
 REGIONES_CONSENTIMIENTO = ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT",
@@ -1444,6 +1444,8 @@ def proximas_cuentas(datos, esc):
     cambio = proximo_cambio_de_hora(HOY)
     if cambio:
         lista.append((cambio[0][0], "Cambio de hora", "/cuanto-falta/cambio-de-hora/"))
+    if dt.date(2027, 8, 2) >= HOY:
+        lista.append((dt.date(2027, 8, 2), "Eclipse total de Sol", "/eclipse-2027/"))
     for s, (nombre, f) in COLE.items():
         fechas = sorted(dt.date.fromisoformat(x) for t in (esc or {}).get("territorios", []) if (x := f(t)) and x >= HOY.isoformat())
         if fechas:

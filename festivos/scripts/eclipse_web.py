@@ -57,6 +57,11 @@ def dur(s):
     return f"{m} min {s} s" if m else f"{s} s"
 
 
+def dur_larga(s):
+    h, m = divmod(round(s / 60), 60)
+    return f"{h} h {m} min" if h else f"{m} min"
+
+
 def km(a, b):
     la1, lo1, la2, lo2 = map(math.radians, (a[0], a[1], b[0], b[1]))
     h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
@@ -101,7 +106,7 @@ def generar(g, info):
     def cerca_total(c):
         if c not in coords:
             return None
-        return min(((km(coords[c], coords[t]), t) for t in totales if t in coords), default=None)
+        return min(((km(coords[c], coords[t]), t) for t in totales if t in coords and totales[t]["dur"] >= 60), default=None)
 
     # ------------------------------------------------ una página por municipio
     for c, r in sorted(E.items()):
@@ -138,8 +143,8 @@ def generar(g, info):
         extra = ""
         if cerca:
             t = cerca[1]
-            extra = (f'<p>Para verlo <strong>total</strong>, lo más cerca es <a href="{url(t)}">{escape(nombre(t))}</a> ({escape(prov(t))}), '
-                     f'a unos {cerca[0]:.0f} km en línea recta, con {dur(totales[t]["dur"])} de totalidad.</p>')
+            extra = (f'<p>Para verlo <strong>total</strong> al menos un minuto, lo más cerca es <a href="{url(t)}">{escape(nombre(t))}</a> ({escape(prov(t))}), '
+                     f'a unos {cerca[0]:.0f} km en línea recta, con {dur(totales[t]["dur"])} de totalidad. Mira <a href="{RUTA}">todos los municipios donde será total</a>.</p>')
         a28 = anular.get(c)
         bloque_28 = ""
         if a28:
@@ -156,8 +161,8 @@ def generar(g, info):
 <div class="respuesta"><p>{resp}</p></div>
 {dibujo(r, total)}
 <h2>Horario del eclipse en {escape(N)}</h2>
-<div class="tabla-envoltorio"><table class="festivos"><thead><tr><th>Fase</th><th>Hora ({"Canarias" if canarias else "peninsular"})</th><th>Altura del Sol</th></tr></thead><tbody>{tabla}</tbody></table></div>
-<p>El eclipse dura en total {dur((hora(r['c4'], c) - hora(r['c1'], c)).total_seconds())}. En el máximo, el Sol estará a {r['alt_max']:.0f}° sobre el horizonte{", bastante bajo: busca un sitio con el horizonte despejado" if poca_altura else ""}.</p>
+<div class="tabla-envoltorio"><table class="festivos eclipse"><thead><tr><th>Fase</th><th>Hora ({"Canarias" if canarias else "peninsular"})</th><th>Altura del Sol</th></tr></thead><tbody>{tabla}</tbody></table></div>
+<p>El eclipse dura en total {dur_larga((hora(r['c4'], c) - hora(r['c1'], c)).total_seconds())}. En el máximo, el Sol estará a {r['alt_max']:.0f}° sobre el horizonte{", bastante bajo: busca un sitio con el horizonte despejado" if poca_altura else ""}.</p>
 {extra}
 {AVISO}
 {bloque_28}
@@ -212,11 +217,11 @@ def generar(g, info):
 {g.caja_cuenta(dt.date(2027, 8, 2), "para el eclipse del 2 de agosto de 2027") if hasattr(g, "caja_cuenta") else ""}
 {buscador}
 <h2>Dónde será total</h2>
-<p>La franja de totalidad entra por el estrecho de Gibraltar y cruza el sur de Andalucía. Según nuestro cálculo, el eclipse será total en <strong>{len(totales)} municipios</strong>, donde viven unas {g.miles(hab_total)} personas. {f"La totalidad más larga de España será en {escape(nombre(mas_largo))} ({escape(prov(mas_largo))}): {dur(totales[mas_largo]['dur'])}." if mas_largo else ""}</p>
+<p>La franja de totalidad entra por el estrecho de Gibraltar y cruza el sur de Andalucía. Según nuestro cálculo, el eclipse será total en <strong>{len(totales)} municipios</strong>, donde viven {"unos " + f"{hab_total / 1e6:.1f}".replace(".", ",") + " millones de personas" if hab_total >= 1e6 else "unas " + g.miles(round(hab_total, -3)) + " personas"}. {f"La totalidad más larga de España será en {escape(nombre(mas_largo))}{'' if nombre(mas_largo) == prov(mas_largo) else ' (' + escape(prov(mas_largo)) + ')'}: {dur(totales[mas_largo]['dur'])}." if mas_largo else ""}</p>
 <ul class="lista-tot">{lista_tot}</ul>
 <h2>A qué hora en cada provincia</h2>
 <p>En la ciudad más poblada de cada provincia, hora del máximo y cuánto se tapará el Sol. En la península el eclipse empieza entre las {ini_pen[0]} y las {ini_pen[1]} y acaba entre las {fin_pen[0]} y las {fin_pen[1]}, según el sitio; en Canarias, una hora menos en el reloj.</p>
-<div class="tabla-envoltorio"><table class="festivos"><thead><tr><th>Ciudad</th><th>Máximo</th><th>Sol tapado</th></tr></thead><tbody>{filas_cap}</tbody></table></div>
+<div class="tabla-envoltorio"><table class="festivos eclipse"><thead><tr><th>Ciudad</th><th>Máximo</th><th>Sol tapado</th></tr></thead><tbody>{filas_cap}</tbody></table></div>
 {AVISO}
 <h2>Por qué este eclipse es especial</h2>
 <p>Es el segundo de una serie de tres eclipses visibles en España en apenas 18 meses: el total del 12 de agosto de 2026, que cruzó el norte de la península, este del 2 de agosto de 2027 en el sur, y un eclipse anular el 26 de enero de 2028, al atardecer. El de 2027 es además uno de los eclipses totales más largos del siglo: en Egipto la totalidad pasará de los 6 minutos.</p>
