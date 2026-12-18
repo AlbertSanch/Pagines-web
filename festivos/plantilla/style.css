@@ -343,3 +343,8 @@ ul.guias span { color: var(--suave); font-size: .95rem; }
 .eclipse-dibujo figcaption { font-size: .9rem; color: var(--suave); }
 .aviso-seguridad { background: #fff4e5; border-left: 4px solid #e8a33d; padding: 12px 14px; border-radius: 8px; margin: 18px 0; }
 .lista-tot li { margin-bottom: 6px; }
+.mapa-eclipse { margin: 18px 0; }
+.mapa-eclipse svg { width: 100%; height: auto; background: #f7f3ea; border-radius: 12px; }
+.mapa-eclipse figcaption { font-size: .9rem; color: var(--suave); margin-top: 6px; }
+.leyenda-eclipse { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .85rem; }
+.leyenda-eclipse i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
