@@ -2158,6 +2158,21 @@ null
 ]
 },
 {
+"id": "401945482",
+"utc": "2027-01-06T20:00Z",
+"hora_valida": false,
+"estado": "pre",
+"competicion": "Copa del Rey",
+"local": "CE Europa",
+"visitante": "Real Madrid",
+"en_casa": false,
+"estadio": "Camp Municipal de Futbol Nou Sardenya",
+"goles": [
+null,
+null
+]
+},
+{
 "id": "401882739",
 "utc": "2027-01-09T20:00Z",
 "hora_valida": true,
@@ -2919,6 +2934,21 @@ null
 "visitante": "Barcelona",
 "en_casa": false,
 "estadio": "RCDE Stadium",
+"goles": [
+null,
+null
+]
+},
+{
+"id": "401945504",
+"utc": "2027-01-06T20:00Z",
+"hora_valida": false,
+"estado": "pre",
+"competicion": "Copa del Rey",
+"local": "Sporting Gijón",
+"visitante": "Barcelona",
+"en_casa": false,
+"estadio": "Estadio El Molinón-Enrique Castro \"Quini\"",
 "goles": [
 null,
 null
@@ -4165,9 +4195,9 @@ null
 "id": "187604",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-18T10:30Z",
+"utc": "2026-12-18T10:35Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Quarterfinal",
 "pista": "Centre",
 "jugadores": [
@@ -4175,15 +4205,21 @@ null
 "id": "2910",
 "n": "Greet Minnen",
 "pais": "Bélgica",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+7,
+6
+]
 },
 {
 "id": "8411",
 "n": "Lisa Pigato",
 "pais": "Italia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+5,
+4
+]
 }
 ]
 },
@@ -4191,9 +4227,9 @@ null
 "id": "187605",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-18T12:00Z",
+"utc": "2026-12-18T12:25Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Quarterfinal",
 "pista": "Centre",
 "jugadores": [
@@ -4201,15 +4237,21 @@ null
 "id": "3286",
 "n": "Jessika Ponchet",
 "pais": "Francia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+4,
+2
+]
 },
 {
 "id": "3705",
 "n": "Joanna Garland",
 "pais": "Taipei Chino",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
 }
 ]
 },
@@ -4217,9 +4259,9 @@ null
 "id": "187611",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-18T13:00Z",
+"utc": "2026-12-18T13:50Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Quarterfinal",
 "pista": "Centre",
 "jugadores": [
@@ -4227,15 +4269,21 @@ null
 "id": "12171",
 "n": "Jenny Lim",
 "pais": "Francia",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+2,
+4
+]
 },
 {
 "id": "707",
 "n": "Zhang Shuai",
 "pais": "China",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+6,
+6
+]
 }
 ]
 },
@@ -4243,9 +4291,9 @@ null
 "id": "187612",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-18T14:30Z",
+"utc": "2026-12-18T15:35Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "in",
 "ronda": "Quarterfinal",
 "pista": "Centre",
 "jugadores": [
@@ -4253,6 +4301,38 @@ null
 "id": "5161",
 "n": "Alice Tubello",
 "pais": "Francia",
+"gano": null,
+"sets": [
+4,
+2
+]
+},
+{
+"id": "3182",
+"n": "Ekaterina Alexandrova",
+"pais": "Rusia",
+"gano": null,
+"sets": [
+6,
+2
+]
+}
+]
+},
+{
+"id": "187617",
+"gira": "WTA",
+"torneo": "Open BLS de Limoges",
+"utc": "2026-12-19T15:30Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Semifinal",
+"pista": "Centre",
+"jugadores": [
+{
+"id": "707",
+"n": "Zhang Shuai",
+"pais": "China",
 "gano": null,
 "sets": []
 },
@@ -4266,52 +4346,26 @@ null
 ]
 },
 {
-"id": "187617",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-19T05:00Z",
-"hora_valida": false,
-"estado": "post",
-"ronda": "Semifinal",
-"pista": "",
-"jugadores": [
-{
-"id": "-4",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-},
-{
-"id": "-3",
-"n": "TBD",
-"pais": "",
-"gano": null,
-"sets": []
-}
-]
-},
-{
 "id": "187616",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-19T05:00Z",
-"hora_valida": false,
-"estado": "post",
+"utc": "2026-12-19T17:30Z",
+"hora_valida": true,
+"estado": "pre",
 "ronda": "Semifinal",
-"pista": "",
+"pista": "Centre",
 "jugadores": [
 {
-"id": "-4",
-"n": "TBD",
-"pais": "",
+"id": "2910",
+"n": "Greet Minnen",
+"pais": "Bélgica",
 "gano": null,
 "sets": []
 },
 {
-"id": "-3",
-"n": "TBD",
-"pais": "",
+"id": "3705",
+"n": "Joanna Garland",
+"pais": "Taipei Chino",
 "gano": null,
 "sets": []
 }
@@ -4764,6 +4818,21 @@ null
 "visitante": "Atlético de Madrid",
 "en_casa": false,
 "estadio": "Estadio de Vallecas",
+"goles": [
+null,
+null
+]
+},
+{
+"id": "401945503",
+"utc": "2027-01-06T20:00Z",
+"hora_valida": false,
+"estado": "pre",
+"competicion": "Copa del Rey",
+"local": "Rayo Majadahonda",
+"visitante": "Atlético de Madrid",
+"en_casa": false,
+"estadio": "Cerro del Espino",
 "goles": [
 null,
 null
@@ -5514,8 +5583,8 @@ null
 "competicion": "Serie A",
 "utc": "2026-12-18T17:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Frosinone",
 "visitante": "Lazio",
 "ids": [
@@ -5523,8 +5592,8 @@ null
 "112"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"6"
 ],
 "es": false
 },
@@ -6501,6 +6570,21 @@ null
 ]
 },
 {
+"id": "401945485",
+"utc": "2027-01-06T20:00Z",
+"hora_valida": false,
+"estado": "pre",
+"competicion": "Copa del Rey",
+"local": "Castellón",
+"visitante": "Real Betis",
+"en_casa": false,
+"estadio": "Nou Estadi Castalia",
+"goles": [
+null,
+null
+]
+},
+{
 "id": "401882741",
 "utc": "2027-01-10T15:15Z",
 "hora_valida": true,
@@ -7193,6 +7277,21 @@ null
 ]
 },
 {
+"id": "401945484",
+"utc": "2027-01-06T20:00Z",
+"hora_valida": false,
+"estado": "pre",
+"competicion": "Copa del Rey",
+"local": "Athletic Club",
+"visitante": "Deportivo La Coruña",
+"en_casa": true,
+"estadio": "San Mamés",
+"goles": [
+null,
+null
+]
+},
+{
 "id": "401882745",
 "utc": "2027-01-10T17:30Z",
 "hora_valida": true,
@@ -7840,6 +7939,21 @@ null
 ]
 },
 {
+"id": "401945486",
+"utc": "2027-01-06T20:00Z",
+"hora_valida": false,
+"estado": "pre",
+"competicion": "Copa del Rey",
+"local": "Tenerife",
+"visitante": "Sevilla FC",
+"en_casa": false,
+"estadio": "Estadio Heliodoro Rodríguez López",
+"goles": [
+null,
+null
+]
+},
+{
 "id": "401882738",
 "utc": "2027-01-11T20:00Z",
 "hora_valida": true,
@@ -8466,6 +8580,21 @@ null
 "visitante": "Valencia",
 "en_casa": false,
 "estadio": "Estadi Ciutat de València",
+"goles": [
+null,
+null
+]
+},
+{
+"id": "401945505",
+"utc": "2027-01-06T20:00Z",
+"hora_valida": false,
+"estado": "pre",
+"competicion": "Copa del Rey",
+"local": "Valencia",
+"visitante": "Alavés",
+"en_casa": true,
+"estadio": "Mestalla Stadium",
 "goles": [
 null,
 null
