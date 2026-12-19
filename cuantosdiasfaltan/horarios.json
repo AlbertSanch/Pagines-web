@@ -4195,9 +4195,9 @@ null
 "id": "187617",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-19T15:30Z",
+"utc": "2026-12-19T15:35Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Semifinal",
 "pista": "Centre",
 "jugadores": [
@@ -4205,15 +4205,21 @@ null
 "id": "707",
 "n": "Zhang Shuai",
 "pais": "China",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+5,
+3
+]
 },
 {
 "id": "3182",
 "n": "Ekaterina Alexandrova",
 "pais": "Rusia",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+7,
+6
+]
 }
 ]
 },
@@ -4221,9 +4227,9 @@ null
 "id": "187616",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-19T17:30Z",
+"utc": "2026-12-19T17:40Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "ronda": "Semifinal",
 "pista": "Centre",
 "jugadores": [
@@ -4231,15 +4237,21 @@ null
 "id": "2910",
 "n": "Greet Minnen",
 "pais": "Bélgica",
-"gano": null,
-"sets": []
+"gano": false,
+"sets": [
+5,
+5
+]
 },
 {
 "id": "3705",
 "n": "Joanna Garland",
 "pais": "Taipei Chino",
-"gano": null,
-"sets": []
+"gano": true,
+"sets": [
+7,
+7
+]
 }
 ]
 },
@@ -4247,11 +4259,11 @@ null
 "id": "187618",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
-"utc": "2026-12-20T05:00Z",
-"hora_valida": false,
-"estado": "post",
+"utc": "2026-12-20T14:30Z",
+"hora_valida": true,
+"estado": "pre",
 "ronda": "Final",
-"pista": "",
+"pista": "Centre",
 "jugadores": [
 {
 "id": "-4",
@@ -4261,9 +4273,9 @@ null
 "sets": []
 },
 {
-"id": "-3",
-"n": "TBD",
-"pais": "",
+"id": "3182",
+"n": "Ekaterina Alexandrova",
+"pais": "Rusia",
 "gano": null,
 "sets": []
 }
@@ -5481,8 +5493,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-19T12:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Brentford",
 "visitante": "Newcastle United",
 "ids": [
@@ -5490,8 +5502,8 @@ null
 "361"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"4"
 ],
 "es": false
 },
@@ -5501,8 +5513,8 @@ null
 "competicion": "LaLiga",
 "utc": "2026-12-19T13:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Sevilla FC",
 "visitante": "Racing Santander",
 "ids": [
@@ -5510,7 +5522,7 @@ null
 "87"
 ],
 "goles": [
-"0",
+"4",
 "0"
 ],
 "es": true
@@ -5521,8 +5533,8 @@ null
 "competicion": "Segunda División",
 "utc": "2026-12-19T13:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "CD Sabadell",
 "visitante": "Las Palmas",
 "ids": [
@@ -5530,8 +5542,8 @@ null
 "98"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"1"
 ],
 "es": true
 },
@@ -5541,8 +5553,8 @@ null
 "competicion": "Serie A",
 "utc": "2026-12-19T14:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Sassuolo",
 "visitante": "Parma",
 "ids": [
@@ -5550,8 +5562,8 @@ null
 "115"
 ],
 "goles": [
-"0",
-"0"
+"4",
+"1"
 ],
 "es": false
 },
@@ -5561,8 +5573,8 @@ null
 "competicion": "Bundesliga",
 "utc": "2026-12-19T14:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Bayer Leverkusen",
 "visitante": "Eintracht Frankfurt",
 "ids": [
@@ -5570,8 +5582,8 @@ null
 "125"
 ],
 "goles": [
-"0",
-"0"
+"4",
+"1"
 ],
 "es": false
 },
@@ -5581,8 +5593,8 @@ null
 "competicion": "Bundesliga",
 "utc": "2026-12-19T14:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "F. C. Augsburgo",
 "visitante": "SC Paderborn 07",
 "ids": [
@@ -5590,8 +5602,8 @@ null
 "3307"
 ],
 "goles": [
-"0",
-"0"
+"3",
+"2"
 ],
 "es": false
 },
@@ -5601,8 +5613,8 @@ null
 "competicion": "Bundesliga",
 "utc": "2026-12-19T14:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Mainz",
 "visitante": "FC Cologne",
 "ids": [
@@ -5610,8 +5622,8 @@ null
 "122"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"2"
 ],
 "es": false
 },
@@ -5621,8 +5633,8 @@ null
 "competicion": "Bundesliga",
 "utc": "2026-12-19T14:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "SV Elversberg",
 "visitante": "Hamburg SV",
 "ids": [
@@ -5630,8 +5642,8 @@ null
 "127"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": false
 },
@@ -5641,8 +5653,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-19T15:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "AFC Bournemouth",
 "visitante": "Coventry City",
 "ids": [
@@ -5650,8 +5662,8 @@ null
 "388"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": false
 },
@@ -5661,8 +5673,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-19T15:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Leeds United",
 "visitante": "Fulham",
 "ids": [
@@ -5670,7 +5682,7 @@ null
 "370"
 ],
 "goles": [
-"0",
+"3",
 "0"
 ],
 "es": false
@@ -5681,8 +5693,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-19T15:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Manchester City",
 "visitante": "Hull City",
 "ids": [
@@ -5690,8 +5702,8 @@ null
 "306"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"1"
 ],
 "es": false
 },
@@ -5701,8 +5713,8 @@ null
 "competicion": "LaLiga",
 "utc": "2026-12-19T15:15Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Valencia",
 "visitante": "Espanyol",
 "ids": [
@@ -5711,7 +5723,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"2"
 ],
 "es": true
 },
@@ -5721,8 +5733,8 @@ null
 "competicion": "Segunda División",
 "utc": "2026-12-19T15:15Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Ceuta",
 "visitante": "Eibar",
 "ids": [
@@ -5731,7 +5743,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"2"
 ],
 "es": true
 },
@@ -5741,8 +5753,8 @@ null
 "competicion": "Serie A",
 "utc": "2026-12-19T17:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "AC Milan",
 "visitante": "Como",
 "ids": [
@@ -5750,8 +5762,8 @@ null
 "2572"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": false
 },
@@ -5761,8 +5773,8 @@ null
 "competicion": "LaLiga",
 "utc": "2026-12-19T17:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Osasuna",
 "visitante": "Villarreal",
 "ids": [
@@ -5770,8 +5782,8 @@ null
 "102"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"3"
 ],
 "es": true
 },
@@ -5781,8 +5793,8 @@ null
 "competicion": "Segunda División",
 "utc": "2026-12-19T17:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Burgos",
 "visitante": "Girona",
 "ids": [
@@ -5790,8 +5802,8 @@ null
 "9812"
 ],
 "goles": [
-"0",
-"0"
+"3",
+"1"
 ],
 "es": true
 },
@@ -5801,8 +5813,8 @@ null
 "competicion": "Segunda División",
 "utc": "2026-12-19T17:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Real Sociedad II",
 "visitante": "Córdoba",
 "ids": [
@@ -5810,8 +5822,8 @@ null
 "8447"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"2"
 ],
 "es": true
 },
@@ -5821,8 +5833,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-19T17:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Liverpool",
 "visitante": "Tottenham Hotspur",
 "ids": [
@@ -5830,8 +5842,8 @@ null
 "367"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"1"
 ],
 "es": false
 },
@@ -5841,8 +5853,8 @@ null
 "competicion": "Bundesliga",
 "utc": "2026-12-19T17:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "RB Leipzig",
 "visitante": "Borussia Dortmund",
 "ids": [
@@ -5850,7 +5862,7 @@ null
 "124"
 ],
 "goles": [
-"0",
+"2",
 "0"
 ],
 "es": false
@@ -5861,8 +5873,8 @@ null
 "competicion": "Liga Portugal",
 "utc": "2026-12-19T18:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "90'",
 "local": "Alverca",
 "visitante": "Gil Vicente",
 "ids": [
@@ -5881,8 +5893,8 @@ null
 "competicion": "Serie A",
 "utc": "2026-12-19T19:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "10'",
 "local": "AS Roma",
 "visitante": "Juventus",
 "ids": [
@@ -8250,15 +8262,15 @@ null
 "id": "401882758",
 "utc": "2026-12-19T13:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "LALIGA",
 "local": "Sevilla FC",
 "visitante": "Racing Santander",
 "en_casa": true,
 "estadio": "Ramón Sánchez Pizjuán Stadium",
 "goles": [
-null,
-null
+"4",
+"0"
 ]
 },
 {
@@ -8897,15 +8909,15 @@ null
 "id": "401882757",
 "utc": "2026-12-19T15:15Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "LALIGA",
 "local": "Valencia",
 "visitante": "Espanyol",
 "en_casa": true,
 "estadio": "Mestalla Stadium",
 "goles": [
-null,
-null
+"0",
+"2"
 ]
 },
 {
