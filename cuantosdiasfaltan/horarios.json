@@ -1690,7 +1690,7 @@
 }
 ]
 },
-"descargado": "2026-12-19",
+"descargado": "2026-12-20",
 "madrid": [
 {
 "id": "401898187",
@@ -2913,15 +2913,15 @@ null
 "id": "401882762",
 "utc": "2026-12-19T20:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "LALIGA",
 "local": "Barcelona",
 "visitante": "Real Sociedad",
 "en_casa": true,
 "estadio": "Spotify Camp Nou",
 "goles": [
-null,
-null
+"3",
+"0"
 ]
 },
 {
@@ -4192,70 +4192,6 @@ null
 },
 "tenis_hoy": [
 {
-"id": "187617",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-19T15:35Z",
-"hora_valida": true,
-"estado": "post",
-"ronda": "Semifinal",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "707",
-"n": "Zhang Shuai",
-"pais": "China",
-"gano": false,
-"sets": [
-5,
-3
-]
-},
-{
-"id": "3182",
-"n": "Ekaterina Alexandrova",
-"pais": "Rusia",
-"gano": true,
-"sets": [
-7,
-6
-]
-}
-]
-},
-{
-"id": "187616",
-"gira": "WTA",
-"torneo": "Open BLS de Limoges",
-"utc": "2026-12-19T17:40Z",
-"hora_valida": true,
-"estado": "post",
-"ronda": "Semifinal",
-"pista": "Centre",
-"jugadores": [
-{
-"id": "2910",
-"n": "Greet Minnen",
-"pais": "Bélgica",
-"gano": false,
-"sets": [
-5,
-5
-]
-},
-{
-"id": "3705",
-"n": "Joanna Garland",
-"pais": "Taipei Chino",
-"gano": true,
-"sets": [
-7,
-7
-]
-}
-]
-},
-{
 "id": "187618",
 "gira": "WTA",
 "torneo": "Open BLS de Limoges",
@@ -4266,9 +4202,9 @@ null
 "pista": "Centre",
 "jugadores": [
 {
-"id": "-4",
-"n": "TBD",
-"pais": "",
+"id": "3705",
+"n": "Joanna Garland",
+"pais": "Taipei Chino",
 "gano": null,
 "sets": []
 },
@@ -5488,486 +5424,6 @@ null
 ],
 "futbol_hoy": [
 {
-"id": "401879203",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-19T12:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Brentford",
-"visitante": "Newcastle United",
-"ids": [
-"337",
-"361"
-],
-"goles": [
-"1",
-"4"
-],
-"es": false
-},
-{
-"id": "401882758",
-"liga": "esp.1",
-"competicion": "LaLiga",
-"utc": "2026-12-19T13:00Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Sevilla FC",
-"visitante": "Racing Santander",
-"ids": [
-"243",
-"87"
-],
-"goles": [
-"4",
-"0"
-],
-"es": true
-},
-{
-"id": "401883082",
-"liga": "esp.2",
-"competicion": "Segunda División",
-"utc": "2026-12-19T13:00Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "CD Sabadell",
-"visitante": "Las Palmas",
-"ids": [
-"11487",
-"98"
-],
-"goles": [
-"2",
-"1"
-],
-"es": true
-},
-{
-"id": "401874973",
-"liga": "ita.1",
-"competicion": "Serie A",
-"utc": "2026-12-19T14:00Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Sassuolo",
-"visitante": "Parma",
-"ids": [
-"3997",
-"115"
-],
-"goles": [
-"4",
-"1"
-],
-"es": false
-},
-{
-"id": "401884698",
-"liga": "ger.1",
-"competicion": "Bundesliga",
-"utc": "2026-12-19T14:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Bayer Leverkusen",
-"visitante": "Eintracht Frankfurt",
-"ids": [
-"131",
-"125"
-],
-"goles": [
-"4",
-"1"
-],
-"es": false
-},
-{
-"id": "401884696",
-"liga": "ger.1",
-"competicion": "Bundesliga",
-"utc": "2026-12-19T14:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "F. C. Augsburgo",
-"visitante": "SC Paderborn 07",
-"ids": [
-"3841",
-"3307"
-],
-"goles": [
-"3",
-"2"
-],
-"es": false
-},
-{
-"id": "401884695",
-"liga": "ger.1",
-"competicion": "Bundesliga",
-"utc": "2026-12-19T14:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Mainz",
-"visitante": "FC Cologne",
-"ids": [
-"2950",
-"122"
-],
-"goles": [
-"2",
-"2"
-],
-"es": false
-},
-{
-"id": "401884692",
-"liga": "ger.1",
-"competicion": "Bundesliga",
-"utc": "2026-12-19T14:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "SV Elversberg",
-"visitante": "Hamburg SV",
-"ids": [
-"10388",
-"127"
-],
-"goles": [
-"1",
-"1"
-],
-"es": false
-},
-{
-"id": "401878740",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-19T15:00Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "AFC Bournemouth",
-"visitante": "Coventry City",
-"ids": [
-"349",
-"388"
-],
-"goles": [
-"1",
-"1"
-],
-"es": false
-},
-{
-"id": "401879201",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-19T15:00Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Leeds United",
-"visitante": "Fulham",
-"ids": [
-"357",
-"370"
-],
-"goles": [
-"3",
-"0"
-],
-"es": false
-},
-{
-"id": "401879199",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-19T15:00Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Manchester City",
-"visitante": "Hull City",
-"ids": [
-"382",
-"306"
-],
-"goles": [
-"2",
-"1"
-],
-"es": false
-},
-{
-"id": "401882757",
-"liga": "esp.1",
-"competicion": "LaLiga",
-"utc": "2026-12-19T15:15Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Valencia",
-"visitante": "Espanyol",
-"ids": [
-"94",
-"88"
-],
-"goles": [
-"0",
-"2"
-],
-"es": true
-},
-{
-"id": "401883083",
-"liga": "esp.2",
-"competicion": "Segunda División",
-"utc": "2026-12-19T15:15Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Ceuta",
-"visitante": "Eibar",
-"ids": [
-"5404",
-"3752"
-],
-"goles": [
-"0",
-"2"
-],
-"es": true
-},
-{
-"id": "401875044",
-"liga": "ita.1",
-"competicion": "Serie A",
-"utc": "2026-12-19T17:00Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "AC Milan",
-"visitante": "Como",
-"ids": [
-"103",
-"2572"
-],
-"goles": [
-"1",
-"1"
-],
-"es": false
-},
-{
-"id": "401882760",
-"liga": "esp.1",
-"competicion": "LaLiga",
-"utc": "2026-12-19T17:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Osasuna",
-"visitante": "Villarreal",
-"ids": [
-"97",
-"102"
-],
-"goles": [
-"1",
-"3"
-],
-"es": true
-},
-{
-"id": "401883084",
-"liga": "esp.2",
-"competicion": "Segunda División",
-"utc": "2026-12-19T17:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Burgos",
-"visitante": "Girona",
-"ids": [
-"12597",
-"9812"
-],
-"goles": [
-"3",
-"1"
-],
-"es": true
-},
-{
-"id": "401882285",
-"liga": "esp.2",
-"competicion": "Segunda División",
-"utc": "2026-12-19T17:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Real Sociedad II",
-"visitante": "Córdoba",
-"ids": [
-"20983",
-"8447"
-],
-"goles": [
-"2",
-"2"
-],
-"es": true
-},
-{
-"id": "401879200",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-19T17:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Liverpool",
-"visitante": "Tottenham Hotspur",
-"ids": [
-"364",
-"367"
-],
-"goles": [
-"2",
-"1"
-],
-"es": false
-},
-{
-"id": "401884699",
-"liga": "ger.1",
-"competicion": "Bundesliga",
-"utc": "2026-12-19T17:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "RB Leipzig",
-"visitante": "Borussia Dortmund",
-"ids": [
-"11420",
-"124"
-],
-"goles": [
-"2",
-"0"
-],
-"es": false
-},
-{
-"id": "401885366",
-"liga": "por.1",
-"competicion": "Liga Portugal",
-"utc": "2026-12-19T18:00Z",
-"hora_valida": true,
-"estado": "in",
-"detalle": "90'",
-"local": "Alverca",
-"visitante": "Gil Vicente",
-"ids": [
-"21613",
-"3699"
-],
-"goles": [
-"0",
-"0"
-],
-"es": false
-},
-{
-"id": "401874813",
-"liga": "ita.1",
-"competicion": "Serie A",
-"utc": "2026-12-19T19:45Z",
-"hora_valida": true,
-"estado": "in",
-"detalle": "10'",
-"local": "AS Roma",
-"visitante": "Juventus",
-"ids": [
-"104",
-"111"
-],
-"goles": [
-"0",
-"0"
-],
-"es": false
-},
-{
-"id": "401882762",
-"liga": "esp.1",
-"competicion": "LaLiga",
-"utc": "2026-12-19T20:00Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Barcelona",
-"visitante": "Real Sociedad",
-"ids": [
-"83",
-"89"
-],
-"goles": [
-"0",
-"0"
-],
-"es": true
-},
-{
-"id": "401883086",
-"liga": "esp.2",
-"competicion": "Segunda División",
-"utc": "2026-12-19T20:00Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Almería",
-"visitante": "Real Valladolid",
-"ids": [
-"6832",
-"95"
-],
-"goles": [
-"0",
-"0"
-],
-"es": true
-},
-{
-"id": "401885364",
-"liga": "por.1",
-"competicion": "Liga Portugal",
-"utc": "2026-12-19T20:30Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Arouca",
-"visitante": "Casa Pia",
-"ids": [
-"15784",
-"21581"
-],
-"goles": [
-"0",
-"0"
-],
-"es": false
-},
-{
 "id": "401874836",
 "liga": "ita.1",
 "competicion": "Serie A",
@@ -6460,6 +5916,106 @@ null
 "ids": [
 "12215",
 "5309"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401885360",
+"liga": "por.1",
+"competicion": "Liga Portugal",
+"utc": "2026-12-21T18:45Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Rio Ave",
+"visitante": "Benfica",
+"ids": [
+"3822",
+"1929"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401883300",
+"liga": "esp.2",
+"competicion": "Segunda División",
+"utc": "2026-12-21T19:30Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "RC Celta Fortuna",
+"visitante": "Eldense",
+"ids": [
+"131858",
+"7320"
+],
+"goles": [
+"0",
+"0"
+],
+"es": true
+},
+{
+"id": "401882765",
+"liga": "esp.1",
+"competicion": "LaLiga",
+"utc": "2026-12-21T20:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Athletic Club",
+"visitante": "Real Betis",
+"ids": [
+"93",
+"244"
+],
+"goles": [
+"0",
+"0"
+],
+"es": true
+},
+{
+"id": "401879202",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-21T20:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Chelsea",
+"visitante": "Aston Villa",
+"ids": [
+"363",
+"362"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401885362",
+"liga": "por.1",
+"competicion": "Liga Portugal",
+"utc": "2026-12-21T20:45Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "FC Famalicao",
+"visitante": "FC Porto",
+"ids": [
+"12698",
+"437"
 ],
 "goles": [
 "0",
