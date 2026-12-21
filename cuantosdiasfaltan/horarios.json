@@ -2160,7 +2160,7 @@ null
 {
 "id": "401945482",
 "utc": "2027-01-06T20:00Z",
-"hora_valida": false,
+"hora_valida": true,
 "estado": "pre",
 "competicion": "Copa del Rey",
 "local": "CE Europa",
@@ -2941,8 +2941,8 @@ null
 },
 {
 "id": "401945504",
-"utc": "2027-01-06T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-07T20:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "Copa del Rey",
 "local": "Sporting Gijón",
@@ -4644,8 +4644,8 @@ null
 },
 {
 "id": "401945503",
-"utc": "2027-01-06T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-05T20:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "Copa del Rey",
 "local": "Rayo Majadahonda",
@@ -5397,106 +5397,6 @@ null
 ],
 "futbol_hoy": [
 {
-"id": "401885360",
-"liga": "por.1",
-"competicion": "Liga Portugal",
-"utc": "2026-12-21T18:45Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Rio Ave",
-"visitante": "Benfica",
-"ids": [
-"3822",
-"1929"
-],
-"goles": [
-"0",
-"0"
-],
-"es": false
-},
-{
-"id": "401883300",
-"liga": "esp.2",
-"competicion": "Segunda División",
-"utc": "2026-12-21T19:30Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "RC Celta Fortuna",
-"visitante": "Eldense",
-"ids": [
-"131858",
-"7320"
-],
-"goles": [
-"0",
-"0"
-],
-"es": true
-},
-{
-"id": "401882765",
-"liga": "esp.1",
-"competicion": "LaLiga",
-"utc": "2026-12-21T20:00Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Athletic Club",
-"visitante": "Real Betis",
-"ids": [
-"93",
-"244"
-],
-"goles": [
-"0",
-"0"
-],
-"es": true
-},
-{
-"id": "401879202",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-21T20:00Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Chelsea",
-"visitante": "Aston Villa",
-"ids": [
-"363",
-"362"
-],
-"goles": [
-"0",
-"0"
-],
-"es": false
-},
-{
-"id": "401885362",
-"liga": "por.1",
-"competicion": "Liga Portugal",
-"utc": "2026-12-21T20:45Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "FC Famalicao",
-"visitante": "FC Porto",
-"ids": [
-"12698",
-"437"
-],
-"goles": [
-"0",
-"0"
-],
-"es": false
-},
-{
 "id": "401885363",
 "liga": "por.1",
 "competicion": "Liga Portugal",
@@ -5962,15 +5862,15 @@ null
 "id": "401882765",
 "utc": "2026-12-21T20:00Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "post",
 "competicion": "LALIGA",
 "local": "Athletic Club",
 "visitante": "Real Betis",
 "en_casa": false,
 "estadio": "San Mamés",
 "goles": [
-null,
-null
+"2",
+"1"
 ]
 },
 {
@@ -5990,8 +5890,8 @@ null
 },
 {
 "id": "401945485",
-"utc": "2027-01-06T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-07T18:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "Copa del Rey",
 "local": "Castellón",
@@ -6666,21 +6566,6 @@ null
 ]
 },
 {
-"id": "401882765",
-"utc": "2026-12-21T20:00Z",
-"hora_valida": true,
-"estado": "pre",
-"competicion": "LALIGA",
-"local": "Athletic Club",
-"visitante": "Real Betis",
-"en_casa": true,
-"estadio": "San Mamés",
-"goles": [
-null,
-null
-]
-},
-{
 "id": "401882751",
 "utc": "2027-01-03T17:30Z",
 "hora_valida": true,
@@ -6697,8 +6582,8 @@ null
 },
 {
 "id": "401945484",
-"utc": "2027-01-06T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-06T17:45Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "Copa del Rey",
 "local": "Athletic Club",
@@ -7359,8 +7244,8 @@ null
 },
 {
 "id": "401945486",
-"utc": "2027-01-06T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-07T19:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "Copa del Rey",
 "local": "Tenerife",
@@ -8006,8 +7891,8 @@ null
 },
 {
 "id": "401945505",
-"utc": "2027-01-06T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-07T20:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "Copa del Rey",
 "local": "Valencia",
