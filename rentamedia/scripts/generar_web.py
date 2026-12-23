@@ -747,6 +747,22 @@ def tabla_ranking(lista, actual=None, puesto="puesto_es", con_prov=True, desde=1
             f'<tbody>{"".join(filas)}</tbody></table></div>')
 
 
+# Desde el 23/12/2026 (tercer rechazo de AdSense por «contenido de poco valor») solo van a Google las fichas de los
+# municipios de 5.000 habitantes o más y las que ya tenían visitas en Search Console (data/indexables.json); las demás
+# siguen existiendo para el buscador de la web, con noindex y fuera del sitemap.
+MIN_HAB_INDEX = 5000
+try:
+    CON_INTERES = set(json.loads((DATOS / "indexables.json").read_text(encoding="utf-8"))["slugs"])
+except (OSError, KeyError, ValueError):
+    CON_INTERES = None  # sin la lista no se recorta nada
+
+
+def es_indexable(m):
+    if not m["renta"]:
+        return False  # sin la renta del último año (secreto estadístico) la ficha se queda corta
+    return CON_INTERES is None or (m["poblacion"] or 0) >= MIN_HAB_INDEX or m["slug"] in CON_INTERES
+
+
 def pagina_municipio(m, T, por_prov, total_es, anios, t):
     p = m["prov"]
     nombre, prov_nombre = m["nombre"], PROVINCIAS[p][1]
@@ -1006,9 +1022,8 @@ def pagina_municipio(m, T, por_prov, total_es, anios, t):
     migas = [(COMUNIDADES[PROVINCIAS[p][2]], ruta_ccaa(PROVINCIAS[p][2])), (prov_nombre, ruta_prov(p)), (nombre, None)]
     if ccaa_nombre == prov_nombre:
         migas = migas[1:]
-    # sin la renta del último año (secreto estadístico) la ficha se queda corta: visible, pero fuera de Google
     return pagina(ruta, titulo, descripcion, "\n".join(cuerpo), migas, [faq_ld(preguntas)] if preguntas else None,
-                  indexable=bool(m["renta"]), scripts=f'<script src="/assets/comparar.js?v={VERSION}" defer></script>' if m["mediana_uc"] else "")
+                  indexable=es_indexable(m), scripts=f'<script src="/assets/comparar.js?v={VERSION}" defer></script>' if m["mediana_uc"] else "")
 
 
 # ---------------------------------------------------------------- rankings
@@ -1501,7 +1516,7 @@ def main():
     grupos = indices_busqueda(municipios)
 
     hoy = date.today().isoformat()
-    urls = ["/"] + rutas + [ruta_mun(m) for m in sorted(municipios.values(), key=lambda x: x["slug"]) if m["renta"]]
+    urls = ["/"] + rutas + [ruta_mun(m) for m in sorted(municipios.values(), key=lambda x: x["slug"]) if es_indexable(m)]
     (WEB / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"  <url><loc>{DOMINIO}{u}</loc><lastmod>{lastmod(u, hoy)}</lastmod></url>\n" for u in urls) + "</urlset>\n",
                                      encoding="utf-8")
