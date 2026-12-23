@@ -1690,7 +1690,7 @@
 }
 ]
 },
-"descargado": "2026-12-22",
+"descargado": "2026-12-23",
 "madrid": [
 {
 "id": "401898187",
@@ -5370,48 +5370,7 @@ null
 ]
 }
 ],
-"futbol_hoy": [
-{
-"id": "401885363",
-"liga": "por.1",
-"competicion": "Liga Portugal",
-"utc": "2026-12-22T18:45Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Braga",
-"visitante": "Académico de Viseu",
-"ids": [
-"2994",
-"21607"
-],
-"goles": [
-"3",
-"2"
-],
-"es": false
-},
-{
-"id": "401885358",
-"liga": "por.1",
-"competicion": "Liga Portugal",
-"utc": "2026-12-22T20:45Z",
-"hora_valida": true,
-"estado": "in",
-"detalle": "43'",
-"local": "Sporting CP",
-"visitante": "Estoril",
-"ids": [
-"2250",
-"12216"
-],
-"goles": [
-"0",
-"1"
-],
-"es": false
-}
-],
+"futbol_hoy": [],
 "betis": [
 {
 "id": "401867142",
