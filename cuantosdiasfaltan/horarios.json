@@ -1690,7 +1690,7 @@
 }
 ]
 },
-"descargado": "2026-12-24",
+"descargado": "2026-12-25",
 "madrid": [
 {
 "id": "401898187",
@@ -5370,7 +5370,148 @@ null
 ]
 }
 ],
-"futbol_hoy": [],
+"futbol_hoy": [
+{
+"id": "401878737",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-26T12:30Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Aston Villa",
+"visitante": "Leeds United",
+"ids": [
+"362",
+"357"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401879197",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-26T15:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Everton",
+"visitante": "Sunderland",
+"ids": [
+"368",
+"366"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401878734",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-26T15:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Fulham",
+"visitante": "Brighton & Hove Albion",
+"ids": [
+"370",
+"331"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401879196",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-26T15:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Ipswich Town",
+"visitante": "Brentford",
+"ids": [
+"373",
+"337"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401878731",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-26T15:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Tottenham Hotspur",
+"visitante": "AFC Bournemouth",
+"ids": [
+"367",
+"349"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401878733",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-26T17:30Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Hull City",
+"visitante": "Liverpool",
+"ids": [
+"306",
+"364"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401878732",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-26T20:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Newcastle United",
+"visitante": "Manchester City",
+"ids": [
+"361",
+"382"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+}
+],
 "betis": [
 {
 "id": "401867142",
