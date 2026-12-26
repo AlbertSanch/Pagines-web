@@ -1690,7 +1690,7 @@
 }
 ]
 },
-"descargado": "2026-12-25",
+"descargado": "2026-12-26",
 "madrid": [
 {
 "id": "401898187",
@@ -5504,6 +5504,106 @@ null
 "ids": [
 "361",
 "382"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401878736",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-27T14:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Coventry City",
+"visitante": "Chelsea",
+"ids": [
+"388",
+"363"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401931475",
+"liga": "fifa.friendly",
+"competicion": "Amistosos internacionales",
+"utc": "2026-12-27T15:00Z",
+"hora_valida": true,
+"estado": "post",
+"detalle": "Cancelado",
+"local": "Arabia Saudita",
+"visitante": "Qatar",
+"ids": [
+"655",
+"4398"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401885351",
+"liga": "por.1",
+"competicion": "Liga Portugal",
+"utc": "2026-12-27T15:30Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Santa Clara",
+"visitante": "Estrela",
+"ids": [
+"12215",
+"21610"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401879195",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-27T16:30Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Manchester United",
+"visitante": "Nottingham Forest",
+"ids": [
+"360",
+"393"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401878735",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-27T19:00Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Crystal Palace",
+"visitante": "Arsenal",
+"ids": [
+"384",
+"359"
 ],
 "goles": [
 "0",
