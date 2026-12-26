@@ -5377,8 +5377,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-26T12:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Aston Villa",
 "visitante": "Leeds United",
 "ids": [
@@ -5386,7 +5386,7 @@ null
 "357"
 ],
 "goles": [
-"0",
+"2",
 "0"
 ],
 "es": false
@@ -5397,8 +5397,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-26T15:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Everton",
 "visitante": "Sunderland",
 "ids": [
@@ -5407,7 +5407,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"2"
 ],
 "es": false
 },
@@ -5417,8 +5417,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-26T15:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Fulham",
 "visitante": "Brighton & Hove Albion",
 "ids": [
@@ -5427,7 +5427,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"4"
 ],
 "es": false
 },
@@ -5437,8 +5437,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-26T15:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Ipswich Town",
 "visitante": "Brentford",
 "ids": [
@@ -5457,8 +5457,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-26T15:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Tottenham Hotspur",
 "visitante": "AFC Bournemouth",
 "ids": [
@@ -5466,7 +5466,7 @@ null
 "349"
 ],
 "goles": [
-"0",
+"1",
 "0"
 ],
 "es": false
@@ -5477,8 +5477,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-26T17:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Hull City",
 "visitante": "Liverpool",
 "ids": [
@@ -5486,8 +5486,8 @@ null
 "364"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": false
 },
@@ -5497,8 +5497,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-26T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "17'",
 "local": "Newcastle United",
 "visitante": "Manchester City",
 "ids": [
