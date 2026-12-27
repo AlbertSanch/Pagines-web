@@ -5377,8 +5377,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-27T14:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Coventry City",
 "visitante": "Chelsea",
 "ids": [
@@ -5386,8 +5386,8 @@ null
 "363"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"3"
 ],
 "es": false
 },
@@ -5417,8 +5417,8 @@ null
 "competicion": "Liga Portugal",
 "utc": "2026-12-27T15:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Santa Clara",
 "visitante": "Estrela",
 "ids": [
@@ -5426,7 +5426,7 @@ null
 "21610"
 ],
 "goles": [
-"0",
+"4",
 "0"
 ],
 "es": false
@@ -5437,8 +5437,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-27T16:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Manchester United",
 "visitante": "Nottingham Forest",
 "ids": [
@@ -5446,7 +5446,7 @@ null
 "393"
 ],
 "goles": [
-"0",
+"2",
 "0"
 ],
 "es": false
@@ -5457,8 +5457,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-27T19:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Crystal Palace",
 "visitante": "Arsenal",
 "ids": [
@@ -5466,8 +5466,8 @@ null
 "359"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": false
 },
