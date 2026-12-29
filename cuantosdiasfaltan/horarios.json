@@ -2189,8 +2189,8 @@ null
 },
 {
 "id": "401882730",
-"utc": "2027-01-17T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-16T20:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Málaga",
@@ -2971,8 +2971,8 @@ null
 },
 {
 "id": "401882733",
-"utc": "2027-01-17T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-17T15:15Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Barcelona",
@@ -4649,8 +4649,8 @@ null
 },
 {
 "id": "401882736",
-"utc": "2027-01-17T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-16T15:15Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Atlético de Madrid",
@@ -5377,8 +5377,8 @@ null
 "competicion": "Liga Portugal",
 "utc": "2026-12-29T18:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Casa Pia",
 "visitante": "FC Famalicao",
 "ids": [
@@ -5386,8 +5386,8 @@ null
 "12698"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"2"
 ],
 "es": false
 },
@@ -5397,8 +5397,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-29T19:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Hull City",
 "visitante": "Leeds United",
 "ids": [
@@ -5407,7 +5407,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"5"
 ],
 "es": false
 },
@@ -5417,8 +5417,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-29T19:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Tottenham Hotspur",
 "visitante": "Brighton & Hove Albion",
 "ids": [
@@ -5426,8 +5426,8 @@ null
 "331"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": false
 },
@@ -5437,8 +5437,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-29T20:15Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Everton",
 "visitante": "Manchester City",
 "ids": [
@@ -5457,8 +5457,8 @@ null
 "competicion": "Liga Portugal",
 "utc": "2026-12-29T20:45Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "in",
+"detalle": "70'",
 "local": "Benfica",
 "visitante": "Sporting CP",
 "ids": [
@@ -5466,8 +5466,8 @@ null
 "2250"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"1"
 ],
 "es": false
 },
@@ -6115,8 +6115,8 @@ null
 },
 {
 "id": "401882735",
-"utc": "2027-01-17T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-16T17:30Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Real Betis",
@@ -6822,8 +6822,8 @@ null
 },
 {
 "id": "401882732",
-"utc": "2027-01-17T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-17T13:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Getafe",
@@ -7484,8 +7484,8 @@ null
 },
 {
 "id": "401882728",
-"utc": "2027-01-17T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-17T17:30Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Rayo Vallecano",
@@ -8132,7 +8132,7 @@ null
 {
 "id": "401882734",
 "utc": "2027-01-17T20:00Z",
-"hora_valida": false,
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Celta Vigo",
@@ -8793,8 +8793,8 @@ null
 },
 {
 "id": "401882730",
-"utc": "2027-01-17T20:00Z",
-"hora_valida": false,
+"utc": "2027-01-16T20:00Z",
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Málaga",
@@ -9501,7 +9501,7 @@ null
 {
 "id": "401882734",
 "utc": "2027-01-17T20:00Z",
-"hora_valida": false,
+"hora_valida": true,
 "estado": "pre",
 "competicion": "LALIGA",
 "local": "Celta Vigo",
