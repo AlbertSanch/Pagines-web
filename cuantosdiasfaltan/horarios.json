@@ -1690,7 +1690,7 @@
 }
 ]
 },
-"descargado": "2026-12-28",
+"descargado": "2026-12-29",
 "madrid": [
 {
 "id": "401898187",
@@ -5372,66 +5372,6 @@ null
 ],
 "futbol_hoy": [
 {
-"id": "401885354",
-"liga": "por.1",
-"competicion": "Liga Portugal",
-"utc": "2026-12-28T18:00Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Maritimo",
-"visitante": "Braga",
-"ids": [
-"552",
-"2994"
-],
-"goles": [
-"0",
-"0"
-],
-"es": false
-},
-{
-"id": "401885355",
-"liga": "por.1",
-"competicion": "Liga Portugal",
-"utc": "2026-12-28T18:45Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "Gil Vicente",
-"visitante": "Arouca",
-"ids": [
-"3699",
-"15784"
-],
-"goles": [
-"0",
-"0"
-],
-"es": false
-},
-{
-"id": "401885352",
-"liga": "por.1",
-"competicion": "Liga Portugal",
-"utc": "2026-12-28T20:45Z",
-"hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
-"local": "FC Porto",
-"visitante": "C.D. Nacional",
-"ids": [
-"437",
-"3472"
-],
-"goles": [
-"0",
-"0"
-],
-"es": false
-},
-{
 "id": "401885357",
 "liga": "por.1",
 "competicion": "Liga Portugal",
@@ -5524,6 +5464,166 @@ null
 "ids": [
 "1929",
 "2250"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401878730",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-30T19:30Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Coventry City",
+"visitante": "Brentford",
+"ids": [
+"388",
+"337"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401879193",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-30T19:30Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Crystal Palace",
+"visitante": "AFC Bournemouth",
+"ids": [
+"384",
+"349"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401879191",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-30T19:30Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Fulham",
+"visitante": "Arsenal",
+"ids": [
+"370",
+"359"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401879188",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-30T19:30Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Manchester United",
+"visitante": "Sunderland",
+"ids": [
+"360",
+"366"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401879187",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-30T19:30Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Newcastle United",
+"visitante": "Nottingham Forest",
+"ids": [
+"361",
+"393"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401879194",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-30T20:15Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Aston Villa",
+"visitante": "Liverpool",
+"ids": [
+"362",
+"364"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401879189",
+"liga": "eng.1",
+"competicion": "Premier League",
+"utc": "2026-12-30T20:15Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Ipswich Town",
+"visitante": "Chelsea",
+"ids": [
+"373",
+"363"
+],
+"goles": [
+"0",
+"0"
+],
+"es": false
+},
+{
+"id": "401885356",
+"liga": "por.1",
+"competicion": "Liga Portugal",
+"utc": "2026-12-30T20:15Z",
+"hora_valida": true,
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Estoril",
+"visitante": "Alverca",
+"ids": [
+"12216",
+"21613"
 ],
 "goles": [
 "0",
