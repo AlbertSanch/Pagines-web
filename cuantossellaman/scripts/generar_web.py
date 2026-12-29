@@ -46,7 +46,14 @@ CABECERA_ANUNCIOS = (
     'gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",'
     f'wait_for_update:500,region:{json.dumps(REGIONES_CONSENTIMIENTO, separators=(",", ":"))}}});'
     'gtag("consent","default",{ad_storage:"granted",ad_user_data:"granted",ad_personalization:"granted",analytics_storage:"granted"});</script>\n'
-    f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE}" crossorigin="anonymous"></script>')
+    # Los anuncios solo se cargan para navegadores que parecen de España o en español: desde dic. 2026 llegan miles de
+    # visitas automáticas (sobre todo de China y EE. UU.) que hicieron que AdSense limitara la cuenta por tráfico no válido.
+    # Un navegador automatizado (navigator.webdriver), o con idioma y huso horario de fuera, no pide anuncios.
+    '<script>(function(){var l=(navigator.languages||[navigator.language||""]).join(",").toLowerCase(),z="";'
+    'try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}'
+    'var es=/(^|,)(es|ca|gl|eu)(-|,|$)/.test(l)||/^(Europe\\/Madrid|Atlantic\\/Canary|Africa\\/Ceuta)$/.test(z);'
+    'if(!es||navigator.webdriver)return;var s=document.createElement("script");s.async=true;s.crossOrigin="anonymous";'
+    f's.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE}";document.head.appendChild(s)}})();</script>')
 # Vuelve a abrir el mensaje de consentimiento de Google
 CONFIGURAR_COOKIES = ('<a href="#" onclick="window.googlefc=window.googlefc||{};googlefc.callbackQueue=googlefc.callbackQueue||[];'
                       'googlefc.callbackQueue.push(function(){googlefc.showRevocationMessage()});return false">Configurar cookies</a>')
