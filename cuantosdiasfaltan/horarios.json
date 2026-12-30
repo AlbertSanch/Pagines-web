@@ -1690,7 +1690,7 @@
 }
 ]
 },
-"descargado": "2026-12-29",
+"descargado": "2026-12-30",
 "madrid": [
 {
 "id": "401898187",
@@ -5371,106 +5371,6 @@ null
 }
 ],
 "futbol_hoy": [
-{
-"id": "401885357",
-"liga": "por.1",
-"competicion": "Liga Portugal",
-"utc": "2026-12-29T18:45Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Casa Pia",
-"visitante": "FC Famalicao",
-"ids": [
-"21581",
-"12698"
-],
-"goles": [
-"2",
-"2"
-],
-"es": false
-},
-{
-"id": "401879190",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-29T19:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Hull City",
-"visitante": "Leeds United",
-"ids": [
-"306",
-"357"
-],
-"goles": [
-"0",
-"5"
-],
-"es": false
-},
-{
-"id": "401879186",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-29T19:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Tottenham Hotspur",
-"visitante": "Brighton & Hove Albion",
-"ids": [
-"367",
-"331"
-],
-"goles": [
-"1",
-"1"
-],
-"es": false
-},
-{
-"id": "401879192",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-29T20:15Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Everton",
-"visitante": "Manchester City",
-"ids": [
-"368",
-"382"
-],
-"goles": [
-"0",
-"0"
-],
-"es": false
-},
-{
-"id": "401885350",
-"liga": "por.1",
-"competicion": "Liga Portugal",
-"utc": "2026-12-29T20:45Z",
-"hora_valida": true,
-"estado": "in",
-"detalle": "70'",
-"local": "Benfica",
-"visitante": "Sporting CP",
-"ids": [
-"1929",
-"2250"
-],
-"goles": [
-"2",
-"1"
-],
-"es": false
-},
 {
 "id": "401878730",
 "liga": "eng.1",
