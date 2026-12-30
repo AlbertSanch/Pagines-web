@@ -742,6 +742,41 @@ def paginas_ranking(idx, nombres, provincias, decadas, bebes, ref_nombres, ref_p
     return rutas
 
 
+
+def bloque_como_yo(nombres, referencia):
+    """Texto de la portada para «¿cuántas personas se llaman como yo?»: cómo se usa, ejemplos reales y preguntas."""
+    H, M = {x["n"]: x["f"] for x in nombres["H"]}, {x["n"]: x["f"] for x in nombres["M"]}
+    (h1, fh1), (m1, fm1) = nombres["top100"]["H"][0], nombres["top100"]["M"][0]
+    ejemplos = [(k, H[k]) for k in ("ALBERT", "HUGO", "LEO") if k in H] + [(k, M[k]) for k in ("LUCIA", "CARMEN", "VERA") if k in M]
+    lista = ", ".join(f'{escape(mostrar(k))} ({n(f)})' for k, f in ejemplos)
+    total = len(H) + len(M)
+    preguntas = [
+        ("¿Cómo sé cuántas personas se llaman como yo?",
+         "Escribe tu nombre en el buscador de arriba: te decimos cuántas personas lo llevan en España, su edad media y en qué provincias es más común. "
+         "Si escribes también tus apellidos, calculamos cuántas personas se llaman exactamente igual que tú."),
+        ("¿Cuál es el nombre más común de España?",
+         f"{mostrar(m1)} entre las mujeres ({n(fm1)}) y {mostrar(h1)} entre los hombres ({n(fh1)}), según el INE a {fecha_larga(referencia)}."),
+        ("¿Por qué no aparece mi nombre?",
+         "El INE solo publica los nombres que llevan al menos 20 personas en toda España. Si el tuyo no sale, sois menos de 20: es uno de los nombres más raros del país."),
+        ("¿Puedo saber cuántas personas tienen mi nombre y apellidos?",
+         "Sí. Combinamos la frecuencia de tu nombre y de tus dos apellidos para estimar cuántas personas se llaman exactamente como tú en "
+         "«¿Cuántos se llaman exactamente como tú?»."),
+    ]
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in preguntas]}
+    faq = "".join(f"<details><summary>{escape(q)}</summary><p>{escape(a)}</p></details>" for q, a in preguntas)
+    return (f'''<div class="content">
+  <h2>¿Cuántas personas se llaman como yo?</h2>
+  <p>Es una de las preguntas que más gente se hace, y tiene respuesta exacta: el Instituto Nacional de Estadística (INE) cuenta cada año cuántas personas que viven en España tienen cada nombre y cada apellido. Aquí hemos ordenado esos datos para que lo consultes en un segundo: {n(total)} nombres distintos, con cuántas personas los llevan, su edad media y dónde son más frecuentes.</p>
+  <p>Algunos ejemplos: {lista}. En el otro extremo están los nombres que lleva un puñado de personas, y los que no llegan a 20, que el INE no publica por privacidad.</p>
+  <h3>Nombre, apellidos o nombre completo</h3>
+  <p>Puedes buscar solo tu nombre, solo tu apellido, o tu nombre y tus dos apellidos. Con el nombre completo calculamos cuántas personas se llaman <a href="/cuantos-se-llaman-como-tu/">exactamente como tú</a>: casi siempre son muy pocas, y a veces solo una.</p>
+  <h2>Preguntas frecuentes</h2>
+  <div class="faq">{faq}</div>
+  <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+</div>''')
+
+
 def portada(idx, nombres, bebes, referencia, n_paginas):
     ultimo = max(bebes)
     esp = bebes[ultimo]["espana"]
@@ -770,6 +805,7 @@ def portada(idx, nombres, bebes, referencia, n_paginas):
   <div class="content"><h2>Nombres de hombre más comunes</h2><ol>{lista(top['H'])}</ol></div>
   <div class="content"><h2>Nombres de mujer más comunes</h2><ol>{lista(top['M'])}</ol></div>
 </div>
+{bloque_como_yo(nombres, referencia)}
 <div class="content">
   <h2>¿De dónde salen estos datos?</h2>
   <p>Del Instituto Nacional de Estadística (INE), que cada año publica cuántas personas residentes en España tienen cada nombre. Los datos actuales son a {fecha_larga(referencia)}. Por privacidad, el INE solo publica los nombres que llevan al menos 20 personas en toda España: si un nombre no aparece, hay menos de 20 personas que lo llevan. <a href="/sobre-los-datos/">Más sobre los datos</a>.</p>
@@ -778,8 +814,8 @@ def portada(idx, nombres, bebes, referencia, n_paginas):
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITIO, "url": DOMINIO + "/",
            "potentialAction": {"@type": "SearchAction", "target": DOMINIO + "/?q={search_term_string}",
                                "query-input": "required name=search_term_string"}}]
-    return pagina("/", "¿Cuántas personas se llaman como tú? Nombre y apellidos en España",
-                  "Descubre cuánta gente se llama y se apellida como tú en España, con los datos oficiales del INE. Busca tu nombre, tu apellido o tu nombre completo.",
+    return pagina("/", "¿Cuántas personas se llaman como yo? Nombre y apellidos en España",
+                  "¿Cuántas personas se llaman como tú en España? Busca tu nombre, tu apellido o tu nombre completo y míralo con los datos oficiales del INE: cuántos sois, edad media y provincias.",
                   cuerpo, None, ld)
 
 
