@@ -5377,8 +5377,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-30T19:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Coventry City",
 "visitante": "Brentford",
 "ids": [
@@ -5386,8 +5386,8 @@ null
 "337"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"3"
 ],
 "es": false
 },
@@ -5397,8 +5397,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-30T19:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Crystal Palace",
 "visitante": "AFC Bournemouth",
 "ids": [
@@ -5407,7 +5407,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"2"
 ],
 "es": false
 },
@@ -5417,8 +5417,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-30T19:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Fulham",
 "visitante": "Arsenal",
 "ids": [
@@ -5426,8 +5426,8 @@ null
 "359"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"2"
 ],
 "es": false
 },
@@ -5437,8 +5437,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-30T19:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Manchester United",
 "visitante": "Sunderland",
 "ids": [
@@ -5446,7 +5446,7 @@ null
 "366"
 ],
 "goles": [
-"0",
+"2",
 "0"
 ],
 "es": false
@@ -5457,8 +5457,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-30T19:30Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Newcastle United",
 "visitante": "Nottingham Forest",
 "ids": [
@@ -5466,8 +5466,8 @@ null
 "393"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"2"
 ],
 "es": false
 },
@@ -5477,8 +5477,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-30T20:15Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Aston Villa",
 "visitante": "Liverpool",
 "ids": [
@@ -5486,8 +5486,8 @@ null
 "364"
 ],
 "goles": [
-"0",
-"0"
+"2",
+"5"
 ],
 "es": false
 },
@@ -5497,8 +5497,8 @@ null
 "competicion": "Premier League",
 "utc": "2026-12-30T20:15Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Ipswich Town",
 "visitante": "Chelsea",
 "ids": [
@@ -5507,7 +5507,7 @@ null
 ],
 "goles": [
 "0",
-"0"
+"4"
 ],
 "es": false
 },
@@ -5517,8 +5517,8 @@ null
 "competicion": "Liga Portugal",
 "utc": "2026-12-30T20:15Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Estoril",
 "visitante": "Alverca",
 "ids": [
@@ -5526,8 +5526,8 @@ null
 "21613"
 ],
 "goles": [
-"0",
-"0"
+"1",
+"1"
 ],
 "es": false
 }
