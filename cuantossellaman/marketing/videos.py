@@ -337,6 +337,17 @@ VIDEOS = {
         (4.0, 0.6, [("texto", "Las Concepción tienen de media 69 años."), ("texto", "Las Lucía…"), ("cifra", "26")]),
         CIERRE("¿A quién felicitas tú?"),
     ],
+    "26-reyes-magos": [
+        (3.0, 0.0, [("gancho", "¿Cuántos se llaman como los Reyes Magos?")]),
+        (5.2, 0.6, [("titulo", "De nombre"), ("fila", "Gaspar", "5.899"), ("fila", "Baltasar", "3.829"), ("fila", "Melchor", "3.016")]),
+        (4.2, 0.6, [("texto", "Y tienen de media unos"), ("cifra", "60 años"), ("texto", "Ya casi no se ponen")]),
+        (5.6, 0.6, [("titulo", "De apellido"), ("fila", "Reyes", "71.297"), ("fila", "Rey", "38.603"), ("fila", "Gaspar", "5.395"),
+                    ("fila", "Melchor", "2.634"), ("fila", "Baltasar", "1.213")]),
+        (5.6, 0.6, [("titulo", "Y los que vienen con ellos"), ("fila", "Estrella", "2.866"), ("fila", "Oro", "1.131"), ("fila", "Carbón", "364"),
+                    ("fila", "Camello", "237"), ("fila", "Paje", "158")]),
+        (4.0, 0.6, [("texto", "Y se apellidan Regalo…"), ("cifra", "65"), ("texto", "personas. Esas sí que aciertan")]),
+        CIERRE("¿Conoces a algún Melchor?"),
+    ],
     "25-personajes-navidad": [
         (3.0, 0.0, [("gancho", "¿Cuántos se llaman como los personajes de Navidad?")]),
         (5.4, 0.6, [("fila", "Nicolás (Papá Noel)", "65.659"), ("fila", "Kevin (Solo en casa)", "17.120"), ("fila", "Elsa (Frozen)", "19.408"),
@@ -478,6 +489,15 @@ VOCES = {
         "Y el veintisiete, San Juan Evangelista: casi trescientos mil Juanes.",
         "Las Concepción tienen de media sesenta y nueve años. Las Lucía, veintiséis.",
         f"¿A quién felicitas tú? Busca su nombre en {WEB_DICHA}.",
+    ],
+    "26-reyes-magos": [
+        "¿Cuántos se llaman como los Reyes Magos?",
+        "De nombre: Gaspar, casi seis mil. Baltasar, tres mil ochocientos. Y Melchor, tres mil.",
+        "Y tienen de media unos sesenta años. Ya casi no se ponen.",
+        "De apellido: Reyes, setenta y un mil. Rey, treinta y ocho mil. Gaspar, cinco mil. Melchor, dos mil seiscientos. Y Baltasar, mil doscientos.",
+        "Y los que vienen con ellos: Estrella, casi tres mil. Oro, mil cien. Carbón, trescientos sesenta y cuatro. Camello, doscientos treinta y siete. Y Paje, ciento cincuenta y ocho.",
+        "Y sesenta y cinco personas se apellidan Regalo. Esas sí que aciertan.",
+        f"¿Conoces a algún Melchor? Búscalo en {WEB_DICHA}.",
     ],
     "25-personajes-navidad": [
         "¿Cuántos se llaman como los personajes de Navidad?",

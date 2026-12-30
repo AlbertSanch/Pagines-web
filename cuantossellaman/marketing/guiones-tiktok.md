@@ -181,3 +181,12 @@ Nombre más común entre las personas que viven hoy en España según su década
 **Pantalla:** 276 hombres se llaman Olaf; 81 se llaman Claus.
 **Cierre:** ¿Conoces a algún Kevin o a algún Olaf? · cuantossellaman.es
 **Descripción:** ¿Conoces a algún Olaf? ☃️ Datos del INE #navidad #nombres #frozen #soloencasa #curiosidades
+
+## 26. «¿Cuántos se llaman como los Reyes Magos?»
+
+**Nombre:** Gaspar 5.899 · Baltasar 3.829 · Melchor 3.016 (edad media unos 60 años)
+**Apellido:** Reyes 71.297 · Rey 38.603 · Gaspar 5.395 · Melchor 2.634 · Baltasar 1.213
+**Los que vienen con ellos:** Estrella 2.866 · Oro 1.131 · Carbón 364 · Camello 237 · Paje 158
+**Pantalla:** 65 personas se apellidan Regalo.
+**Cierre:** ¿Conoces a algún Melchor? · cuantossellaman.es
+**Descripción:** ¿Conoces a algún Melchor o a algún Camello? 👑 Datos del INE #reyesmagos #nombres #apellidos #curiosidades #españa
