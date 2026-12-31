@@ -1690,7 +1690,7 @@
 }
 ]
 },
-"descargado": "2026-12-30",
+"descargado": "2026-12-31",
 "madrid": [
 {
 "id": "401898187",
@@ -4165,7 +4165,320 @@ null
 }
 ]
 },
-"tenis_hoy": [],
+"tenis_hoy": [
+{
+"id": "188948",
+"gira": "WTA",
+"torneo": "Brisbane International presented by ANZ",
+"utc": "2027-01-01T00:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Qualifying 1st Round",
+"pista": "Show Court 1",
+"jugadores": [
+{
+"id": "2584",
+"n": "Maddison Inglis",
+"pais": "Australia",
+"gano": null,
+"sets": []
+},
+{
+"id": "1809",
+"n": "Aliaksandra Sasnovich",
+"pais": "Bielorrusia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "188949",
+"gira": "WTA",
+"torneo": "Brisbane International presented by ANZ",
+"utc": "2027-01-01T00:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Qualifying 1st Round",
+"pista": "Court 10",
+"jugadores": [
+{
+"id": "18772",
+"n": "Kristina Liutova",
+"pais": "Rusia",
+"gano": null,
+"sets": []
+},
+{
+"id": "440",
+"n": "Lizette Cabrera",
+"pais": "Australia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "188952",
+"gira": "WTA",
+"torneo": "Brisbane International presented by ANZ",
+"utc": "2027-01-01T00:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Qualifying 1st Round",
+"pista": "Court 14",
+"jugadores": [
+{
+"id": "906",
+"n": "Irina-Camelia Begu-Crivoi",
+"pais": "Rumania",
+"gano": null,
+"sets": []
+},
+{
+"id": "5775",
+"n": "Anastasia Zakharova",
+"pais": "Rusia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "188953",
+"gira": "WTA",
+"torneo": "Brisbane International presented by ANZ",
+"utc": "2027-01-01T00:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Qualifying 1st Round",
+"pista": "Show Court 2",
+"jugadores": [
+{
+"id": "2974",
+"n": "Kayla Day",
+"pais": "USA",
+"gano": null,
+"sets": []
+},
+{
+"id": "2747",
+"n": "Jodie Burrage",
+"pais": "Gran Bretaña",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "188950",
+"gira": "WTA",
+"torneo": "Brisbane International presented by ANZ",
+"utc": "2027-01-01T01:30Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Qualifying 1st Round",
+"pista": "Court 10",
+"jugadores": [
+{
+"id": "2738",
+"n": "Rebecca Sramkova",
+"pais": "Eslovaquia",
+"gano": null,
+"sets": []
+},
+{
+"id": "6413",
+"n": "Polina Kudermetova",
+"pais": "Uzbekistán",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "188951",
+"gira": "WTA",
+"torneo": "Brisbane International presented by ANZ",
+"utc": "2027-01-01T01:30Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Qualifying 1st Round",
+"pista": "Show Court 2",
+"jugadores": [
+{
+"id": "4666",
+"n": "Lucia Bronzetti",
+"pais": "Italia",
+"gano": null,
+"sets": []
+},
+{
+"id": "14171",
+"n": "Tahlia Kokkinis",
+"pais": "Australia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "188956",
+"gira": "WTA",
+"torneo": "Brisbane International presented by ANZ",
+"utc": "2027-01-01T01:30Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Qualifying 1st Round",
+"pista": "Court 14",
+"jugadores": [
+{
+"id": "7849",
+"n": "Noma Noha Akugue",
+"pais": "Alemania",
+"gano": null,
+"sets": []
+},
+{
+"id": "7150",
+"n": "Anastasiia Sobolieva",
+"pais": "Ucrania",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "188958",
+"gira": "WTA",
+"torneo": "Brisbane International presented by ANZ",
+"utc": "2027-01-01T01:30Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Qualifying 1st Round",
+"pista": "Show Court 1",
+"jugadores": [
+{
+"id": "8104",
+"n": "Olivia Gadecki",
+"pais": "Australia",
+"gano": null,
+"sets": []
+},
+{
+"id": "5705",
+"n": "Oleksandra Oliynykova",
+"pais": "Ucrania",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "188954",
+"gira": "WTA",
+"torneo": "Brisbane International presented by ANZ",
+"utc": "2027-01-01T03:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Qualifying 1st Round",
+"pista": "Show Court 1",
+"jugadores": [
+{
+"id": "2140",
+"n": "Storm Hunter",
+"pais": "Australia",
+"gano": null,
+"sets": []
+},
+{
+"id": "707",
+"n": "Zhang Shuai",
+"pais": "China",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "188955",
+"gira": "WTA",
+"torneo": "Brisbane International presented by ANZ",
+"utc": "2027-01-01T03:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Qualifying 1st Round",
+"pista": "Court 10",
+"jugadores": [
+{
+"id": "9442",
+"n": "Elizara Yaneva",
+"pais": "Bulgaria",
+"gano": null,
+"sets": []
+},
+{
+"id": "19666",
+"n": "Mia Wan",
+"pais": "Australia",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "188957",
+"gira": "WTA",
+"torneo": "Brisbane International presented by ANZ",
+"utc": "2027-01-01T03:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Qualifying 1st Round",
+"pista": "Court 14",
+"jugadores": [
+{
+"id": "3889",
+"n": "Katarzyna Kawa",
+"pais": "Polonia",
+"gano": null,
+"sets": []
+},
+{
+"id": "2617",
+"n": "Jil Teichmann",
+"pais": "Suiza",
+"gano": null,
+"sets": []
+}
+]
+},
+{
+"id": "188959",
+"gira": "WTA",
+"torneo": "Brisbane International presented by ANZ",
+"utc": "2027-01-01T03:00Z",
+"hora_valida": true,
+"estado": "pre",
+"ronda": "Qualifying 1st Round",
+"pista": "Show Court 2",
+"jugadores": [
+{
+"id": "16002",
+"n": "Teodora Kostovic",
+"pais": "República Serbia",
+"gano": null,
+"sets": []
+},
+{
+"id": "10501",
+"n": "Maria Timofeeva",
+"pais": "Uzbekistán",
+"gano": null,
+"sets": []
+}
+]
+}
+],
 "atletico": [
 {
 "id": "401896388",
@@ -5372,162 +5685,22 @@ null
 ],
 "futbol_hoy": [
 {
-"id": "401878730",
+"id": "401879182",
 "liga": "eng.1",
 "competicion": "Premier League",
-"utc": "2026-12-30T19:30Z",
+"utc": "2027-01-01T20:00Z",
 "hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Coventry City",
-"visitante": "Brentford",
+"estado": "pre",
+"detalle": "Scheduled",
+"local": "Leeds United",
+"visitante": "Everton",
 "ids": [
-"388",
-"337"
-],
-"goles": [
-"1",
-"3"
-],
-"es": false
-},
-{
-"id": "401879193",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-30T19:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Crystal Palace",
-"visitante": "AFC Bournemouth",
-"ids": [
-"384",
-"349"
+"357",
+"368"
 ],
 "goles": [
 "0",
-"2"
-],
-"es": false
-},
-{
-"id": "401879191",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-30T19:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Fulham",
-"visitante": "Arsenal",
-"ids": [
-"370",
-"359"
-],
-"goles": [
-"1",
-"2"
-],
-"es": false
-},
-{
-"id": "401879188",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-30T19:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Manchester United",
-"visitante": "Sunderland",
-"ids": [
-"360",
-"366"
-],
-"goles": [
-"2",
 "0"
-],
-"es": false
-},
-{
-"id": "401879187",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-30T19:30Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Newcastle United",
-"visitante": "Nottingham Forest",
-"ids": [
-"361",
-"393"
-],
-"goles": [
-"2",
-"2"
-],
-"es": false
-},
-{
-"id": "401879194",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-30T20:15Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Aston Villa",
-"visitante": "Liverpool",
-"ids": [
-"362",
-"364"
-],
-"goles": [
-"2",
-"5"
-],
-"es": false
-},
-{
-"id": "401879189",
-"liga": "eng.1",
-"competicion": "Premier League",
-"utc": "2026-12-30T20:15Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Ipswich Town",
-"visitante": "Chelsea",
-"ids": [
-"373",
-"363"
-],
-"goles": [
-"0",
-"4"
-],
-"es": false
-},
-{
-"id": "401885356",
-"liga": "por.1",
-"competicion": "Liga Portugal",
-"utc": "2026-12-30T20:15Z",
-"hora_valida": true,
-"estado": "post",
-"detalle": "F",
-"local": "Estoril",
-"visitante": "Alverca",
-"ids": [
-"12216",
-"21613"
-],
-"goles": [
-"1",
-"1"
 ],
 "es": false
 }
