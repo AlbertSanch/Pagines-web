@@ -4557,9 +4557,9 @@ null
 "id": "188989",
 "gira": "WTA",
 "torneo": "ASB Classic",
-"utc": "2027-01-01T22:00Z",
+"utc": "2027-01-01T22:05Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "in",
 "ronda": "Qualifying 1st Round",
 "pista": "Court 1",
 "jugadores": [
@@ -4568,14 +4568,18 @@ null
 "n": "Ekaterine Gorgodze",
 "pais": "Georgia",
 "gano": null,
-"sets": []
+"sets": [
+2
+]
 },
 {
 "id": "13479",
 "n": "Mary Stoiana",
 "pais": "USA",
 "gano": null,
-"sets": []
+"sets": [
+1
+]
 }
 ]
 },
@@ -4583,9 +4587,9 @@ null
 "id": "188990",
 "gira": "WTA",
 "torneo": "ASB Classic",
-"utc": "2027-01-01T22:00Z",
+"utc": "2027-01-01T22:05Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "in",
 "ronda": "Qualifying 1st Round",
 "pista": "Grandstand",
 "jugadores": [
@@ -4594,14 +4598,18 @@ null
 "n": "Anna Siskova",
 "pais": "Chequia",
 "gano": null,
-"sets": []
+"sets": [
+3
+]
 },
 {
 "id": "2506",
 "n": "Anna-Lena Friedsam",
 "pais": "Alemania",
 "gano": null,
-"sets": []
+"sets": [
+1
+]
 }
 ]
 },
@@ -4609,9 +4617,9 @@ null
 "id": "188993",
 "gira": "WTA",
 "torneo": "ASB Classic",
-"utc": "2027-01-01T22:00Z",
+"utc": "2027-01-01T22:05Z",
 "hora_valida": true,
-"estado": "pre",
+"estado": "in",
 "ronda": "Qualifying 1st Round",
 "pista": "Center Court",
 "jugadores": [
@@ -4620,14 +4628,18 @@ null
 "n": "Elyse Tse",
 "pais": "Nueva Zelanda",
 "gano": null,
-"sets": []
+"sets": [
+1
+]
 },
 {
 "id": "12957",
 "n": "Guiomar Maristany Zuleta De Reales",
 "pais": "España",
 "gano": null,
-"sets": []
+"sets": [
+1
+]
 }
 ]
 },
@@ -6545,8 +6557,8 @@ null
 "competicion": "Premier League",
 "utc": "2027-01-01T20:00Z",
 "hora_valida": true,
-"estado": "pre",
-"detalle": "Scheduled",
+"estado": "post",
+"detalle": "F",
 "local": "Leeds United",
 "visitante": "Everton",
 "ids": [
@@ -6554,8 +6566,8 @@ null
 "368"
 ],
 "goles": [
-"0",
-"0"
+"3",
+"1"
 ],
 "es": false
 },
